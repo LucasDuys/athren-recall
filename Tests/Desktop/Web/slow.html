@@ -1,0 +1,10 @@
+<!doctype html><meta charset="UTF-8"><title>Loading test · Release notes</title>
+<style>body{background:#f4f4f5;font:16px -apple-system;margin:76px;color:#18181b}section{width:360px;padding:24px;background:white;border-radius:12px}.bar{height:14px;margin:12px 0;background:#d9d9de;border-radius:7px}body>:not(.skeleton){visibility:hidden;animation:show 0s 1.5s forwards}.skeleton{position:absolute;top:76px;left:76px;width:360px;animation:hide 0s 1.5s forwards}@keyframes show{to{visibility:visible}}@keyframes hide{to{visibility:hidden}}</style>
+<div class="skeleton"><h1><span class="name"></span> release notes</h1><div class="bar"></div><div class="bar"></div><div class="bar"></div></div>
+<section>Recall · Loading fixture<p><span class="name"></span> release notes</p><p>Sidebar timing and review changes</p></section>
+<script>
+// Each ?round=N is a different page, as consecutive visits are in real browsing.
+const name = ["Amber Harbor", "Birch Meadow", "Cobalt Summit", "Dahlia Canyon", "Ember Lagoon", "Granite Orchard"][(+new URLSearchParams(location.search).get("round") || 0) % 6]
+document.title = "Loading test · " + name + " release notes"
+for (const e of document.querySelectorAll(".name")) e.textContent = name
+</script>

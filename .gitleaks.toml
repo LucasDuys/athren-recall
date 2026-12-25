@@ -1,0 +1,40 @@
+# gitleaks reads this from the repository root: `gitleaks dir .` or `gitleaks git .`.
+# Every value below is made up. Recall takes secrets out of what it stores and sends, so its tests need lines that look like
+# them. They are named one by one: a new one, or a real one, is reported.
+[extend]
+useDefault = true
+
+# The held-out set names catalog items by topic and index ("key": "crowdstrike.0"); generic-api-key takes those for secrets.
+[[allowlists]]
+description = "Held-out fixture item keys, not secrets"
+condition = "AND"
+paths = ['''^Tests/Fresh/heldout\.jsonl$''']
+regexes = ['''^[a-z0-9-]+\.[0-9]+$''']
+
+[[allowlists]]
+description = "Made-up values the privacy rules are tested on"
+condition = "AND"
+paths = ['''^Tests/Replies/screens\.json$''', '''^Tests/Secrets\.json$''', '''^Tests/Held60\.json$''', '''^Tests/ReplyReliability\.swift$''', '''^Core/privacy\.rs$''']
+regexes = [
+    '''^whsec-tulip-1$''',
+    '''^q7Lm2xV9bTz4$''',
+    '''^q7Lm2xV9bTz4Rk8W$''',
+    '''^q7Lm2xV9bTz4Rk8Wh3Nc$''',
+    '''^sk-proj-q7Lm2xV9bTz4Rk8Wh3Nc$''',
+    '''^sb_secret_Tulip88GateRiver4$''',
+    '''^River-Stone-42$''',
+    '''^Tulip88Gate42$''',
+    '''^velvet88LemonAnchor$''',
+    '''^sam:tulip7gate$''',
+    '''^4f1c9a7be2d84c60a9b3f7e15d2c8a04$''',
+    '''^9f86d081884c7d659a2feaa0c55ad015a3bf4f1b2b0b822cd15d6c15b0f00a08$''',
+    '''^MIIEvQIBADANBgkqhkiG9w0BAQEFAASCBKcwggSjAgEAAoIBAQC7VJTUt9Us8cKj$''',
+    '''^-----BEGIN PRIVATE KEY-----\\n  Never paste the private key in the chat\. The last line of the file is -----END PRIVATE KEY-----$''',
+    '''^-----BEGIN PRIVATE KEY-----\\n  MIIEvQIBADANBgkqhkiG9w0BAQEFAASCBKcwggSjAgEAAoIBAQC7VJTUt9Us8cKj\\n  Tulip4GateRiverStoneAb==\\n  -----END PRIVATE KEY-----$''',
+]
+
+[[allowlists]]
+description = "A made-up token in a fetched page"
+condition = "AND"
+paths = ['''^Tests/AppTests\.swift$''']
+regexes = ['''^k3Jd92mfPq8xLw0ZbTn47VhR$''']

@@ -1,0 +1,58 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>CFBundleDevelopmentRegion</key>
+	<string>en</string>
+	<key>CFBundleDisplayName</key>
+	<string>Athren Recall</string>
+	<key>CFBundleExecutable</key>
+	<string>Recall</string>
+	<key>CFBundleIconFile</key>
+	<string>Recall</string>
+	<key>CFBundleIdentifier</key>
+	<string>nl.athren.recall</string>
+	<key>CFBundleInfoDictionaryVersion</key>
+	<string>6.0</string>
+	<key>CFBundleName</key>
+	<string>Athren Recall</string>
+	<key>CFBundlePackageType</key>
+	<string>APPL</string>
+	<key>CFBundleShortVersionString</key>
+	<string>1.2.0</string>
+	<key>CFBundleURLTypes</key>
+	<array>
+		<dict>
+			<key>CFBundleURLName</key>
+			<string>Athren Recall local reference</string>
+			<key>CFBundleURLSchemes</key>
+			<array>
+				<string>athren-recall</string>
+				<string>spool</string>
+			</array>
+		</dict>
+	</array>
+	<key>CFBundleVersion</key>
+	<string>62</string>
+	<key>LSMinimumSystemVersion</key>
+	<string>26.0</string>
+	<key>LSMultipleInstancesProhibited</key>
+	<true/>
+	<key>LSUIElement</key>
+	<true/>
+	<key>NSAppleEventsUsageDescription</key>
+	<string>Recall remembers the title and address of the tab in front of you. Incognito windows stay out.</string>
+	<key>NSHighResolutionCapable</key>
+	<true/>
+	<key>NSMicrophoneUsageDescription</key>
+	<string>Recall writes down what you say while you hold Control Shift Space.</string>
+	<key>NSPrincipalClass</key>
+	<string>NSApplication</string>
+	<key>NSScreenCaptureUsageDescription</key>
+	<string>Recall keeps pictures for the links you add, reads terminals that show no text, and records a clip when you ask.</string>
+	<key>NSSpeechRecognitionUsageDescription</key>
+	<string>Recall turns your speech into text on this Mac.</string>
+	<key>RecallReleases</key>
+	<string>https://5tremewdiamc8s8w.public.blob.vercel-storage.com</string>
+</dict>
+</plist>

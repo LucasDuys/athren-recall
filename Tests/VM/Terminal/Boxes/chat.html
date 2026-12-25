@@ -1,0 +1,19 @@
+<!doctype html><meta charset="utf-8"><title>Garden chat</title>
+<style>
+  body { margin: 0 auto; width: 760px; font: 16px/1.5 system-ui }
+  p { margin: 14px 0; padding: 10px 14px; width: 300px; background: #eef0f4; border-radius: 12px }
+  .mine { margin-left: 430px }
+  #e { margin-top: 24px; padding: 12px; min-height: 40px; border: 1px solid #999; border-radius: 12px }
+</style>
+<p>The hall is free on Friday evening.</p>
+<p class="mine">Friday works for the whole group.</p>
+<p>Which part of the demo should come first?</p>
+<div role="textbox" aria-label="Type a message" contenteditable="true" id="e"></div>
+<script>
+document.getElementById("e").focus()
+// "?counter": a message in another chat arrives while the reply is being written, after the first tap of Option.
+if (location.search === '?counter') {
+    document.title = '(2) Garden chat'
+    addEventListener('keyup', event => { if (event.key === 'Alt') setTimeout(() => { document.title = '(3) Garden chat' }, 300) }, { once: true })
+}
+</script>

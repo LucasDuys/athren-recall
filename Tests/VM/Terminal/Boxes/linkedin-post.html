@@ -1,0 +1,33 @@
+<!doctype html>
+<meta charset="utf-8">
+<title>Updates | Post fixture</title>
+<style>
+  body { margin: 0; background: #f4f2ee; font: 16px/1.5 system-ui }
+  body > article { margin: 16px auto; width: 580px; padding: 18px; background: white; border-radius: 12px }
+  .comment { margin-left: 52px; padding: 16px; background: #eef0f4; border-radius: 12px }
+  #e { margin-top: 20px; padding: 12px; min-height: 56px; border: 1px solid #999; border-radius: 12px }
+</style>
+<article>Other post in the same column. A different supplier has a new catalogue.</article>
+<article>
+  <strong>Orchid Studio</strong>
+  <p>The prototype can search a transcript while the meeting is still running.</p>
+  <button>Like</button> <button>Comment</button> <button>Repost</button> <button>Send</button>
+  <article class="comment">An unrelated comment wants a price list.</article>
+  <article class="comment">
+    <strong>Rae Vale</strong>
+    <p id="question">Which part would you put in the demo?</p>
+    <div role="textbox" aria-label="Add a reply" contenteditable="true" id="e"></div>
+  </article>
+</article>
+<article>Another unrelated post below this reply.</article>
+<script>
+  document.getElementById("e").focus()
+  // The fake CLI creates this marker on its second request.
+  const watch = setInterval(async () => {
+    if (!document.getElementById("e").textContent) return
+    if ((await fetch("changed", {cache: "no-store"})).ok) {
+      clearInterval(watch)
+      document.getElementById("question").textContent = "Could we meet in a different room?"
+    }
+  }, 75)
+</script>

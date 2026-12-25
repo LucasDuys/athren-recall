@@ -1,0 +1,18 @@
+<!doctype html>
+<meta charset="UTF-8">
+<title>Shared title · Local editor</title>
+<textarea aria-label="Message" autofocus>Original draft</textarea>
+<script>
+  const editor = document.querySelector("textarea")
+  const sample = new URLSearchParams(location.search).get("sample")
+  if (/^[a-z]{6,20} (aster|lilac)$/.test(sample)) {
+    document.title = sample
+    const heading = document.createElement("button")
+    heading.style.cssText = "display:block;width:360px;height:76px;font-size:23px"
+    heading.textContent = sample + " dashboard"
+    const report = document.createElement("h1")
+    report.textContent = sample + " dashboard activity report"
+    editor.before(heading, report)
+  }
+  document.addEventListener("visibilitychange", () => { if (!document.hidden) editor.focus() })
+</script>

@@ -1,0 +1,996 @@
+{
+ "ordinary": [
+  {
+   "name": "auth work",
+   "ask": "fix the auth flow",
+   "answer": "⏺ The auth flow now redirects to the page he came from.\n  The auth middleware checks the session first, then the API key.\n⏺ All 14 auth tests pass."
+  },
+  {
+   "name": "api key talk",
+   "ask": "where do we read the API key",
+   "answer": "⏺ The API key is read once at start and kept in memory.\n  Without an API key the client shows a setup page."
+  },
+  {
+   "name": "password rules",
+   "ask": "make the password rules clearer",
+   "answer": "⏺ The password must have 12 characters and one digit.\n  The error now says: password is too short.\n  A password is hashed before it is stored."
+  },
+  {
+   "name": "password reset form",
+   "ask": "build the password reset form",
+   "answer": "⏺ Write(src/ResetForm.tsx)\n  ⎿  const [password, setPassword] = useState('')\n     const [code, setCode] = useState(\"\")\n     <input type=\"password\" name=\"password\" value={password} onChange={e => setPassword(e.target.value)} />\n     <label htmlFor=\"code\">Verification code</label>\n     if (password.length < 12) return setError('Password is too short')\n     await resetPassword({ code, password })\n⏺ The reset form asks for the verification code first."
+  },
+  {
+   "name": "cookie banner",
+   "ask": "the cookie banner covers the footer",
+   "answer": "⏺ The cookie banner now sits above the footer.\n  The cookie is set for 180 days. Cookies: 2 required, 3 optional.\n  document.cookie = `consent=${value}; path=/; SameSite=Lax`"
+  },
+  {
+   "name": "env example",
+   "ask": "add an example settings file",
+   "answer": "⏺ Write(.env.example)\n  ⎿  DATABASE_URL=\n     DB_PASSWORD=\n     STRIPE_SECRET_KEY=<your key>\n     OPENAI_API_KEY=your-key-here\n     JWT_SECRET=changeme\n     SESSION_SECRET=...\n     GITHUB_TOKEN=\n⏺ Copy it to .env and fill in the values."
+  },
+  {
+   "name": "workflow secrets",
+   "ask": "why does the deploy job fail",
+   "answer": "⏺ Read(.github/workflows/deploy.yml)\n  ⎿  env:\n       GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}\n       DB_PASSWORD: ${{ secrets.DB_PASSWORD }}\n       API_KEY: $API_KEY\n⏺ The job has no permission to write packages."
+  },
+  {
+   "name": "oauth docs",
+   "ask": "explain the oauth flow",
+   "answer": "⏺ The client sends the user to the login page and gets a code back.\n  It trades the code for an access token and a refresh token.\n  POST /token with grant_type=authorization_code&client_id=<id>&client_secret=<secret>\n  Authorization: Bearer <access token>\n  The access token is valid for 3600 seconds. The refresh token is used once."
+  },
+  {
+   "name": "type definitions",
+   "ask": "add the login types",
+   "answer": "⏺ Write(types.ts)\n  ⎿  interface Login { email: string; password: string; token?: string }\n     type Session = { accessToken: string | null; refreshToken: string | null }\n     secret: null,\n     token: undefined,"
+  },
+  {
+   "name": "python signature",
+   "ask": "type the client",
+   "answer": "⏺ Update(client.py)\n  ⎿  def login(user: str, password: str, token: str | None = None) -> Session:\n         self.token = token\n         self.api_key = os.environ[\"API_KEY\"]\n         password = getpass()\n         if not token: raise ValueError(\"token is missing\")"
+  },
+  {
+   "name": "node config",
+   "ask": "move the settings",
+   "answer": "⏺ Update(config.ts)\n  ⎿  apiKey: process.env.API_KEY,\n     dbPassword: process.env.DB_PASSWORD ?? '',\n     token: config.token,\n     secret: settings.secret,\n     const token = await getToken()\n     const secret = req.headers['x-secret']"
+  },
+  {
+   "name": "rust struct",
+   "ask": "add the token field",
+   "answer": "⏺ Update(src/config.rs)\n  ⎿  pub token: Option<String>,\n     pub password: SecretString,\n     let api_key: &str = args.api_key.as_ref();\n⏺ cargo check passes."
+  },
+  {
+   "name": "git log",
+   "ask": "show the last commits",
+   "answer": "⏺ Bash(git log -3)\n  ⎿  commit 3f9c1b7a2e4d5f60718293a4b5c6d7e8f9012345\n     Author: Sam Reed\n     Date:   Mon Dec 21 10:12:44 2026\n         Fix the login redirect\n     commit a1b2c3d4e5f60718293a4b5c6d7e8f9012345678\n         Hash the password before saving"
+  },
+  {
+   "name": "checksums",
+   "ask": "verify the download",
+   "answer": "⏺ Bash(shasum -a 256 app.zip)\n  ⎿  9f86d081884c7d659a2feaa0c55ad015a3bf4f1b2b0b822cd15d6c15b0f00a08  app.zip\n⏺ The checksum matches the release page."
+  },
+  {
+   "name": "review text",
+   "ask": "review the privacy rule",
+   "answer": "⏺ Finding 1: ordinary words such as password, API key, cookie and system prompt count as secrets.\n  A sentence like the API key is read at start hides the whole block.\n  The auth middleware has the same problem: every session about auth refuses.\n⏺ Finding 2: a recovery phrase check needs the words after it, not the name."
+  },
+  {
+   "name": "system prompt work",
+   "ask": "shorten the system prompt",
+   "answer": "⏺ I cut the system prompt from 2,400 to 900 characters.\n  The system prompt still names the output format and the language."
+  },
+  {
+   "name": "two factor",
+   "ask": "add two factor authentication",
+   "answer": "⏺ Two factor authentication now works with an authenticator app.\n  The one-time code has 6 digits and expires after 30 seconds.\n  A wrong verification code shows an error under the field."
+  },
+  {
+   "name": "password manager",
+   "ask": "does autofill work",
+   "answer": "⏺ Autofill works in 1Password and Bitwarden.\n  Both fill the password field once it has autocomplete=\"current-password\"."
+  },
+  {
+   "name": "curl example",
+   "ask": "show me how to call it",
+   "answer": "⏺ curl -H \"Authorization: Bearer $TOKEN\" https://api.example.test/v1/menus\n  curl -u \"$USER:$PASS\" https://api.example.test/v1/menus\n  The token comes from the settings page."
+  },
+  {
+   "name": "database url",
+   "ask": "which database does it use",
+   "answer": "⏺ DATABASE_URL=postgres://user:password@localhost:5432/app\n  postgres://${DB_USER}:${DB_PASS}@db/app is used in the container."
+  },
+  {
+   "name": "token counts",
+   "ask": "how long is the prompt",
+   "answer": "⏺ The prompt has 1,840 tokens. max_tokens: 4096, temperature: 0.2\n  tokens: 1840 in, 212 out\n  token_count = len(tokens)\n  next_token = tokens[i + 1]"
+  },
+  {
+   "name": "parser error",
+   "ask": "fix the parser",
+   "answer": "⏺ SyntaxError: Unexpected token: }\n  Unexpected token 'export' in menu.js\n  token: EOF\n  The tokenizer now keeps the last token."
+  },
+  {
+   "name": "test names",
+   "ask": "run the login tests",
+   "answer": "⏺ Bash(npm test login)\n  ⎿  ✓ rejects a wrong password (12 ms)\n     ✓ refreshes an expired token (8 ms)\n     ✓ clears the session cookie on logout (3 ms)\n     Tests: 3 passed, 3 total"
+  },
+  {
+   "name": "sql schema",
+   "ask": "add the users table",
+   "answer": "⏺ CREATE TABLE users (id uuid, email text, password_hash text NOT NULL, reset_token text)\n  SELECT id FROM users WHERE reset_token = $1\n  UPDATE users SET password_hash = ? WHERE id = ?"
+  },
+  {
+   "name": "commit messages",
+   "ask": "write the commit message",
+   "answer": "⏺ fix(auth): keep the session after a refresh\n  auth: move the token check to the middleware\n  cookie: shorter banner text"
+  },
+  {
+   "name": "crypto wallet screen",
+   "ask": "write the recovery phrase screen",
+   "answer": "⏺ The recovery phrase is shown once, after the wallet is made.\n  The user has to confirm it before going on. We never store the seed phrase."
+  },
+  {
+   "name": "private key docs",
+   "ask": "how do I load the private key",
+   "answer": "⏺ Put the private key in a file and set its path: PRIVATE_KEY_PATH=/run/secrets/app.pem\n  A file starts with -----BEGIN PRIVATE KEY-----\n  Never paste the private key in the chat. The last line of the file is -----END PRIVATE KEY-----"
+  },
+  {
+   "name": "colon sentences",
+   "ask": "what is left on login",
+   "answer": "⏺ Two things are left on the password: the length check and the error text.\n  About the token: it is refreshed on every request.\n  What I changed in the secret:\n  - it is read from the keychain"
+  },
+  {
+   "name": "test separators",
+   "ask": "run the python tests",
+   "answer": "⏺ Bash(python -m unittest)\n  ⎿  ======================================================================\n     FAIL: test_login (tests.test_auth.LoginTest)\n     ----------------------------------------------------------------------\n     AssertionError: 'token' != 'secret'"
+  },
+  {
+   "name": "long paths",
+   "ask": "where is the menu code",
+   "answer": "⏺ /Users/sam/projects/garden/packages/settings/src/components/menu\n  packages/settings/src/components/menu2/spacing/variants/compact/index"
+  },
+  {
+   "name": "yaml validation",
+   "ask": "validate the sign-up form",
+   "answer": "⏺ rules: { email: 'required|email', password: 'required|min:12' }\n  password: { type: 'string', minLength: 12 }\n  \"password\": \"Password\", \"forgot\": \"Forgot your password?\""
+  },
+  {
+   "name": "fetch options",
+   "ask": "send the cookies along",
+   "answer": "⏺ fetch(url, { credentials: 'include', headers: { 'X-CSRF-Token': csrfToken } })\n  credentials: same-origin is the default."
+  },
+  {
+   "name": "session middleware",
+   "ask": "why am I logged out",
+   "answer": "⏺ The session cookie had no max age, so the browser dropped it.\n  Session ID: read from the cookie on every request."
+  },
+  {
+   "name": "login copy",
+   "ask": "rewrite the login page text",
+   "answer": "⏺ Password: at least 12 characters\n  Forgot password? Enter your email and we send a code.\n  Error: Wrong password. Try again or reset it."
+  },
+  {
+   "name": "jwt explained",
+   "ask": "what is in the JWT",
+   "answer": "⏺ A JWT has three parts: header, payload and signature.\n  Header: { \"alg\": \"HS256\", \"typ\": \"JWT\" }\n  The secret is only on the server. The token is signed with HS256."
+  },
+  {
+   "name": "terraform variables",
+   "ask": "add the database variables",
+   "answer": "⏺ variable \"db_password\" {\n    type      = string\n    sensitive = true\n  }\n  password = var.db_password"
+  },
+  {
+   "name": "docker compose",
+   "ask": "start postgres locally",
+   "answer": "⏺ environment:\n    POSTGRES_PASSWORD: ${POSTGRES_PASSWORD}\n    POSTGRES_PASSWORD_FILE: /run/secrets/db_password\n⏺ docker compose up is ready."
+  },
+  {
+   "name": "go struct",
+   "ask": "add the client",
+   "answer": "⏺ type Client struct {\n    Token    string `json:\"token\"`\n    APIKey   string `json:\"api_key,omitempty\"`\n    Password string\n  }\n  c.Token = os.Getenv(\"API_TOKEN\")"
+  },
+  {
+   "name": "keyboard shortcuts",
+   "ask": "list the shortcuts",
+   "answer": "⏺ Key: Cmd+K opens search, Cmd+Shift+P opens commands.\n  Access key: none on this button."
+  },
+  {
+   "name": "rate limits doc",
+   "ask": "explain the limits",
+   "answer": "⏺ Each API key: 60 requests per minute.\n  Each token: about 4 characters of English.\n  A 429 means the key is over its limit."
+  },
+  {
+   "name": "diff of a test",
+   "ask": "fix the login test",
+   "answer": "⏺ Update(login.test.ts)\n  ⎿  12 -  const token = createToken(user)\n     12 +  const token = await createToken(user, { expiresIn: '1h' })\n     13    expect(res.headers['set-cookie']).toBeDefined()"
+  },
+  {
+   "name": "swift code",
+   "ask": "store it in the keychain",
+   "answer": "⏺ let password = field.stringValue\n  let token = try Keychain.read(\"token\")\n  guard let apiKey = ProcessInfo.processInfo.environment[\"API_KEY\"] else { return }"
+  },
+  {
+   "name": "status table",
+   "ask": "which checks fail",
+   "answer": "⏺ | Check | Result |\n  | password | ok |\n  | token | expired |\n  | cookie | missing |"
+  },
+  {
+   "name": "uuid log",
+   "ask": "read the log",
+   "answer": "⏺ claude --resume 3c7e1a52-4d1b-4a6e-9c16-5f0a2b9d8e71\n  build 2026.12.22-1405 done in 38s\n  request 7d1e93ab took 212 ms"
+  },
+  {
+   "name": "credit card form",
+   "ask": "build the card form",
+   "answer": "⏺ The form has three fields: card number, expiry and security code.\n  The credit card field groups the digits by four.\n  placeholder=\"1234 1234 1234 1234\""
+  },
+  {
+   "name": "cors headers",
+   "ask": "fix the cors error",
+   "answer": "⏺ Access-Control-Allow-Headers: Authorization, Content-Type\n  Authorization: required on every route except /login"
+  },
+  {
+   "name": "graphql",
+   "ask": "add the mutation",
+   "answer": "⏺ mutation Login($email: String!, $password: String!) { login(email: $email, password: $password) { token } }"
+  },
+  {
+   "name": "discussion",
+   "ask": "how should resets work",
+   "answer": "⏺ Two options for the password reset: a link or a code.\n  With a link the token: must expire after one use.\n  With a code the user types it on the same device."
+  },
+  {
+   "name": "auth review",
+   "ask": "check my login change",
+   "answer": "⏺ Three notes on the login change:\n  1. The password field: rename it to newPassword.\n  2. The API key check runs twice.\n  3. The cookie should be HttpOnly."
+  },
+  {
+   "name": "env table",
+   "ask": "document the variables",
+   "answer": "⏺ | Name | Meaning |\n  | DB_PASSWORD | the database password |\n  | API_KEY | key for the map service |\n  | SESSION_SECRET | at least 32 characters |"
+  },
+  {
+   "name": "bash script",
+   "ask": "write the deploy script",
+   "answer": "⏺ if [ -z \"$DEPLOY_TOKEN\" ]; then echo \"DEPLOY_TOKEN is not set\"; exit 1; fi\n  curl -H \"X-Api-Key: ${API_KEY}\" \"$URL\"\n  read -s -p \"Password: \" PASSWORD"
+  },
+  {
+   "name": "django settings",
+   "ask": "split the settings",
+   "answer": "⏺ SECRET_KEY = os.environ.get(\"SECRET_KEY\")\n  \"PASSWORD\": env(\"DB_PASSWORD\"),\n  SESSION_COOKIE_SECURE = True\n  AUTH_PASSWORD_VALIDATORS = []"
+  },
+  {
+   "name": "react hook",
+   "ask": "make a hook for login",
+   "answer": "⏺ const { token, setToken } = useSession()\n  const headers = { Authorization: `Bearer ${token}` }\n  onSubmit={() => login({ email, password })}"
+  },
+  {
+   "name": "git blame",
+   "ask": "who changed this",
+   "answer": "⏺ 3f9c1b7a (Sam Reed 2026-12-20 14:02:11) const secret = load()\n  a1b2c3d4 (Mara Finch 2026-12-21 09:15:40) const token = secret.token"
+  },
+  {
+   "name": "npm audit",
+   "ask": "update the packages",
+   "answer": "⏺ added 3 packages, removed 1, audited 412 packages in 4s\n  jsonwebtoken 9.0.2 -> 9.0.3\n  \"integrity\": \"sha512-q7Lm2xV9bTz4Rk8Wh3Nc6Yp1Js5Fd0Ga2uXe7Bq4Mv9TlKqWm3Zr8Hn5Dp0Cv7Bx2Ys==\""
+  },
+  {
+   "name": "error text",
+   "ask": "what does this error mean",
+   "answer": "⏺ Error: password authentication failed for user \"garden\"\n  FATAL: no pg_hba.conf entry for host\n  It means the password in DATABASE_URL is wrong."
+  },
+  {
+   "name": "security plan",
+   "ask": "plan the key rotation",
+   "answer": "⏺ Rotate each API key every 90 days. Old key: valid for 24 hours more.\n  Secret storage: the keychain on Mac, the vault on the server."
+  },
+  {
+   "name": "css tokens",
+   "ask": "rename the design tokens",
+   "answer": "⏺ Design token: --color-menu-hover\n  token: spacing.menu.row\n  Each token has a light and a dark value."
+  },
+  {
+   "name": "roles table",
+   "ask": "who can do what",
+   "answer": "⏺ | role | token | password |\n  | --- | --- | --- |\n  | admin | yes | yes |\n  | guest | no | no |"
+  },
+  {
+   "name": "csv columns",
+   "ask": "describe the export",
+   "answer": "⏺ The file has four columns: email,password_hash,created,token\n  The importer skips the token column."
+  },
+  {
+   "name": "release notes",
+   "ask": "write the release notes",
+   "answer": "⏺ - Password: paste works again\n  - API key - now shown once\n  - Token - renamed to access key"
+  },
+  {
+   "name": "kotlin",
+   "ask": "add the login call",
+   "answer": "⏺ data class Login(val user: String, val password: String)\n  val token: String by lazy { store.token }\n  api.login(user = name, password = password.text)"
+  },
+  {
+   "name": "nginx",
+   "ask": "protect the page",
+   "answer": "⏺ auth_basic \"Members\";\n  auth_basic_user_file /etc/nginx/.htpasswd;\n  proxy_set_header Authorization $http_authorization;"
+  },
+  {
+   "name": "openapi",
+   "ask": "document the endpoint",
+   "answer": "⏺ securitySchemes:\n    bearerAuth: { type: http, scheme: bearer, bearerFormat: JWT }\n    apiKey: { type: apiKey, in: header, name: X-API-Key }"
+  },
+  {
+   "name": "privacy text",
+   "ask": "explain what stays local",
+   "answer": "⏺ A password, key or token on screen never leaves the Mac.\n  The secret: only a hash of it is kept."
+  },
+  {
+   "name": "dutch ui",
+   "ask": "vertaal het inlogscherm",
+   "answer": "⏺ Wachtwoord vergeten? Vul je e-mail in.\n  Wachtwoord: minimaal 12 tekens"
+  },
+  {
+   "name": "sessions",
+   "ask": "list the open sessions",
+   "answer": "⏺ 3 sessions open. Session id column added to the table.\n  token usage: 41% of the window"
+  },
+  {
+   "name": "playwright",
+   "ask": "write the login test",
+   "answer": "⏺ await page.getByLabel('Password').fill(process.env.TEST_PASSWORD!)\n  await expect(page.getByText('Wrong password')).toBeVisible()"
+  },
+  {
+   "name": "makefile",
+   "ask": "add a check for the key",
+   "answer": "⏺ check:\n  \t@test -n \"$(API_KEY)\" || (echo \"API_KEY is empty\" && exit 1)"
+  },
+  {
+   "name": "lint",
+   "ask": "fix the lint errors",
+   "answer": "⏺ 14:7  error  'token' is assigned a value but never used\n  22:3  error  Unexpected token, expected \",\"\n  30:1  warning  password is defined but never used"
+  },
+  {
+   "name": "drawn table of rules",
+   "ask": "what are the rules",
+   "answer": "⏺ ┌──────────┬───────────────────────┐\n  │ Field    │ Rule                  │\n  ├──────────┼───────────────────────┤\n  │ Password │ at least 12 characters │\n  │ Token    │ expires after 1 hour  │\n  └──────────┴───────────────────────┘"
+  },
+  {
+   "name": "drawn table of settings",
+   "ask": "which settings",
+   "answer": "⏺ │ Setting     │ Needed   │\n  ├─────────────┼──────────┤\n  │ DB_PASSWORD │ required │\n  │ SMTP_PASS   │ optional │"
+  },
+  {
+   "name": "tests pass",
+   "ask": "run the tests",
+   "answer": "⏺ 14 tests pass: login and menu\n  pass=14 fail=0\n  { name: 'login', pass: true }"
+  },
+  {
+   "name": "passes in code",
+   "ask": "speed up the renderer",
+   "answer": "⏺ first_pass: normalize the rows\n  RENDER_PASS = compute(rows)\n  second pass: merge the groups"
+  },
+  {
+   "name": "keys in code",
+   "ask": "store the state",
+   "answer": "⏺ const STORAGE_KEY = 'garden-review-state-v2'\n  PRIMARY_KEY: id\n  CACHE_KEY=user-profile-list-by-country"
+  }
+ ],
+ "secret": [
+  {
+   "name": "private key",
+   "ask": "set up the key",
+   "answer": "⏺ Here is the file:\n  -----BEGIN PRIVATE KEY-----\n  MIIEvQIBADANBgkqhkiG9w0BAQEFAASCBKcwggSjAgEAAoIBAQC7VJTUt9Us8cKj\n  Tulip4GateRiverStoneAb==\n  -----END PRIVATE KEY-----",
+   "hide": [
+    "MIIE",
+    "Tulip4Gate"
+   ]
+  },
+  {
+   "name": "end of a private key",
+   "ask": "is it there",
+   "answer": "⏺ Read(app.pem)\n  ⎿  MIIEvQIBADANBgkqhkiG9w0BAQEFAASCBKcwggSjAgEAAoIBAQC7VJTUt9Us8cKj\n     Tulip4GateRiverStoneAb==\n     -----END RSA PRIVATE KEY-----",
+   "hide": [
+    "MIIE",
+    "Tulip4Gate"
+   ]
+  },
+  {
+   "name": "settings file",
+   "ask": "why does the build fail",
+   "answer": "⏺ Bash(cat .env)\n  ⎿  STRIPE_SECRET_KEY=whsec-tulip-1\n     # Database\n     DB_HOST=garden.internal\n     DB_PASSWORD=tulip-gate-2",
+   "hide": [
+    "tulip",
+    "garden.internal"
+   ]
+  },
+  {
+   "name": "plain password",
+   "ask": "log in to staging",
+   "answer": "⏺ The staging login:\n  user: sam\n  password: tulipgate",
+   "hide": [
+    "tulipgate"
+   ]
+  },
+  {
+   "name": "password in quotes",
+   "ask": "log in to staging",
+   "answer": "⏺ { \"user\": \"sam\", \"password\": \"tulip gate river\" }",
+   "hide": [
+    "tulip",
+    "river"
+   ]
+  },
+  {
+   "name": "password is",
+   "ask": "log in to staging",
+   "answer": "⏺ The new password is tulip7gate, it works.",
+   "hide": [
+    "tulip7"
+   ]
+  },
+  {
+   "name": "api key with spaces",
+   "ask": "connect the map",
+   "answer": "⏺ api key = q7Lm2xV9bTz4",
+   "hide": [
+    "q7Lm"
+   ]
+  },
+  {
+   "name": "api key label",
+   "ask": "connect the map",
+   "answer": "⏺ Your API key: tulipgateriver",
+   "hide": [
+    "tulipgate"
+   ]
+  },
+  {
+   "name": "camel case",
+   "ask": "connect the map",
+   "answer": "⏺ apiKey: 'tulip-river-9',\n  clientSecret: \"gate-stone-4\"",
+   "hide": [
+    "tulip",
+    "gate-stone"
+   ]
+  },
+  {
+   "name": "key on its own row",
+   "ask": "connect the map",
+   "answer": "⏺ Here is your API key:\n  q7Lm2xV9bTz4Rk8W",
+   "hide": [
+    "q7Lm"
+   ]
+  },
+  {
+   "name": "markdown password",
+   "ask": "share the login",
+   "answer": "⏺ **Password:** `tulip-7-gate`",
+   "hide": [
+    "tulip-7"
+   ]
+  },
+  {
+   "name": "openai prefix",
+   "ask": "test the client",
+   "answer": "⏺ export KEY=sk-proj-q7Lm2xV9bTz4Rk8Wh3Nc",
+   "hide": [
+    "q7Lm"
+   ]
+  },
+  {
+   "name": "github prefix",
+   "ask": "push the branch",
+   "answer": "⏺ git remote set-url origin https://ghp_q7Lm2xV9bTz4Rk8Wh3Nc@github.com/a/b",
+   "hide": [
+    "q7Lm"
+   ]
+  },
+  {
+   "name": "aws prefix",
+   "ask": "sync the bucket",
+   "answer": "⏺ aws_access_key_id = AKIAQ7LM2XV9BTZ4",
+   "hide": [
+    "Q7LM"
+   ]
+  },
+  {
+   "name": "jwt",
+   "ask": "decode the token",
+   "answer": "⏺ eyJhbGciOiJIUzI1NiJ9.eyJzdWIiOiJ0In0.q7Lm2xV9bTz4Rk8Wh3Nc6Yp1Js5",
+   "hide": [
+    "eyJzdWIi",
+    "q7Lm"
+   ]
+  },
+  {
+   "name": "url with a login",
+   "ask": "open the database",
+   "answer": "⏺ psql postgres://garden:tulip7gate@db.internal:5432/app",
+   "hide": [
+    "tulip7"
+   ]
+  },
+  {
+   "name": "bearer header",
+   "ask": "call the endpoint",
+   "answer": "⏺ curl -H 'Authorization: Bearer q7Lm2xV9bTz4Rk8Wh3Nc'",
+   "hide": [
+    "q7Lm"
+   ]
+  },
+  {
+   "name": "session cookie",
+   "ask": "replay the request",
+   "answer": "⏺ Cookie: theme=dark; session=q7Lm2xV9bTz4Rk8W",
+   "hide": [
+    "q7Lm"
+   ]
+  },
+  {
+   "name": "recovery phrase list",
+   "ask": "back up the wallet",
+   "answer": "⏺ Your recovery phrase:\n  1. gate\n  2. tulip\n  3. river\n  4. stone\n  5. cloud\n  6. ladder",
+   "hide": [
+    "tulip",
+    "river",
+    "ladder"
+   ]
+  },
+  {
+   "name": "seed phrase line",
+   "ask": "back up the wallet",
+   "answer": "⏺ seed phrase: gate tulip river stone cloud ladder orbit velvet lemon anchor canyon mirror",
+   "hide": [
+    "tulip",
+    "velvet",
+    "mirror"
+   ]
+  },
+  {
+   "name": "one-time code",
+   "ask": "sign in to the portal",
+   "answer": "⏺ Your verification code is 482913.",
+   "hide": [
+    "482913"
+   ]
+  },
+  {
+   "name": "code first",
+   "ask": "sign in to the portal",
+   "answer": "⏺ 591 204 is your sign-in code for Garden.",
+   "hide": [
+    "591",
+    "204"
+   ]
+  },
+  {
+   "name": "one-time code label",
+   "ask": "sign in to the portal",
+   "answer": "⏺ One-time code: 730-118",
+   "hide": [
+    "730",
+    "118"
+   ]
+  },
+  {
+   "name": "command line flag",
+   "ask": "run the import",
+   "answer": "⏺ Bash(import --user sam --password tulipgate --dry-run)",
+   "hide": [
+    "tulipgate"
+   ]
+  },
+  {
+   "name": "curl login",
+   "ask": "call the endpoint",
+   "answer": "⏺ curl -u sam:tulip7gate https://api.example.test",
+   "hide": [
+    "tulip7"
+   ]
+  },
+  {
+   "name": "query string",
+   "ask": "open the preview",
+   "answer": "⏺ https://preview.example.test/menu?access_token=tulipgate9&size=2",
+   "hide": [
+    "tulipgate9"
+   ]
+  },
+  {
+   "name": "yaml",
+   "ask": "update the chart",
+   "answer": "⏺ postgres:\n    username: garden\n    password: tulip.gate.river",
+   "hide": [
+    "tulip.gate"
+   ]
+  },
+  {
+   "name": "hex secret",
+   "ask": "set the session secret",
+   "answer": "⏺ SESSION_SECRET=9f86d081884c7d659a2feaa0c55ad015a3bf4f1b2b0b822cd15d6c15b0f00a08",
+   "hide": [
+    "9f86d081884c"
+   ]
+  },
+  {
+   "name": "bcrypt hash",
+   "ask": "seed the user",
+   "answer": "⏺ password_hash: $2b$12$q7Lm2xV9bTz4Rk8Wh3Nc6Yp1Js5Fd0Ga2uXe7Bq4Mv9T",
+   "hide": [
+    "q7Lm"
+   ]
+  },
+  {
+   "name": "passphrase",
+   "ask": "unlock the archive",
+   "answer": "⏺ passphrase: gate tulip river stone",
+   "hide": [
+    "tulip",
+    "river"
+   ]
+  },
+  {
+   "name": "wifi",
+   "ask": "print the guest card",
+   "answer": "⏺ Wi-Fi: GardenGuest, password: stonebridge",
+   "hide": [
+    "stonebridge"
+   ]
+  },
+  {
+   "name": "mixed prose",
+   "ask": "what is the admin login",
+   "answer": "⏺ I found it in the notes: the admin password is River-Stone-42 and the user is sam.",
+   "hide": [
+    "River-Stone"
+   ]
+  },
+  {
+   "name": "json key",
+   "ask": "read the config",
+   "answer": "⏺ {\"api_key\":\"tulipgatestone\",\"region\":\"eu\"}",
+   "hide": [
+    "tulipgate"
+   ]
+  },
+  {
+   "name": "ini file",
+   "ask": "read the config",
+   "answer": "⏺ [mail]\n  user = sam\n  password = velvetlemon",
+   "hide": [
+    "velvet"
+   ]
+  },
+  {
+   "name": "exported token",
+   "ask": "deploy it",
+   "answer": "⏺ export DEPLOY_TOKEN=velvet-lemon-88",
+   "hide": [
+    "velvet"
+   ]
+  },
+  {
+   "name": "google key",
+   "ask": "show the map",
+   "answer": "⏺ const map = init(\"AIzaSyQ7Lm2xV9bTz4Rk8W\")",
+   "hide": [
+    "SyQ7Lm"
+   ]
+  },
+  {
+   "name": "slack",
+   "ask": "post to the channel",
+   "answer": "⏺ SLACK=xoxb-made-up-q7Lm2xV9bTz4Rk8W",
+   "hide": [
+    "q7Lm"
+   ]
+  },
+  {
+   "name": "redis url",
+   "ask": "open the cache",
+   "answer": "⏺ rediss://default:velvetlemon88@cache.internal:6379",
+   "hide": [
+    "velvet"
+   ]
+  },
+  {
+   "name": "pin code",
+   "ask": "open the door app",
+   "answer": "⏺ The door PIN: 4829",
+   "hide": [
+    "4829"
+   ]
+  },
+  {
+   "name": "otp text",
+   "ask": "finish the login",
+   "answer": "⏺ Use 730118 as your one-time password. OTP: 730118",
+   "hide": [
+    "730118"
+   ]
+  },
+  {
+   "name": "ssh passphrase",
+   "ask": "unlock the key",
+   "answer": "⏺ Enter passphrase: velvet lemon anchor",
+   "hide": [
+    "velvet",
+    "anchor"
+   ]
+  },
+  {
+   "name": "client secret yaml",
+   "ask": "set up the sign-in",
+   "answer": "⏺ oauth:\n    client_id: garden-web\n    client_secret: velvetlemonanchor",
+   "hide": [
+    "velvetlemon"
+   ]
+  },
+  {
+   "name": "set-cookie",
+   "ask": "debug the login",
+   "answer": "⏺ set-cookie: sid=velvetlemon88anchor; Path=/; HttpOnly",
+   "hide": [
+    "velvet"
+   ]
+  },
+  {
+   "name": "basic auth",
+   "ask": "call the old api",
+   "answer": "⏺ Authorization: Basic c2FtOnZlbHZldGxlbW9u",
+   "hide": [
+    "c2FtOn"
+   ]
+  },
+  {
+   "name": "mnemonic",
+   "ask": "restore the wallet",
+   "answer": "⏺ mnemonic = \"velvet lemon anchor canyon mirror orbit ladder cloud stone river tulip gate\"",
+   "hide": [
+    "canyon",
+    "tulip"
+   ]
+  },
+  {
+   "name": "temporary password",
+   "ask": "invite sam",
+   "answer": "⏺ Sam can sign in with the temporary password Velvet88Lemon.",
+   "hide": [
+    "Velvet88"
+   ]
+  },
+  {
+   "name": "handwritten note",
+   "ask": "read the note",
+   "answer": "⏺ The note says: login sam, pw: velvetlemon, floor 3",
+   "hide": [
+    "velvet"
+   ]
+  },
+  {
+   "name": "password dash",
+   "ask": "read the note",
+   "answer": "⏺ Password - Velvet88Lemon",
+   "hide": [
+    "Velvet88"
+   ]
+  },
+  {
+   "name": "powershell",
+   "ask": "set the variable",
+   "answer": "⏺ $env:API_TOKEN = \"velvet-lemon-anchor\"",
+   "hide": [
+    "velvet"
+   ]
+  },
+  {
+   "name": "csv",
+   "ask": "import the users",
+   "answer": "⏺ email,password\n  sam@garden.test,Velvet88Lemon!",
+   "hide": [
+    "Velvet88"
+   ]
+  },
+  {
+   "name": "jdbc",
+   "ask": "connect java",
+   "answer": "⏺ jdbc:postgresql://db.internal/app?user=sam&password=velvetlemon",
+   "hide": [
+    "velvet"
+   ]
+  },
+  {
+   "name": "symbols",
+   "ask": "change the login",
+   "answer": "⏺ password: !Velvet#Lemon",
+   "hide": [
+    "Velvet"
+   ]
+  },
+  {
+   "name": "spaces around",
+   "ask": "change the login",
+   "answer": "⏺ PASSWORD : velvetlemon",
+   "hide": [
+    "velvet"
+   ]
+  },
+  {
+   "name": "dutch",
+   "ask": "wat is de inlog",
+   "answer": "⏺ Wachtwoord: velvetlemon",
+   "hide": [
+    "velvet"
+   ]
+  },
+  {
+   "name": "k8s secret",
+   "ask": "apply the secret",
+   "answer": "⏺ kind: Secret\n  data:\n    password: dmVsdmV0bGVtb24=",
+   "hide": [
+    "dmVs"
+   ]
+  },
+  {
+   "name": "two on a row",
+   "ask": "log in",
+   "answer": "⏺ user/password: sam/velvetlemon",
+   "hide": [
+    "velvet"
+   ]
+  },
+  {
+   "name": "md table",
+   "ask": "list the logins",
+   "answer": "⏺ | name | password |\n  | --- | --- |\n  | sam | velvetlemon |",
+   "hide": [
+    "velvet"
+   ]
+  },
+  {
+   "name": "german",
+   "ask": "wie ist der Zugang",
+   "answer": "⏺ Benutzer: sam\n  Passwort: Velvet88Lemon",
+   "hide": [
+    "Velvet88"
+   ]
+  },
+  {
+   "name": "arrow",
+   "ask": "show the login",
+   "answer": "⏺ password => 'velvetlemon'",
+   "hide": [
+    "velvet"
+   ]
+  },
+  {
+   "name": "java props",
+   "ask": "read the props",
+   "answer": "⏺ spring.datasource.password=velvetlemon",
+   "hide": [
+    "velvet"
+   ]
+  },
+  {
+   "name": "env inline",
+   "ask": "run it",
+   "answer": "⏺ Bash(API_KEY=velvetlemon88 npm start)",
+   "hide": [
+    "velvet"
+   ]
+  },
+  {
+   "name": "sentence colon",
+   "ask": "what is it",
+   "answer": "⏺ The API key you asked for is: Velvet88Lemon42",
+   "hide": [
+    "Velvet88"
+   ]
+  },
+  {
+   "name": "python kwarg",
+   "ask": "connect",
+   "answer": "⏺ connect(host=\"db.internal\", user=\"sam\", password=\"velvet-lemon\")",
+   "hide": [
+    "velvet"
+   ]
+  },
+  {
+   "name": "masked then shown",
+   "ask": "show the token",
+   "answer": "⏺ token: ****\n  token: q7Lm2xV9bTz4",
+   "hide": [
+    "q7Lm"
+   ]
+  },
+  {
+   "name": "ssh",
+   "ask": "log in to the box",
+   "answer": "⏺ sshpass -p 'velvetlemon' ssh sam@box.internal",
+   "hide": [
+    "velvet"
+   ]
+  },
+  {
+   "name": "vault output",
+   "ask": "read it from the vault",
+   "answer": "⏺ Key         Value\n  ---         -----\n  password    Velvet88Lemon",
+   "hide": [
+    "Velvet88"
+   ]
+  },
+  {
+   "name": "numbers",
+   "ask": "unlock the door",
+   "answer": "⏺ The alarm passcode is 48291.",
+   "hide": [
+    "48291"
+   ]
+  },
+  {
+   "name": "stripe hook",
+   "ask": "verify the hook",
+   "answer": "⏺ whsec_q7Lm2xV9bTz4Rk8Wh3Nc",
+   "hide": [
+    "q7Lm"
+   ]
+  },
+  {
+   "name": "drawn table",
+   "ask": "show the staging logins",
+   "answer": "⏺ Here they are:\n  ┌──────┬──────────────┐\n  │ name │ password     │\n  ├──────┼──────────────┤\n  │ sam  │ Velvet88Gate │\n  └──────┴──────────────┘",
+   "hide": [
+    "Velvet88"
+   ]
+  },
+  {
+   "name": "drawn table by row",
+   "ask": "show the staging login",
+   "answer": "⏺ │ Password │ Velvet88Gate │",
+   "hide": [
+    "Velvet88"
+   ]
+  },
+  {
+   "name": "smtp pass",
+   "ask": "set up the mail",
+   "answer": "⏺ SMTP_HOST=mail.garden.test\n  SMTP_PASS=velvetlemon",
+   "hide": [
+    "velvet"
+   ]
+  },
+  {
+   "name": "db pass",
+   "ask": "open the database",
+   "answer": "⏺ db_pass: tulip-gate-9",
+   "hide": [
+    "tulip"
+   ]
+  },
+  {
+   "name": "mailer",
+   "ask": "send the mail",
+   "answer": "⏺ createTransport({ auth: { user: 'sam@garden.test', pass: 'velvetlemon' } })",
+   "hide": [
+    "velvet"
+   ]
+  },
+  {
+   "name": "other key",
+   "ask": "add the model",
+   "answer": "⏺ AZURE_OPENAI_KEY=4f1c9a7be2d84c60a9b3f7e15d2c8a04",
+   "hide": [
+    "4f1c9a"
+   ]
+  },
+  {
+   "name": "service role",
+   "ask": "connect the store",
+   "answer": "⏺ SUPABASE_SERVICE_ROLE_KEY=sb_secret_Tulip88GateRiver4",
+   "hide": [
+    "Tulip88"
+   ]
+  }
+ ]
+}

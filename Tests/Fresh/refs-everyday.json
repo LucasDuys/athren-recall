@@ -1,0 +1,195 @@
+{
+ "dense": true,
+ "pages": [
+  {
+   "title": "Export report · Acme",
+   "url": "https://acme.test/reports/export",
+   "kind": "dashboard",
+   "drafts": {}
+  },
+  {
+   "title": "Export dialog crashes on save · Issue #12 · acme/app",
+   "url": "https://github.com/acme/app/issues/12",
+   "kind": "issue",
+   "drafts": {}
+  },
+  {
+   "title": "Import declaration guide | Customs Docs",
+   "url": "https://docs.customs.test/import/declaration",
+   "kind": "docs",
+   "drafts": {}
+  },
+  {
+   "title": "TARIC consultation",
+   "url": "https://taric.test/consultation/measures",
+   "kind": "tool",
+   "drafts": {}
+  },
+  {
+   "title": "Aangifte invoer doen - Douane",
+   "url": "https://douane.test/zakelijk/aangifte/invoer",
+   "kind": "docs",
+   "drafts": {}
+  },
+  {
+   "title": "Invoice template (PDF)",
+   "url": "https://templates.test/files/invoice.pdf",
+   "kind": "product",
+   "drafts": {}
+  },
+  {
+   "title": "Bug in the tariff lookup · Issue #48 · acme/tariffs",
+   "url": "https://github.com/acme/tariffs/issues/48",
+   "kind": "issue",
+   "drafts": {}
+  },
+  {
+   "title": "Add retry to the declaration sender by acme · Pull Request #51",
+   "url": "https://github.com/acme/app/pull/51",
+   "kind": "pr",
+   "drafts": {}
+  },
+  {
+   "title": "Weekly shipments - Dashboards - Grafana",
+   "url": "https://acme.grafana.net/d/ship/weekly-shipments",
+   "kind": "dashboard",
+   "drafts": {}
+  },
+  {
+   "title": "Tariff codes 2027 - Google Sheets",
+   "url": "https://docs.google.com/spreadsheets/d/1tariff/edit",
+   "kind": "docs",
+   "drafts": {}
+  },
+  {
+   "title": "Port of Rotterdam map | Harbour",
+   "url": "https://harbour.test/maps/rotterdam",
+   "kind": "map",
+   "drafts": {}
+  },
+  {
+   "title": "Why customs data is messy | Trade Weekly",
+   "url": "https://tradeweekly.test/articles/customs-data",
+   "kind": "article",
+   "drafts": {}
+  },
+  {
+   "title": "Release notes 4.2 · Acme",
+   "url": "https://acme.test/changelog/4-2",
+   "kind": "release",
+   "drafts": {}
+  },
+  {
+   "title": "csv-writer - npm",
+   "url": "https://www.npmjs.com/package/csv-writer",
+   "kind": "product",
+   "drafts": {}
+  },
+  {
+   "title": "Nora on X: \"customs brokers still live in spreadsheets\" / X",
+   "url": "https://x.com/noratrade/status/2133700000000000901",
+   "kind": "post",
+   "drafts": {}
+  },
+  {
+   "title": "Onboarding checklist – Figma",
+   "url": "https://www.figma.com/design/Ab12/Onboarding-checklist",
+   "kind": "product",
+   "drafts": {}
+  },
+  {
+   "title": "How declarations are filed - YouTube",
+   "url": "https://www.youtube.com/watch?v=decl0001",
+   "kind": "video",
+   "drafts": {}
+  },
+  {
+   "title": "Origin and proof of preference | Trade Guide",
+   "url": "https://tradeguide.test/guide/origin",
+   "kind": "docs",
+   "drafts": {}
+  }
+ ],
+ "none": [
+  "write a script that exports the report to csv",
+  "the export report is missing the last column, fix it",
+  "that looks like a bug, it worked yesterday",
+  "there is a bug in the tariff lookup, codes with a leading zero disappear",
+  "when i open the export dialog the app crashes",
+  "when i open the pdf the page numbers are wrong",
+  "the package has no gross weight, make the field required",
+  "bump the package version and run the tests",
+  "answer the question in the ticket template with a default text",
+  "add a question mark to the button label",
+  "rename the issue table to findings",
+  "the issue is that the sender never retries",
+  "the request fails when the invoice has no currency",
+  "log the request id with every error",
+  "the dashboard loads slowly since the change i made yesterday",
+  "make the dashboard cards the same height",
+  "the docs folder should not be in the build",
+  "write docs for the declaration sender",
+  "the map does not load on the port screen",
+  "create a map from country code to tariff rate",
+  "the spec says 11 digits, the code still cuts it at 10",
+  "the reference number must be unique per shipment",
+  "the customer reference is empty on half the declarations",
+  "put the file name in the header of the pdf export",
+  "the pdf export cuts off the last line",
+  "the sheet closes when i press escape, keep it open",
+  "the video on the landing page starts muted, that is fine",
+  "the article number is not the tariff code, keep them apart",
+  "split the notes field into internal and external",
+  "the guide lines are one pixel off in the editor",
+  "post the result to the webhook when it is done",
+  "the post request returns 400 when the body is empty",
+  "the design of the settings page is too busy, make it calmer",
+  "the page jumps when the list refreshes",
+  "why does the page reload when i am looking at another tab",
+  "the listing shows sold items, filter them out",
+  "the recipe for the build is in the makefile, add a target for lint",
+  "the course of the ship is drawn upside down",
+  "the talk button stays grey after the call ends",
+  "this ticket is about the import screen, not the export one",
+  "the story points are wrong in the sprint report",
+  "the last week's declarations are missing from the report",
+  "add a filter for reports opened this morning",
+  "count the declarations filed yesterday",
+  "the build from earlier today still has the old icon",
+  "i was reading the logs and the worker dies after an hour",
+  "i checked the numbers and the duty is right now",
+  "i looked and there is nothing wrong with the package",
+  "i used the wrong currency, change it to euro",
+  "i opened the app twice and it crashed twice",
+  "de export is stuk",
+  "de export is stuk sinds gisteren, zoek uit waarom",
+  "het stuk goederen heeft geen gewicht, maak het veld verplicht",
+  "de aangifte moet eerder de deur uit",
+  "wanneer is de goederencode voor het laatst gewijzigd",
+  "de kaart met de haven laadt niet op mobiel",
+  "de pagina springt als de lijst ververst",
+  "het artikel heeft geen artikelnummer, voeg een controle toe",
+  "de vraag is of de klant btw betaalt",
+  "de klant heeft een vraag over de invoerrechten, schrijf een antwoord",
+  "maak een rapport van de aangiftes van vorige week",
+  "het overzicht van gisteren klopt niet, er missen twee zendingen",
+  "het bericht aan de klant is te lang, maak het korter",
+  "stuur de factuur als pdf mee met de mail",
+  "de referentie op de factuur is leeg",
+  "het filmpje op de homepage speelt niet af op iphone",
+  "de documentatie van de api klopt niet meer, werk hem bij",
+  "zet het gewicht in de lijst naast de omschrijving",
+  "de advertentie teksten zijn te lang voor de knop",
+  "ik heb het pakket getest en de rechten kloppen",
+  "ik keek net en de knop doet niets",
+  "can you call me back about the shipment, i am on the road",
+  "ok thanks, i will send the invoice tomorrow",
+  "are we still on for lunch, the place from last time is closed",
+  "did the driver say when the container is released",
+  "kun je me morgen bellen over de zending",
+  "ja is goed, ik stuur de papieren zo",
+  "heb je de vrachtbrief al, de chauffeur staat te wachten",
+  "nee dat was vorige week, nu wachten we op de douane",
+  "the customs officer asked for the packing list, i told them it is on its way"
+ ]
+}

@@ -1,0 +1,4 @@
+<!doctype html><meta charset="utf-8"><title>Reply box</title><body style="font:16px sans-serif;margin:40px">
+<p>Sam: are we still on for tuesday?</p>
+<div id="e" contenteditable="true" role="textbox" aria-multiline="true" style="border:1px solid #999;min-height:60px;width:480px;padding:8px">tues?</div>
+<script>const e=document.getElementById('e');e.focus();const r=document.createRange();r.selectNodeContents(e);r.collapse(false);const s=getSelection();s.removeAllRanges();s.addRange(r);</script></body>

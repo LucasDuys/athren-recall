@@ -1,0 +1,1007 @@
+{
+  "personas": [
+    {
+      "id": "maya",
+      "name": "Maya de Vries",
+      "about": "Product designer in Amsterdam; casual lowercase with friends, calm and tidy on email, warm on LinkedIn, wry on X.",
+      "platforms": {
+        "whatsapp": {
+          "style": "All lowercase (even i and names), never ends with punctuation, no greetings or sign-offs, 2-12 words, sometimes says haha or ja, emoji in about a third of messages and only 🙌 😅 ❤️, sometimes two short lines in one message separated by a newline.",
+          "samples": [
+            "running 10 min late, tram is stuck at leidseplein 😅",
+            "ja sounds good, i'll bring the wine",
+            "haha no way\nhe actually said that",
+            "can you send me the link to the design file again",
+            "done 🙌",
+            "ja i'm in for saturday, what time",
+            "thank you so much ❤️",
+            "mama called, she wants us at hers by 6",
+            "can't tonight, deadline for the onboarding flow 😅",
+            "haha ok fair\nmeet you at the station",
+            "sorry just saw this, yes the keys are under the plant",
+            "did anyone book the restaurant for anouk's birthday"
+          ],
+          "held_out": [
+            "ja the 14th works for me 🙌",
+            "haha i completely forgot about that",
+            "parking is a nightmare here, take the bike",
+            "landed, waiting for my bag now",
+            "aw it was so nice seeing you all ❤️",
+            "can we push the call to 4\nmy meeting ran over"
+          ],
+          "cases": [
+            {
+              "thread": [
+                {"from": "them", "name": "Sam", "text": "are you still coming to the housewarming on friday?"},
+                {"from": "me", "text": "ja definitely, what should i bring"},
+                {"from": "them", "name": "Sam", "text": "just yourself! maybe some snacks if you pass the supermarket. also can you bring your speaker?"}
+              ],
+              "reply": "ja i'll bring chips and the speaker 🙌"
+            },
+            {
+              "thread": [
+                {"from": "them", "name": "Joris", "text": "the landlord is coming tuesday between 9 and 12 to check the boiler"},
+                {"from": "them", "name": "Joris", "text": "can you be home or should i ask him to come another day"}
+              ],
+              "reply": "i can work from home tuesday, no problem"
+            },
+            {
+              "thread": [
+                {"from": "them", "name": "Anouk", "text": "did you get mama something for her birthday yet?"},
+                {"from": "me", "text": "not yet haha\nany ideas"},
+                {"from": "them", "name": "Anouk", "text": "we could go halves on that ceramics class she keeps talking about? it's €140 for two"}
+              ],
+              "reply": "ja love that, i'll send you 70 tonight ❤️"
+            },
+            {
+              "thread": [
+                {"from": "them", "name": "Joris", "text": "Quick one, the client wants the onboarding screens by thursday instead of friday"},
+                {"from": "them", "name": "Joris", "text": "Is that doable or should I push back?"}
+              ],
+              "reply": "doable if we drop the empty states for now 😅"
+            },
+            {
+              "thread": [
+                {"from": "them", "name": "Lotte", "text": "drinks at the usual place tonight?"},
+                {"from": "me", "text": "ja maybe, depends when i finish"},
+                {"from": "them", "name": "Lotte", "text": "we're there from 7, come whenever. bram is coming too"}
+              ],
+              "reply": "ok i'll be there around 8\nsave me a seat"
+            }
+          ]
+        },
+        "email": {
+          "style": "Starts with 'Hi {first name},' on its own line, then a blank line, then 2-3 short paragraphs with normal capitalisation and full stops, 45-110 words, no exclamation marks, no emoji, ends with 'Best,' and 'Maya' on the next line.",
+          "samples": [
+            "Hi Tom,\n\nThanks for sending over the revised brief. I went through it this morning and the scope looks much clearer now.\n\nTwo things I would still like to pin down before we start: who signs off on the final screens, and whether the Dutch copy is ready or still with the translator. If we can settle those this week, I can share first concepts by the 12th.\n\nBest,\nMaya",
+            "Hi Femke,\n\nSomething came up on my side and I won't make our call on Thursday at 10. Sorry for the short notice, I know you moved things around for it.\n\nWould Friday morning or Monday after lunch work for you instead? I have both slots free and can send a new invite as soon as you pick one.\n\nBest,\nMaya",
+            "Hi Ruben,\n\nAttached is the invoice for the November design work, covering the checkout redesign and the two rounds of revisions we agreed on.\n\nThe payment term is 30 days as usual. Let me know if your finance team needs a purchase order number on it and I will add it.\n\nBest,\nMaya",
+            "Hi Lieke,\n\nThank you for the invitation to speak at the February meetup. I would be happy to do a short talk on how we test onboarding flows with real users.\n\nTwenty minutes plus questions feels right to me. Could you let me know what kind of screen and adapter you have at the venue, so I can prepare the slides in the right format.\n\nBest,\nMaya",
+            "Hi Daan,\n\nFor next week's research sessions we still need three participants who have used the app for less than a month.\n\nCould you ask support to share a list of recent sign-ups who agreed to be contacted? I will handle the scheduling and the vouchers myself.\n\nThe sessions are 45 minutes each, on Tuesday and Wednesday afternoon.\n\nBest,\nMaya",
+            "Hi Hendrik,\n\nThe kitchen tap has been leaking for a few days now and it is getting worse. I have put a bowl under it for the moment.\n\nCould you send someone to look at it this week? I work from home on Wednesday and Thursday, so either day would be easy for me.\n\nBest,\nMaya",
+            "Hi Iris,\n\nI had a proper look at your settings page explorations. The second direction is the strongest, the grouping makes the long list much easier to scan.\n\nI would simplify the toggles a bit and check the contrast on the grey labels. Happy to go through it together tomorrow if that helps.\n\nBest,\nMaya",
+            "Hi Lars,\n\nThanks again for the conversation on Monday. I enjoyed hearing how your team works with research and engineering from the start.\n\nAs promised, here is the link to the case study on the booking flow. The password is the same one I shared during the call.\n\nI am looking forward to hearing about the next steps.\n\nBest,\nMaya",
+            "Hi Nadia,\n\nI would like to cancel my membership at the end of this month, as I am moving to a different part of the city. Thank you for the past two years.\n\nPlease let me know if you need anything else from me to process this, such as a signed form or my member number.\n\nBest,\nMaya",
+            "Hi Oscar,\n\nThe accessibility audit came back and most of the issues are on the forms, mainly missing labels and focus states.\n\nI have grouped them by screen in the shared document. Could your team estimate the fixes before our planning on Monday, so we can decide what goes into the next sprint.\n\nBest,\nMaya",
+            "Hi Eva,\n\nI found a small cabin near Utrecht for the weekend of the 20th. It sleeps four and has a wood stove, which I think we would all enjoy.\n\nIt is 340 euros for two nights in total. If you and Thijs are in, I will book it tonight and we can split it later.\n\nBest,\nMaya",
+            "Hi Kofi,\n\nThe final designs for the account page are ready in the shared file, including the error and loading states.\n\nI added notes on the spacing tokens we changed last week. If anything is unclear, ping me and we can go through it on a quick call.\n\nBest,\nMaya"
+          ],
+          "held_out": [
+            "Hi Marieke,\n\nI put together a rough agenda for the design sprint workshop. It is three hours in total, with a break after the mapping exercise.\n\nCould you check if the large meeting room is free on the 9th? We will need the whiteboard walls and space for about twelve people.\n\nBest,\nMaya",
+            "Hi Peter,\n\nI wanted to thank you for your advice on the leadership role. I took your suggestion and spoke with my manager about it last week.\n\nWe agreed I will lead the design team for the next six months as a trial. I am nervous but mostly excited, and I will let you know how it goes.\n\nBest,\nMaya",
+            "Hi Linda,\n\nI have an appointment with you on Tuesday the 3rd at 8:30, but I will be travelling for work that week. Sorry for the late notice, I only got the travel dates confirmed yesterday.\n\nCould we move it to the following week? Any morning before 10 works for me.\n\nBest,\nMaya",
+            "Hi Jesse,\n\nThank you for thinking of me for the rebrand. It sounds like a great project and the team seems lovely.\n\nUnfortunately I am fully booked until April, so I cannot take it on properly. I can recommend a former colleague who does excellent brand work, if that would help.\n\nBest,\nMaya",
+            "Hi Lisa,\n\nHere is a short summary of the usability tests from this week. Six out of eight participants got stuck on the address step in checkout.\n\nThe main issue is the postcode lookup, which fails silently. I suggest we fix that before we change anything else in the flow.\n\nBest,\nMaya",
+            "Hi Ahmed,\n\nWe are having a few friends over on Saturday evening for my birthday. It should stay fairly quiet, but I wanted to let you know in advance.\n\nYou are very welcome to join us for a drink if you are around. We will start around eight.\n\nBest,\nMaya"
+          ],
+          "cases": [
+            {
+              "thread": [
+                {"from": "them", "name": "Tom", "subject": "Homepage redesign timeline", "text": "Hi Maya,\n\nCould you share an updated timeline for the homepage redesign? Our marketing team wants to plan the launch campaign around it.\n\nThanks,\nTom"},
+                {"from": "me", "text": "Hi Tom,\n\nOf course. Wireframes are done, visual design will be ready on the 15th, and development needs about two weeks after that.\n\nThat puts a realistic launch in the second week of next month, assuming feedback rounds stay short. I will keep you posted if anything moves.\n\nBest,\nMaya"},
+                {"from": "them", "name": "Tom", "text": "Hi Maya,\n\nThanks, that helps. One question: marketing would love to launch a week earlier for a trade show. Is there any way to make that work, even with a reduced scope?\n\nBest regards,\nTom"}
+              ],
+              "reply": "Hi Tom,\n\nA week earlier is possible if we launch the new hero, navigation and product sections first, and keep the blog and case study pages on the old design for now.\n\nWe would add those in a second release two weeks later. I would need final copy for the first sections by the 10th to make it.\n\nBest,\nMaya"
+            },
+            {
+              "thread": [
+                {"from": "them", "name": "Sofie", "subject": "Guest lecture in our UX course", "text": "Dear Maya,\n\nI teach the interaction design course at the applied sciences school here in Amsterdam. Our students are working on onboarding projects this term, and a colleague mentioned your talk on the topic.\n\nWould you be open to giving a guest lecture of about an hour in March? We can offer a modest speaker fee of 250 euros.\n\nKind regards,\nSofie Jansen\nLecturer, Interaction Design"},
+                {"from": "them", "name": "Sofie", "text": "Hi Maya,\n\nJust a gentle follow-up on my email below. We are finalising the course schedule this Friday, so it would be great to know if March could work for you.\n\nBest,\nSofie"}
+              ],
+              "reply": "Hi Sofie,\n\nSorry for the slow reply, last week was busy with a launch. I would be glad to give the guest lecture in March.\n\nAny Tuesday or Thursday afternoon works best for me. The fee is fine, and I can share my slides with the students afterwards if that is useful.\n\nBest,\nMaya"
+            },
+            {
+              "thread": [
+                {"from": "them", "name": "Willem", "subject": "Facade painting quote", "text": "Dear residents,\n\nWe received a quote of 18,400 euros for painting the facade and window frames next spring. Split over six apartments, that is about 3,070 euros each.\n\nPlease let me know by the end of the month whether you agree, so we can confirm the painter.\n\nRegards,\nWillem\nTreasurer, Owners Association"},
+                {"from": "me", "text": "Hi Willem,\n\nThanks for collecting the quote. Before I agree, could you tell me if this includes the scaffolding and the repair of the rotten frames at the back.\n\nLast time those were charged separately, and it made the total a lot higher than expected. I would rather know the full amount upfront.\n\nBest,\nMaya"},
+                {"from": "them", "name": "Willem", "text": "Hi Maya,\n\nGood question. The scaffolding is included, but the frame repairs are not. The painter estimates another 2,200 euros for those, depending on what they find.\n\nRegards,\nWillem"}
+              ],
+              "reply": "Hi Willem,\n\nThanks for checking. In that case I agree with the quote, including the frame repairs, as long as the painter confirms the final repair cost before starting.\n\nCould we also ask for a second quote next time? It would help to compare prices for an amount this size.\n\nBest,\nMaya"
+            },
+            {
+              "thread": [
+                {"from": "them", "name": "Hanna", "subject": "Lead Product Designer role at Fernwood", "text": "Hi Maya,\n\nI am a recruiter at Fernwood, a small team building planning software for community health clinics. We are hiring our first Lead Product Designer and your work on onboarding caught my eye.\n\nWould you be open to a 20 minute call next week to hear more? The role is hybrid, based in Amsterdam.\n\nBest,\nHanna"},
+                {"from": "them", "name": "Hanna", "text": "Hi Maya,\n\nSharing the job description in case it helps. The salary range is 85 to 100k plus equity.\n\nBest,\nHanna"}
+              ],
+              "reply": "Hi Hanna,\n\nThanks for reaching out and for sharing the description. The mission sounds meaningful and the range is in line with what I would expect.\n\nI am happy to have a call. Wednesday or Thursday after 3 works well for me, so feel free to send an invite for one of those.\n\nBest,\nMaya"
+            },
+            {
+              "thread": [
+                {"from": "them", "name": "Kofi", "subject": "Question about the date picker", "text": "Hi Maya,\n\nWhile building the booking form I noticed the design uses a custom date picker. The native one would save us about three days of work and handles accessibility out of the box.\n\nWould you be okay with using the native picker for now?\n\nCheers,\nKofi"},
+                {"from": "me", "text": "Hi Kofi,\n\nThanks for flagging this. I am open to it, but I want to check how the native picker looks on Android first, since most of our users are on Android.\n\nCould you send me a screenshot or a test build? I will look at it today.\n\nBest,\nMaya"},
+                {"from": "them", "name": "Kofi", "text": "Hi Maya,\n\nHere is a test build link. It looks fine on Android, a bit plain in desktop browsers but usable. Your call.\n\nKofi"}
+              ],
+              "reply": "Hi Kofi,\n\nI tried the build and it works well, also with the screen reader. Let us go with the native picker and drop the custom one from the designs.\n\nI will update the file today so the specs match what you are building. Thanks for saving us those three days.\n\nBest,\nMaya"
+            }
+          ]
+        },
+        "linkedin": {
+          "style": "Starts with 'Hey {first name}!', 2-4 sentences, 25-60 words, warm, exactly one exclamation mark (the greeting), no emoji, ends with 'Cheers, Maya'.",
+          "samples": [
+            "Hey Lena! Thanks so much for the kind words about the case study, it took ages to write. Happy to share how we ran the research sessions if that helps your team.\n\nCheers, Maya",
+            "Hey Bas! Congrats on the new role, that team is lucky to have you. Let me know when you have settled in and we can grab a coffee near the office.\n\nCheers, Maya",
+            "Hey Ingrid! Thanks for thinking of me, the role sounds interesting. I am not looking to move right now, but I would be glad to stay in touch for later in the year.\n\nCheers, Maya",
+            "Hey Marco! I appreciate the offer, but we already have a research tool we are happy with. Good luck with the launch though, the product looks really polished.\n\nCheers, Maya",
+            "Hey Yara! Of course I remember you from the bootcamp. I would be happy to look at your portfolio, so send it over and I will give you feedback by Friday.\n\nCheers, Maya",
+            "Hey Joost! Sure, I can write a short recommendation about our time on the payments project. Is there anything specific you would like me to highlight?\n\nCheers, Maya",
+            "Hey Chloe! The panel sounds like fun and I like the topic a lot. Could you send me the date and the other speakers, so I can check my calendar?\n\nCheers, Maya",
+            "Hey Wouter! Thanks for the intro request, I am happy to connect you with our head of research. I will send a short email to both of you this afternoon.\n\nCheers, Maya",
+            "Hey Amira! Great to hear from you after so long. I am still at the same company, now leading the design team, and loving it most days.\n\nCheers, Maya",
+            "Hey Rick! Thanks for the message. We are not hiring freelancers at the moment, but I have saved your portfolio and will reach out if that changes.\n\nCheers, Maya",
+            "Hey Noor! So glad the workshop was useful for you. The templates are in the shared folder from the session, and feel free to adapt them for your team.\n\nCheers, Maya",
+            "Hey Felix! Your post on design critiques really stuck with me. We tried the silent review format last week and the feedback was much more focused.\n\nCheers, Maya"
+          ],
+          "held_out": [
+            "Hey Ellen! Thank you for the endorsement, that was a nice surprise this morning. I hope the new studio is going well, it looked great in your photos.\n\nCheers, Maya",
+            "Hey Tobias! I am open to a short call about the advisory role. Could you share a bit more about the time commitment before we schedule something?\n\nCheers, Maya",
+            "Hey Marit! Thanks for including me in the post, it was a real team effort. Looking forward to seeing what you all ship next.\n\nCheers, Maya",
+            "Hey Jonas! I would love to join the mentoring programme again this year. The same format as last time works for me, one session a month.\n\nCheers, Maya",
+            "Hey Selin! Sorry for the late reply, I was on holiday. The internship is filled for this year, but applications open again in September.\n\nCheers, Maya",
+            "Hey Victor! Thanks for the demo invite. We just signed a two year contract with another tool, so it is not a good time for us.\n\nCheers, Maya"
+          ],
+          "cases": [
+            {
+              "thread": [
+                {"from": "them", "name": "Ingrid", "text": "Hi Maya, I'm recruiting for a Senior Product Designer at Holmvik, a Copenhagen-based fintech. Would you be open to a chat?"},
+                {"from": "me", "text": "Hey Ingrid! Thanks for reaching out, it sounds interesting. Could you tell me a bit more about the team size and whether the role is remote?\n\nCheers, Maya"},
+                {"from": "them", "name": "Ingrid", "text": "Of course! It's a team of 6 designers, fully remote within the EU, with two offsites a year in Copenhagen. Salary range is €80-95k. Shall I send over the full description?"}
+              ],
+              "reply": "Hey Ingrid! That sounds like a good setup, and the range works for me. Please send over the full description and I will take a look this week.\n\nCheers, Maya"
+            },
+            {
+              "thread": [
+                {"from": "them", "name": "Ravi", "text": "Hi Maya, I'm the founder of Plotwise, an early-stage tool for urban gardeners. We're pre-seed and I'd love 30 minutes of your time to get feedback on our onboarding. Coffee on me!"},
+                {"from": "them", "name": "Ravi", "text": "I know you're busy, so no worries if not. Here's a short video of the flow in case you want a quick look."}
+              ],
+              "reply": "Hey Ravi! I watched the video and the flow is a great start. I can do 30 minutes over a video call next Thursday afternoon, if that suits you.\n\nCheers, Maya"
+            },
+            {
+              "thread": [
+                {"from": "them", "name": "Bas", "text": "Maya! Long time. I'm putting together a small design meetup in Rotterdam in April, would you be up for giving a talk?"},
+                {"from": "me", "text": "Hey Bas! So nice to hear from you after all this time. I would love to give a talk, what kind of topic and length are you looking for?\n\nCheers, Maya"},
+                {"from": "them", "name": "Bas", "text": "Something practical, 20 minutes. People liked your research ops stuff back when we worked together. Date is April 17."}
+              ],
+              "reply": "Hey Bas! April 17 works, and research ops is a good fit. I will put together a talk on running weekly user sessions with a tiny team.\n\nCheers, Maya"
+            },
+            {
+              "thread": [
+                {"from": "them", "name": "Victor", "text": "Hi Maya, I noticed your team is growing. Our design ops platform helps teams like yours cut handoff time by 40%. Do you have 15 minutes this week for a quick demo?"},
+                {"from": "me", "text": "Hey Victor! Thanks for the message, the product looks interesting. Could you share what it costs for a team of eight before we book a demo?\n\nCheers, Maya"},
+                {"from": "them", "name": "Victor", "text": "Sure! For 8 seats it's €720/month on the annual plan, with onboarding included. Shall I book you in for Thursday?"}
+              ],
+              "reply": "Hey Victor! Thanks for the details. That is above what we can spend this year, so I will pass for now, but I will keep you in mind for next year's budget.\n\nCheers, Maya"
+            },
+            {
+              "thread": [
+                {"from": "them", "name": "Noor", "text": "Love this post on running research with a tiny team. How do you find participants every week without a recruiting budget?"},
+                {"from": "them", "name": "Noor", "text": "Asking because we tried a panel tool and half the people never showed up."}
+              ],
+              "reply": "Hey Noor! We ask support to flag users who are happy to talk, and we keep a small list of volunteers. A small gift card after the session helps a lot with no-shows too.\n\nCheers, Maya"
+            }
+          ]
+        },
+        "x": {
+          "style": "All lowercase, dry and wry one-liners, 4-18 words, no emoji, no hashtags, no ending punctuation except an occasional question mark, uses lol or tbh in about a quarter of posts.",
+          "samples": [
+            "every design system starts as a button and ends as a religion",
+            "nothing humbles you like watching a real user look for the settings icon",
+            "the dark mode request is back, like a seasonal flu lol",
+            "stakeholder said make it pop, so i increased the font size by one",
+            "we ran a usability test and the usability lost",
+            "tbh most onboarding flows would be better as one sentence and a button",
+            "is it a redesign if nobody notices?",
+            "my design file has 43 pages and three of them are named final",
+            "amsterdam cyclists treat red lights as a gentle suggestion",
+            "the best feature we shipped this year was deleting a feature",
+            "spent the morning naming greys, grey 450 is my child now lol",
+            "accessibility is not a phase two, it never was"
+          ],
+          "held_out": [
+            "the meeting could have been a prototype",
+            "every empty state is a tiny chance to be kind, or annoying",
+            "user said the app is intuitive, then asked where the app was lol",
+            "if your tooltip needs a tooltip, start over",
+            "why do all the new ai tools have the same purple gradient?",
+            "tbh the hardest design problem in this office is the dishwasher"
+          ],
+          "cases": [
+            {
+              "thread": [
+                {"from": "them", "name": "@pixelpaulina", "text": "Hot take: designers shouldn't need to code. Ever."},
+                {"from": "me", "text": "designers should at least know what a div is tbh"},
+                {"from": "them", "name": "@pixelpaulina", "text": "Knowing what a div is ≠ coding. Where do you draw the line?"}
+              ],
+              "reply": "the line is understanding what you are asking an engineer to build"
+            },
+            {
+              "thread": [
+                {"from": "them", "name": "@growthgregor", "text": "We A/B tested our signup button color and green won by 0.4%. Rolling out green everywhere. Data-driven design FTW"},
+                {"from": "them", "name": "@growthgregor", "text": "Next week: testing the logo in green."}
+              ],
+              "reply": "at this rate the whole product will be green by easter"
+            },
+            {
+              "thread": [
+                {"from": "them", "name": "@uxjorrit", "text": "What's the most overrated design trend right now?"},
+                {"from": "me", "text": "glassmorphism on everything, including the forms"},
+                {"from": "them", "name": "@uxjorrit", "text": "Ha, fair. What would you replace it with?"}
+              ],
+              "reply": "a solid background and text people can actually read"
+            },
+            {
+              "thread": [
+                {"from": "them", "name": "@founder_fenna", "text": "Our new app has zero onboarding. Users figure it out. That's how you know the UX is good."},
+                {"from": "them", "name": "@devdirk", "text": "Or they just churn quietly and you never find out"}
+              ],
+              "reply": "churn is the most honest usability test there is lol"
+            },
+            {
+              "thread": [
+                {"from": "them", "name": "@designer_noa", "text": "Unpopular opinion: comments in design files are where feedback goes to die"},
+                {"from": "me", "text": "they die faster once there are more than 30 of them"},
+                {"from": "them", "name": "@designer_noa", "text": "So what do you do instead? Meetings?"}
+              ],
+              "reply": "a 15 minute call with the screen shared and zero love this comments"
+            }
+          ]
+        },
+        "agent": {
+          "style": "All lowercase, never ends with punctuation, no greetings, no 'please', no sign-offs, 8-35 words, talks about visuals and feel such as too heavy, more air or match the old card, sometimes two lines separated by a newline, never emoji, uses tbh or hmm in about a quarter of prompts.",
+          "samples": [
+            "the pricing cards feel too heavy, drop the shadows and give them more air between the price and the button",
+            "make the onboarding illustration smaller, it's fighting with the headline\nand nudge the continue button down a bit so it breathes",
+            "tbh the new sidebar looks like a spreadsheet, match the old card style with the rounded corners and the softer grey",
+            "can you build the empty state for the saved trips screen, one small illustration, one line of text, one button",
+            "swap the icons to the outline set in the assets folder, the filled ones feel too loud next to the text",
+            "hmm the modal animation is too bouncy, make it a quick fade with a tiny scale, like 150ms",
+            "the date picker on mobile is cramped, bump the tap targets to 44 and let the month header sit on its own line",
+            "dark mode text is too bright on the cards, bring it down to the softer white we use in the nav",
+            "add a subtle hover to the list rows, just a light grey wash",
+            "the toast sits too close to the bottom nav\nlift it up and make it a bit narrower so it feels lighter",
+            "tbh the chart colours are all fighting each other, use the three blues from the brand file and nothing else",
+            "make the profile header match the figma frame i linked, the avatar should overlap the cover by half"
+          ],
+          "held_out": [
+            "the checkout summary feels crowded, give the line items more air and make the total the only bold thing",
+            "hmm the new buttons look too sharp next to the inputs, round them to match the old card radius",
+            "build a loading skeleton for the trip detail page, soft grey blocks in the same shapes as the real content",
+            "the settings headings are way too big\nmake them the same size as the section labels in the app, just a bit heavier",
+            "tbh the illustration on the 404 page feels cheap, replace it with just the logo mark and one calm sentence",
+            "the tab bar icons feel heavy, make them a bit smaller"
+          ],
+          "cases": [
+            {
+              "thread": [
+                {"from": "me", "text": "redo the pricing page cards so they feel lighter, less border, more air, and match the old card from the marketing site"},
+                {"from": "them", "name": "Claude Code", "text": "I updated `PricingCard.tsx` to drop the 1px border and use a soft shadow instead (`0 1px 3px rgba(0,0,0,0.06)`), increased the inner padding from 16px to 24px, and widened the gap between cards to 32px. I matched the 12px radius from the marketing site's `FeatureCard`. The highlighted Team plan now uses a light blue tint instead of the thick outline. Storybook snapshots are updated and all 14 component tests pass. One thing: with the extra padding the three cards no longer fit side by side below 1100px, so they stack at that width now. Do you want to keep that breakpoint, or should I tighten the padding on medium screens?"}
+              ],
+              "reply": "keep the padding, stacking at 1100 is fine\nbut make the highlighted plan tint even softer, it still reads a bit loud"
+            },
+            {
+              "thread": [
+                {"from": "me", "text": "add a dark mode to the settings screen, it should feel calm and soft, not pure black"},
+                {"from": "them", "name": "Codex", "text": "Added dark mode tokens to `theme/colors.ts` and wired the settings screen to them. Background is #121417, cards are #1B1E22, primary text #E6E8EB and secondary text #9BA1A8. Toggles and dividers use the existing neutral scale. The visual regression suite flagged 6 changed screenshots, all on the settings screen, as expected. Contrast checks pass AA for body text. The avatar upload button still has a hard-coded white background, so it glows in dark mode. I left it alone because it's shared with the profile screen. Should I switch it to the token as well?"}
+              ],
+              "reply": "yes switch it to the token, and the dividers feel too visible in dark, drop them to half the opacity"
+            },
+            {
+              "thread": [
+                {"from": "me", "text": "build an empty state for the inbox when there are no messages, one illustration, one line, one button"},
+                {"from": "them", "name": "Claude Code", "text": "Added `InboxEmpty.tsx` and render it when the message list is empty. It uses the paper plane illustration from `assets/illustrations`, the line \"You're all caught up, new messages will show up here\" in 16px, and a secondary \"Compose\" button. The group is vertically centred in the panel. I added a test that checks it renders when the list is empty and hides once a message arrives. Both tests pass."},
+                {"from": "me", "text": "hmm the illustration is too big, make it about half the size and bring the button closer to the text"},
+                {"from": "them", "name": "Claude Code", "text": "Reduced the illustration from 240px to 120px wide and cut the gap between the text and the button from 32px to 16px in `InboxEmpty.tsx`. The group is still vertically centred. I also noticed the line of text wraps onto two lines at 375px wide, which makes it look a bit heavy on small phones. I could shorten the copy to \"You're all caught up\" or reduce the font size from 16px to 14px. Which would you prefer?"}
+              ],
+              "reply": "shorten the copy and keep the 16px\nand make the illustration a little lighter in colour so it doesn't pull focus"
+            },
+            {
+              "thread": [
+                {"from": "me", "text": "the onboarding progress bar looks clunky, make it a thin line at the top that fills smoothly"},
+                {"from": "them", "name": "Codex", "text": "Replaced the stepped progress bar in `OnboardingHeader.tsx` with a 3px line pinned to the top of the screen. It animates its width with a 250ms ease-out between steps. I removed the \"Step 2 of 5\" text since the line now shows progress, but screen readers relied on that text, so I added `aria-valuenow` and a visually hidden label to keep it accessible. Unit tests pass. The line uses the primary blue, which looks quite saturated at full width on the last step. Want me to try a softer shade?"}
+              ],
+              "reply": "tbh the blue is fine, but 3px is still too thick, try 2px and slow the fill down a little"
+            },
+            {
+              "thread": [
+                {"from": "me", "text": "make the trip cards on the home screen feel more like postcards, bigger photo, less text, softer corners"},
+                {"from": "them", "name": "Claude Code", "text": "Updated `TripCard.tsx`: the photo now fills the top 65% of the card with a 16px radius, the title sits below it in 17px semibold, and I removed the date range and traveller count from the card face. Both are still on the detail page. Cards are 280px wide in the horizontal scroller. Snapshot tests are updated and passing. Let me know how it looks on your screen."},
+                {"from": "me", "text": "much better, but the cards look flat now\nadd a very soft shadow and a little more space between them"},
+                {"from": "them", "name": "Claude Code", "text": "Added a shadow of `0 4px 12px rgba(0,0,0,0.08)` to `TripCard.tsx` and increased the gap between cards from 12px to 16px. I also bumped the scroller's side padding to 20px so the first card lines up with the section heading above it. On the dark home background the shadow is barely visible, so I left dark mode without one. Snapshots updated, tests pass."},
+                {"from": "me", "text": "the shadow is nice, now the title feels too heavy for a postcard, try regular weight and a bit smaller"},
+                {"from": "them", "name": "Claude Code", "text": "Switched the title to 16px regular in `TripCard.tsx` and set the line height to 1.3 so long trip names still wrap cleanly. It looks lighter, but the caption underneath is also 16px regular, so the title and caption now blend into one block. I could make the caption 14px in the secondary grey, or keep both at 16px and only change the caption colour. Tests pass. Which direction do you want?"}
+              ],
+              "reply": "make the caption 14px in the secondary grey, that should give it the quiet postcard feel"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "daniel",
+      "name": "Daniel Okafor",
+      "about": "Sales director in Manchester; upbeat British English, tidy full sentences, likes a bulleted list in email.",
+      "platforms": {
+        "whatsapp": {
+          "style": "Proper capitalisation and full stops, 8-25 words, starts with 'Hi {name}' or 'Morning' about half the time, ends with 'Cheers' or the 👍 emoji about half the time, no other emoji, British spelling.",
+          "samples": [
+            "Hi Sarah, running ten minutes late for the Leeds meeting. Traffic on the M62 is awful. Cheers",
+            "Morning. Can you send me the latest forecast before the 10am call? 👍",
+            "Just finished with the client. They want a revised proposal by Friday, so let's catch up after lunch.",
+            "Hi Tom, great work on the renewal yesterday. That was a tough negotiation and you handled it brilliantly.",
+            "Happy with that. Book the meeting room for Thursday and send the invite to the whole team. Cheers",
+            "Morning all. Reminder that the quarterly review starts at nine sharp in the main boardroom.",
+            "Picked up the dry cleaning and the kids from football. Home in twenty minutes 👍",
+            "Hi Mark, the pricing sheet looks good. Just double check the discount on the enterprise tier before it goes out.",
+            "Brilliant news about the contract. Drinks are on me on Friday, I've booked the usual table. Cheers",
+            "Train's cancelled again. I'll dial into the team meeting from the station instead.",
+            "Morning Jess. Mum's birthday lunch is at one on Sunday, I've booked the pub near the park 👍",
+            "I've organised the colour samples for the office refit. Let me know which you prefer by Wednesday."
+          ],
+          "held_out": [
+            "Hi Rachel, can we move our one to one to Thursday afternoon? Something's come up with a client.",
+            "Morning. The prospect from Bristol has signed, so we've officially hit target for the quarter 👍",
+            "Running late, the school run took ages. Start the pipeline review without me and I'll join at half past.",
+            "Parcel arrived safely, thanks for sorting it. Cheers",
+            "Hi Gavin, could you analyse the churn numbers by region before Monday? I want to present them to the board.",
+            "Great match last night. Shame about the result but the atmosphere in the ground was brilliant. Cheers"
+          ],
+          "cases": [
+            {
+              "thread": [
+                {"from": "them", "name": "Sarah", "text": "Hey, are you still ok to cover the Harrison pitch on Tuesday?"},
+                {"from": "me", "text": "Hi Sarah, yes, that's fine. Send me the latest deck and the client notes when you can. Cheers"},
+                {"from": "them", "name": "Sarah", "text": "Will do. Heads up, their procurement lead is quite tough on price. They pushed back hard last time"}
+              ],
+              "reply": "Thanks for the heads up. I'll prepare a couple of pricing options so we've got room to negotiate. Cheers"
+            },
+            {
+              "thread": [
+                {"from": "them", "name": "Jess", "text": "What time are you back tonight?"},
+                {"from": "them", "name": "Jess", "text": "Mum wants to know if we can do dinner at hers on Saturday"}
+              ],
+              "reply": "Back around seven. Saturday works for me, tell your mum we'll bring dessert 👍"
+            },
+            {
+              "thread": [
+                {"from": "them", "name": "Tom", "text": "Lost the Ashdown Foods deal. They went with the cheaper option"},
+                {"from": "me", "text": "That's a shame, Tom. You put a lot of work into that one."},
+                {"from": "them", "name": "Tom", "text": "Yeah gutted. Can we chat about what I could have done differently?"}
+              ],
+              "reply": "Of course. Let's grab a coffee tomorrow at ten and go through it properly, no blame at all."
+            },
+            {
+              "thread": [
+                {"from": "them", "name": "Mark", "text": "Five-a-side Thursday? We're one short"},
+                {"from": "them", "name": "Mark", "text": "Kick off 8pm at the leisure centre"}
+              ],
+              "reply": "Hi Mark, count me in. I'll be coming straight from work so might be a few minutes late. Cheers"
+            },
+            {
+              "thread": [
+                {"from": "them", "name": "Rachel", "text": "Morning! Have you got the Q3 numbers for the board pack?"},
+                {"from": "me", "text": "Morning. Almost done, just waiting on the final figures from the northern region."},
+                {"from": "them", "name": "Rachel", "text": "Great. Board meeting got moved to 2pm today though, can you get them to me by 12?"}
+              ],
+              "reply": "Yes, no problem. I'll chase the northern team now and have everything with you by half eleven 👍"
+            }
+          ]
+        },
+        "email": {
+          "style": "Starts with 'Dear {first name},' or 'Hi {first name},', then a one-line opener such as 'Hope you're well.', then a body of 80-170 words that includes a short bulleted list of '- ' items in at least half of emails, ends with 'Kind regards,' and 'Daniel' on the next line, no emoji.",
+          "samples": [
+            "Dear James,\n\nHope you're well.\n\nThank you for taking the time to meet with us on Tuesday. It was great to learn more about how your team manages its regional distributors, and I think there is a strong fit with what we offer.\n\nAs discussed, I have attached our proposal. The key points are:\n\n- A three-month pilot across your two northern depots\n- Dedicated onboarding support for your account managers\n- A fixed monthly fee with no long-term commitment\n\nI would be happy to walk your finance director through the numbers if that would help. Would next Thursday or Friday suit for a short call?\n\nKind regards,\nDaniel",
+            "Hi Rachel,\n\nHope you had a good weekend.\n\nPlease find below a quick summary of where we are with the Q4 forecast ahead of Thursday's board meeting.\n\n- Committed pipeline is at 1.2 million, up 15 per cent on last quarter\n- Two large renewals are still in negotiation, both expected to close in November\n- The new partner channel has delivered four qualified opportunities so far\n\nOverall I am confident we will hit target, although the renewals carry some risk. I have asked Tom to prepare a contingency plan in case either slips into January.\n\nHappy to talk it through before the meeting if useful.\n\nKind regards,\nDaniel",
+            "Dear Olivia,\n\nI hope this email finds you well.\n\nThank you for your proposal and for the time your team spent putting together the demonstration last week. It was clear that a lot of thought had gone into it.\n\nAfter careful consideration, we have decided not to move forward at this stage. Our budget for the coming year has been allocated to the CRM migration, and we simply do not have the capacity to take on another platform alongside it.\n\nI would be happy to revisit the conversation in the new financial year, so please do keep in touch.\n\nKind regards,\nDaniel",
+            "Hi Hannah,\n\nHope you're well.\n\nThanks for agreeing to help organise the sales kick-off in January. I have pulled together the main requirements below so we are on the same page.\n\n- A venue in central Manchester for around 60 people\n- Two breakout rooms for the afternoon workshops\n- Lunch and an evening meal, with vegetarian options\n- AV support for a full day of presentations\n\nThe budget is roughly 15,000 pounds, including drinks in the evening. Could you get two or three venue options over to me by the end of next week?\n\nKind regards,\nDaniel",
+            "Dear Fiona,\n\nHope you're keeping well.\n\nI just wanted to say a sincere thank you for your support over the past year. Your team has been a pleasure to work with, and the feedback you gave us on the reporting module has genuinely shaped our product roadmap. Thank you again for being such a great partner.\n\nI am delighted that we are renewing for another two years. I will be in Glasgow in early December and would love to take you and the team out for lunch to celebrate, if your diaries allow.\n\nKind regards,\nDaniel",
+            "Hi Owen,\n\nHope you're well.\n\nThank you for your application for the Account Executive role. We were impressed with your background and would like to invite you to a first interview.\n\nThe details are as follows:\n\n- Date: Wednesday 14th, 11am\n- Location: our Manchester office on Deansgate\n- Format: 45 minutes with myself and our sales operations lead\n\nPlease bring an example of a deal you are proud of and be ready to talk us through it. Let me know if the time does not suit and we will find an alternative.\n\nKind regards,\nDaniel",
+            "Dear Gareth,\n\nI hope you're well.\n\nI am writing to follow up on the delayed delivery of our new laptops. We were promised them by the 1st, and three of our new starters are now working from borrowed machines. This is now holding up their onboarding and training.\n\nI appreciate that supply issues happen, but we have had no update from your team since last Monday. Could you please confirm a firm delivery date by the end of today, and let me know whether a partial delivery is possible in the meantime.\n\nKind regards,\nDaniel",
+            "Dear Amelia,\n\nHope you're well.\n\nI was given your name by Chris Whitfield, who mentioned that your agency works with several mid-sized logistics firms in the North West. We have a number of clients in that space and I think there could be an interesting partnership opportunity.\n\nIn short, we could offer:\n\n- Referral fees on any closed business\n- Joint events for logistics leaders in Manchester and Liverpool\n- Early access to our new route planning features\n\nWould you be open to a 30-minute call next week to explore this further?\n\nKind regards,\nDaniel",
+            "Hi Claire,\n\nHope you and the family are well.\n\nThanks for organising the school summer fair again this year. I am happy to run the barbecue stall on the Saturday, as long as someone else can handle the setup in the morning, as I have my son's football match until eleven. The kids are already very excited about the bouncy castle.\n\nI can also ask a couple of local businesses whether they would donate prizes for the raffle. Let me know if that would be helpful and I will get onto it this week.\n\nKind regards,\nDaniel",
+            "Hi Simon,\n\nHope you're well.\n\nA few of the team have raised questions about the new commission plan, and I want to make sure we give them consistent answers. Could you confirm the following:\n\n- Whether multi-year deals are paid on the first year value or the full contract value\n- When accelerators kick in for those above 120 per cent of target\n- How clawbacks work if a client cancels within six months\n\nIdeally I would like to share the answers at Monday's team meeting, so anything you can send by Friday would be great.\n\nKind regards,\nDaniel",
+            "Dear Laura,\n\nHope you're well.\n\nThank you for reaching out regarding Megan Hale. I managed Megan for just over three years and I am more than happy to provide a reference.\n\nMegan was one of the most consistent performers in my team. She exceeded her targets in every quarter, built excellent relationships with her clients and was always willing to support newer colleagues. She would be a real asset to any sales organisation.\n\nPlease feel free to call me if you would like to discuss further.\n\nKind regards,\nDaniel",
+            "Hi Nathan,\n\nHope the week is treating you well.\n\nI am planning to attend the B2B sales conference in London next month and would like to bring two members of the team. Here is a quick breakdown of the costs:\n\n- Three conference passes at 450 pounds each\n- Two nights at a hotel near the venue\n- Return train tickets from Manchester\n\nThe total comes to roughly 2,600 pounds. I believe the networking alone will pay for itself. Could you approve this from the training budget? I will share a short write-up with the wider team afterwards.\n\nKind regards,\nDaniel"
+          ],
+          "held_out": [
+            "Hi Jordan,\n\nHope you're well and looking forward to Monday.\n\nWelcome to the team. To help you settle in, here is what your first week will look like:\n\n- Monday morning: IT setup and a tour of the office\n- Tuesday and Wednesday: product training with the solutions team\n- Thursday: shadowing Sarah on client calls\n- Friday: a catch-up with me to agree your first targets\n\nDon't worry about learning everything at once. Everyone is very approachable, so please ask questions whenever you need to. Your laptop and access card will be ready at reception.\n\nKind regards,\nDaniel",
+            "Dear Martin,\n\nI hope you're well.\n\nI wanted to apologise personally for the error on your latest invoice. You were charged for 40 licences instead of the 30 we agreed, and I completely understand your frustration.\n\nOur finance team has issued a credit note for the difference, which you should receive by the end of the week. I have also put a check in place so this does not happen again on future renewals.\n\nThank you for your patience, and please let me know if there is anything else I can do.\n\nKind regards,\nDaniel",
+            "Dear Victoria,\n\nHope you're well.\n\nFollowing our call this morning, I have put together the pricing options we discussed for your team of 25 users:\n\n- Standard plan: 32 pounds per user per month\n- Professional plan: 45 pounds per user per month, including advanced reporting\n- A 10 per cent discount on either plan for a two-year agreement\n\nBased on what you told me about your reporting needs, I would recommend the Professional plan. I am happy to arrange a trial so your team can test it first.\n\nKind regards,\nDaniel",
+            "Hi Andy,\n\nHope you're well.\n\nI am running the Manchester half marathon in April to raise money for the local children's hospice, and I wondered whether your company might be interested in sponsoring the team. We are a group of eight from the office, and we will be wearing branded shirts on the day.\n\nLast year the office raised just over 3,000 pounds for the same cause. Even a small contribution would make a real difference. I am happy to send over more details, including how the money will be used.\n\nKind regards,\nDaniel",
+            "Hi Sophie,\n\nHope you're well.\n\nAhead of our quarterly business review next Tuesday, I wanted to share the agenda so your team can prepare:\n\n- Review of usage and adoption over the last quarter\n- Feedback on the new integration with your finance system\n- Plans for rolling out to the Leeds office\n\nWe have set aside 90 minutes, and lunch will be provided for everyone attending. If there is anything else you would like to cover, just let me know and I will add it to the list before Monday.\n\nKind regards,\nDaniel",
+            "Dear Rebecca,\n\nI hope this finds you well.\n\nThank you very much for inviting me to speak at the Northern Sales Leaders breakfast in March. I would be delighted to take part.\n\nI would suggest a session on building a sales team from scratch, drawing on my experience of growing our team from four people to over twenty in three years. I can keep it to around 25 minutes with time for questions afterwards. Please let me know the timings and any technical requirements. It would be great to know the expected audience size as well.\n\nKind regards,\nDaniel"
+          ],
+          "cases": [
+            {
+              "thread": [
+                {"from": "them", "name": "Emily", "subject": "Questions about your platform", "text": "Hi Daniel,\n\nThanks for the demo last week. The team liked what they saw. Before we take this to our MD, could you confirm whether the platform integrates with our existing accounting software, and what implementation would involve?\n\nBest,\nEmily"},
+                {"from": "me", "text": "Hi Emily,\n\nHope you're well.\n\nGreat to hear the team enjoyed the demo. Yes, we integrate with all the major accounting packages, including the one you are using.\n\nImplementation usually involves:\n\n- A kick-off call to map your current processes\n- Data migration, which our team handles for you\n- Two training sessions for your users\n\nMost clients are fully live within four weeks. We also provide a dedicated account manager for the first three months. Let me know if you have any other questions before you speak to your MD.\n\nKind regards,\nDaniel"},
+                {"from": "them", "name": "Emily", "text": "Hi Daniel,\n\nThat's really helpful, thank you. Our MD is keen but has asked whether we could start with just the finance team as a pilot, around 10 users, before committing to the full rollout. Is that something you offer?\n\nThanks,\nEmily"}
+              ],
+              "reply": "Hi Emily,\n\nHope you're well.\n\nAbsolutely, a pilot is a sensible way to start and we do this with a lot of clients. For a 10-user pilot we would suggest:\n\n- A three-month term at the standard per-user price\n- Full implementation support, as with a normal rollout\n- A review meeting at the end to agree next steps\n\nIf you decide to roll out more widely, the pilot fees can be credited against the first year of the full contract. Shall I send over a short pilot agreement for your MD to review?\n\nKind regards,\nDaniel"
+            },
+            {
+              "thread": [
+                {"from": "them", "name": "Kate", "subject": "Exhibiting at the Retail Growth Summit", "text": "Dear Daniel,\n\nI'm reaching out on behalf of the Retail Growth Summit, taking place in Birmingham on 22 May. We are expecting over 400 senior retail leaders this year.\n\nWe still have a small number of exhibitor stands available, starting at £4,500. Given your work with retail clients, I thought it might be of interest.\n\nKind regards,\nKate Morrison\nPartnerships Manager"},
+                {"from": "them", "name": "Kate", "text": "Hi Daniel,\n\nJust following up on my previous email. We have two stands left and an early booking discount of 15% until the end of the month. Happy to send the floor plan if useful.\n\nBest wishes,\nKate"}
+              ],
+              "reply": "Dear Kate,\n\nHope you're well.\n\nThank you for following up, and apologies for the slow reply. The summit does sound like a good fit for us, as retail is one of our key growth areas this year.\n\nCould you send over the floor plan and the attendee breakdown by job title? I would also like to understand what is included in the stand price, for example furniture, power and lead scanning.\n\nOnce I have those details I will discuss it with our marketing team and come back to you before the discount deadline.\n\nKind regards,\nDaniel"
+            },
+            {
+              "thread": [
+                {"from": "them", "name": "Sarah", "subject": "Career development", "text": "Hi Daniel,\n\nI'd like to set up some time to talk about my career development. I've been in the Account Executive role for two and a half years now and I feel ready for a senior position. I've exceeded target in the last six quarters.\n\nThanks,\nSarah"},
+                {"from": "me", "text": "Hi Sarah,\n\nHope you're well.\n\nThank you for raising this, and I am really glad you did. Your results over the last eighteen months speak for themselves, and I agree it is the right time to talk about your next step.\n\nI have put 45 minutes in the diary for Thursday afternoon. Before then, it would help if you could jot down what you see as your main strengths and where you would like to develop further. We can use that as the starting point for the conversation.\n\nKind regards,\nDaniel"},
+                {"from": "them", "name": "Sarah", "text": "Hi Daniel,\n\nThanks for Thursday, I found it really useful. You mentioned there might be a Senior AE opening in the new year. Could you let me know what the next steps and timeline would look like, so I can prepare?\n\nThanks again,\nSarah"}
+              ],
+              "reply": "Hi Sarah,\n\nHope you're well.\n\nThanks for a great conversation on Thursday. The Senior AE role will be approved in the January budget, and I would expect the process to look like this:\n\n- Formal application by mid-January\n- A short presentation on your strategy for two key accounts\n- A final conversation with myself and Rachel\n\nWe should have a decision by the end of February. In the meantime, I would suggest taking the lead on the Harrison renewal, as it will give you a strong example to talk about.\n\nKind regards,\nDaniel"
+            },
+            {
+              "thread": [
+                {"from": "them", "name": "Michael", "subject": "Sales leadership opportunity", "text": "Dear Daniel,\n\nI hope you don't mind me getting in touch. I'm working with a fast-growing software business in Leeds that is looking for a VP of Sales to build out their UK team. Your experience scaling teams in the North West stood out.\n\nWould you be open to a confidential conversation?\n\nBest regards,\nMichael Grant\nGrant & Hale Search"},
+                {"from": "them", "name": "Michael", "text": "Hi Daniel,\n\nA quick follow-up. The package is in the region of £140k base plus equity, and the role is hybrid with two days a week in Leeds.\n\nBest,\nMichael"}
+              ],
+              "reply": "Dear Michael,\n\nHope you're well.\n\nThank you for thinking of me, and for sharing the details of the package. I am very happy in my current role and am not actively looking to move at the moment.\n\nThat said, I am always open to hearing about interesting opportunities. If you are happy to share the company name and a bit more about their growth plans, I would be willing to have a short, confidential call next week. Could you also let me know how long the process is expected to take?\n\nKind regards,\nDaniel"
+            },
+            {
+              "thread": [
+                {"from": "them", "name": "Paul", "subject": "Support response times", "text": "Hi Daniel,\n\nI need to raise a concern. Over the last month, our support tickets have taken an average of three days to get a response. This is affecting our warehouse team and frankly isn't what we signed up for.\n\nRegards,\nPaul Henderson\nOperations Director"},
+                {"from": "me", "text": "Dear Paul,\n\nI hope you're well.\n\nThank you for letting me know, and I am sorry that your team has had this experience. Three days is not acceptable and is well outside the service levels in your contract.\n\nI have raised this with our Head of Support this morning and asked for a full review of your recent tickets. I will come back to you by Friday with what went wrong and what we are doing to fix it. In the meantime, please send any urgent issues directly to me.\n\nKind regards,\nDaniel"},
+                {"from": "them", "name": "Paul", "text": "Daniel,\n\nThanks for the quick reply. I'll wait for Friday. In the meantime, we have two urgent tickets open about the barcode scanners. Can you make sure someone picks those up today?\n\nPaul"}
+              ],
+              "reply": "Dear Paul,\n\nHope you're well.\n\nI have spoken to the support team and both barcode scanner tickets are now with a senior engineer, who will call your warehouse manager this afternoon.\n\nTo make sure nothing else slips while we complete the review, we have put the following in place for your account:\n\n- A named support contact for all new tickets\n- A four-hour response time on anything marked urgent\n- A short weekly update from me until things are back on track\n\nI will still send the full review on Friday as promised.\n\nKind regards,\nDaniel"
+            }
+          ]
+        },
+        "linkedin": {
+          "style": "Enthusiastic, 30-70 words, starts with 'Hi {first name},' or 'Thanks for reaching out, {first name}!', 1-3 exclamation marks, exactly one emoji from 🚀 🙏 💪, ends with 'Best, Daniel'.",
+          "samples": [
+            "Thanks for reaching out, Chloe! Always happy to connect with people building sales teams in the North. I'd love to hear more about what you're working on, so let's grab a virtual coffee next week 🚀\n\nBest, Daniel",
+            "Hi Liam, congratulations on the new role at Calderbrook! That's a fantastic move and well deserved after the year you've had. Let me know if I can help with anything as you settle in 💪\n\nBest, Daniel",
+            "Hi Aisha, thank you so much for the recommendation! It means a lot coming from someone I respect as much as you. Hope we get to work together again soon, it was a brilliant few years 🙏\n\nBest, Daniel",
+            "Thanks for reaching out, Marcus! I appreciate you thinking of me. I'm really happy where I am at the moment, but I'd be glad to stay in touch for the future and hear how the search goes 🙏\n\nBest, Daniel",
+            "Hi Grace, great to hear from you! We're always on the lookout for strong SDRs. Send over your CV and I'll make sure it lands with the right hiring manager this week 💪\n\nBest, Daniel",
+            "Hi Ollie, thanks for the message! We've already got a sales engagement tool we're happy with, so it's not the right time for us. Best of luck with the launch though 🚀\n\nBest, Daniel",
+            "Thanks for reaching out, Hannah! I'd be delighted to speak on the panel in March. Could you send over the details and the other speakers? Really looking forward to it 🚀\n\nBest, Daniel",
+            "Hi Josh, brilliant to see your team smash its Q3 numbers! Your post on discovery calls was spot on as well. Would love to swap notes over a coffee when you're next in Manchester 💪\n\nBest, Daniel",
+            "Hi Ella, absolutely, I'd be happy to mentor someone new to B2B sales. Let's start with a 30-minute call next week and see how we get on from there! 🙏\n\nBest, Daniel",
+            "Thanks for reaching out, Sam! I'm not the right person for marketing tools, but I've passed your details on to our Head of Marketing, who'll be in touch if there's a fit 🙏\n\nBest, Daniel",
+            "Hi Freya, thank you for including our team in your report! The section on pipeline hygiene was really useful, and I've already shared it with the whole team 🚀\n\nBest, Daniel",
+            "Hi Dev, great to reconnect after all these years! Still in Manchester and still in sales, now leading a team of twenty. Would be great to catch up properly soon 💪\n\nBest, Daniel"
+          ],
+          "held_out": [
+            "Thanks for reaching out, Isla! Happy to share a few thoughts on building a sales playbook. I've got some time on Thursday afternoon if that works for a quick call 🙏\n\nBest, Daniel",
+            "Hi Connor, congratulations on closing your seed round! Huge milestone for the team. If you need any intros to sales leaders in the North West, just shout 🚀\n\nBest, Daniel",
+            "Hi Maria, thank you for the kind words about the webinar! I'll share the slides and the recording with everyone who registered by the end of the day 🙏\n\nBest, Daniel",
+            "Thanks for reaching out, Kieran! We're not hiring for that role right now, but keep an eye on our careers page as we'll be growing the team in spring 💪\n\nBest, Daniel",
+            "Hi Zoe, I really enjoyed your talk at the summit yesterday! The point about listening more than pitching really landed with my team, and we're already trying it 💪\n\nBest, Daniel",
+            "Hi Leon, appreciate the offer! We've just renewed with our data provider for another year, so it's not one for us right now. Good luck with it 🚀\n\nBest, Daniel"
+          ],
+          "cases": [
+            {
+              "thread": [
+                {"from": "them", "name": "Marcus", "text": "Hi Daniel, I'm working on a Head of Sales role for a Series B fintech in Manchester. Would you be open to hearing more?"},
+                {"from": "me", "text": "Thanks for reaching out, Marcus! I'm happy in my current role, but I'm always open to a conversation. What's the team size and remit, and who would the role report to? 🙏\n\nBest, Daniel"},
+                {"from": "them", "name": "Marcus", "text": "Great question! They have 15 reps today and want to double that in 18 months. You'd report to the CEO. Base is £120k plus equity. Free for a call Thursday?"}
+              ],
+              "reply": "Hi Marcus, thanks for the detail! That's an exciting growth plan and the remit sounds interesting. Thursday after 4pm works for me, so feel free to send over an invite 🚀\n\nBest, Daniel"
+            },
+            {
+              "thread": [
+                {"from": "them", "name": "Nadia", "text": "Hi Daniel, I'm the founder of Peakline, a small logistics software startup. We're about to hire our first salesperson and I'd love your advice on what to look for. Could I buy you a coffee?"},
+                {"from": "them", "name": "Nadia", "text": "Totally understand if you're too busy!"}
+              ],
+              "reply": "Hi Nadia, not too busy at all, I'd be glad to help! Hiring your first salesperson is a big decision and worth getting right. I'm free for a coffee in town next Wednesday morning, if that suits 💪\n\nBest, Daniel"
+            },
+            {
+              "thread": [
+                {"from": "them", "name": "Aisha", "text": "Daniel! Long time no speak. I've just moved to Manchester for a new role. Fancy a catch-up?"},
+                {"from": "me", "text": "Hi Aisha, brilliant news, welcome to Manchester! It would be great to catch up and hear all about the new role. How are you finding the city so far? 💪\n\nBest, Daniel"},
+                {"from": "them", "name": "Aisha", "text": "Loving it so far, apart from the rain! Free for lunch next Friday? I'm based near Piccadilly."}
+              ],
+              "reply": "Hi Aisha, Friday lunch sounds perfect, and the rain gets easier, I promise! There's a great little Italian place five minutes from Piccadilly. Shall we say 12:30? I'll book a table for us 🙏\n\nBest, Daniel"
+            },
+            {
+              "thread": [
+                {"from": "them", "name": "Josh", "text": "Great post Daniel. Curious, do you hire for industry experience or attitude first?"},
+                {"from": "them", "name": "Josh", "text": "Asking because we're about to hire two reps with no software background."}
+              ],
+              "reply": "Hi Josh, great question! Attitude first, every time. You can teach someone an industry in a few months, but curiosity and resilience are much harder to coach on the job 💪\n\nBest, Daniel"
+            },
+            {
+              "thread": [
+                {"from": "them", "name": "Gavin", "text": "Hi Daniel, we help sales teams book 30% more meetings with AI-powered outreach. Would you be open to a 15-minute demo?"},
+                {"from": "me", "text": "Hi Gavin, thanks for the message! Could you share a couple of case studies from B2B teams of a similar size to ours before we book anything in? 🙏\n\nBest, Daniel"},
+                {"from": "them", "name": "Gavin", "text": "Of course! Here are two: a 40-person team in Leeds and a software firm in Bristol, both up over 25% in booked meetings within a quarter. Does Tuesday at 2pm work?"}
+              ],
+              "reply": "Hi Gavin, thanks for sending those over! The results look strong. Tuesday at 2pm works, and I'll bring our sales ops lead along so we can look at the integration side too 🚀\n\nBest, Daniel"
+            }
+          ]
+        },
+        "x": {
+          "style": "Capitalised, punchy, 10-30 words, at least one exclamation mark, one or two hashtags at the end such as #sales #leadership #B2B #growth, no other emoji except an occasional 🚀.",
+          "samples": [
+            "Your pipeline is only as good as your last discovery call. Ask better questions and stop pitching so early! #sales #B2B",
+            "Huge congratulations to the team for smashing Q3 target by 18 per cent! Proud doesn't even cover it 🚀 #leadership #sales",
+            "Hot take: the best sales managers spend more time coaching than forecasting. Fight me! #leadership",
+            "Cold calling isn't dead. Lazy cold calling is dead! Do your research first and people will actually listen. #sales #prospecting",
+            "Just hired our 20th rep. Three years ago it was me and a laptop in a co-working space! #growth #startups",
+            "Reminder: a no today is often a yes in six months. Keep the relationship warm! #B2B #sales",
+            "Spent the morning shadowing calls with our newest SDRs. The energy in that room is unreal! #leadership #hiring",
+            "If your CRM is a mess, your forecast is fiction. Clean data wins deals! #salesops #B2B",
+            "Brilliant day at the Northern Sales Summit! Great speakers, better conversations, and far too much coffee 🚀 #sales #networking",
+            "Stop discounting at the end of the quarter. It trains your buyers to wait! #sales #pricing",
+            "The best closers I know are also the best listeners. Talk less, learn more! #sales",
+            "Monday motivation: one more call, one more email, one more follow-up. Consistency beats talent every single time! #growth #mindset"
+          ],
+          "held_out": [
+            "Your sales team is only as strong as its onboarding. Invest properly in the first 90 days! #leadership #sales",
+            "Closed our biggest deal of the year this afternoon. Eighteen months of patience finally paid off! 🚀 #B2B #sales",
+            "Nobody ever regretted preparing too much for a big negotiation. Do the homework! #sales #negotiation",
+            "Remote selling works, but nothing beats sitting across the table from a client. Get out there! #sales #B2B",
+            "Celebrating five years at the company today! Grateful for every rep who has trusted me to lead them. #leadership",
+            "Forecast calls should be about deals, not feelings. Bring evidence or bring nothing! #salesops #leadership"
+          ],
+          "cases": [
+            {
+              "thread": [
+                {"from": "them", "name": "@salesguru_sam", "text": "Cold email is dead in 2026. Social selling is the only way."},
+                {"from": "me", "text": "Strongly disagree! Bad cold email is dead. Relevant, well researched cold email still books meetings every week. #sales #B2B"},
+                {"from": "them", "name": "@salesguru_sam", "text": "Fair, but what reply rates are you actually seeing?"}
+              ],
+              "reply": "Around 9 per cent on tightly targeted lists of under 200 contacts. Relevance beats volume every time! #sales #outbound"
+            },
+            {
+              "thread": [
+                {"from": "them", "name": "@northern_ops", "text": "Hiring my first sales leader. What's the one trait you'd never compromise on?"},
+                {"from": "them", "name": "@talentkate", "text": "Following this, great question"}
+              ],
+              "reply": "Coachability, without question! Skills can be taught, but someone who won't take feedback will hold back the whole team. #leadership #hiring"
+            },
+            {
+              "thread": [
+                {"from": "them", "name": "@b2b_becca", "text": "Unpopular opinion: sales kick-offs are an expensive waste of time."},
+                {"from": "me", "text": "Only if they're just slides and speeches! Make them about skills and the team will thank you. #sales #leadership"},
+                {"from": "them", "name": "@b2b_becca", "text": "Ok, so what does a good one look like to you?"}
+              ],
+              "reply": "Live role plays, real customer stories and a proper night out! Two days, zero death by slides. #salesKickoff #leadership"
+            },
+            {
+              "thread": [
+                {"from": "them", "name": "@growthgaz", "text": "Just closed our first enterprise deal after 14 months of work. Feels unreal."},
+                {"from": "them", "name": "@growthgaz", "text": "Any tips for keeping a big client happy in year one?"}
+              ],
+              "reply": "Massive congratulations! Over-communicate in the first 90 days and get a quarterly review in the diary straight away 🚀 #B2B #growth"
+            },
+            {
+              "thread": [
+                {"from": "them", "name": "@revops_rob", "text": "Sales teams should own their own data quality. Not RevOps."},
+                {"from": "me", "text": "Agree completely! If reps don't trust the CRM, they'll never update it properly. #salesops"},
+                {"from": "them", "name": "@revops_rob", "text": "So how do you get reps to actually care about it?"}
+              ],
+              "reply": "Make it count! We only discuss deals in pipeline reviews if the CRM is up to date. Behaviour changed within a month. #salesops #leadership"
+            }
+          ]
+        },
+        "agent": {
+          "style": "Proper capitalisation and full stops, starts with 'Could you' or 'Please' in about two thirds of prompts, 25-80 words, polite, about half include a short numbered list ('1. ', '2. ') on separate lines, always ends with 'Thanks.', British spelling, no emoji.",
+          "samples": [
+            "Could you export all open opportunities from the CRM into a spreadsheet, grouped by account owner. I only need deals above £10,000 with an expected close date this quarter. Thanks.",
+            "Please draft a proposal for Harlow Freight based on the notes in the shared folder. It should cover:\n1. The three-year licence with annual billing.\n2. Onboarding support for their two depots.\n3. A ten per cent discount if they sign before the end of March.\nKeep the tone friendly but professional. Thanks.",
+            "Could you put together a short summary of last month's pipeline for the leadership meeting. Focus on new deals added, deals lost and the main reasons we lost them. One page is plenty. Thanks.",
+            "Please clean up the contacts export from the CRM before I send it to marketing.\n1. Remove duplicates by email address.\n2. Standardise the job titles where you can.\n3. Flag anyone without a company name.\nSave the result as a new file and leave the original untouched. Thanks.",
+            "I've added the Q3 targets to the sales folder. Could you compare them with actual bookings by region and highlight where we are more than fifteen per cent behind. A simple table will do. Thanks.",
+            "Could you update the pricing section of the Kestrel Homes proposal with the new figures:\n1. Standard plan at £45 per user per month.\n2. Premium plan at £70 per user per month.\n3. Implementation fee of £3,500.\nPlease also check that the totals still add up. Thanks.",
+            "The weekly forecast report takes me far too long every Monday. Could you write a script that reads the CRM export and produces:\n1. Totals by forecast category.\n2. Movement since last week.\n3. Deals that slipped to next month.\nThanks.",
+            "Please analyse the win rates for the last two quarters and break them down by:\n1. Lead source.\n2. Deal size band.\n3. Sales rep.\nI'd like to see which channels we should prioritise next year. Thanks.",
+            "Could you tidy up the formatting in the Brindle & Co proposal. The headings are inconsistent and the logo on the cover page looks stretched. Please keep our brand colours and use the standard template. Thanks.",
+            "The revenue report went down well with the board yesterday. Could you now add a chart showing revenue by quarter for the last two years, using our brand colours so it drops straight into the slides. Thanks.",
+            "Please create a renewal list for the account managers with every customer whose contract ends in the next ninety days. Include:\n1. Account name and owner.\n2. Contract value.\n3. Renewal date.\n4. Any open support tickets.\nSort it by renewal date. Thanks.",
+            "Two reps have queried their September commission. Could you check the calculations in the spreadsheet and confirm the tiers were applied correctly before payroll runs on Friday. Thanks."
+          ],
+          "held_out": [
+            "Could you build a one-page summary of the Northgate Logistics account for my meeting on Thursday. Include their current spend, open opportunities and any complaints logged this year. Thanks.",
+            "Please draft a follow-up proposal for Ashby Foods after today's call. They asked for:\n1. A pilot at one site for three months.\n2. Monthly rather than annual billing.\n3. A named account manager.\nKeep it under two pages. Thanks.",
+            "The pipeline export shows the wrong currency for the Dublin deals. Could you convert those rows from euros to pounds using last month's average rate and recalculate the totals. Thanks.",
+            "Could you prepare the quarterly sales report in the usual format with these changes:\n1. Add a section on new logos.\n2. Remove the regional map.\n3. Show targets alongside actuals for each rep.\nThanks.",
+            "Please go through the lost deals from the last six months and summarise the most common objections. I'd like to share the findings with the team at Monday's meeting. Thanks.",
+            "I've uploaded the attendee list from the trade show. Could you match it against the CRM and then:\n1. Flag anyone who is already a customer.\n2. Add the rest as new leads.\n3. Assign them all to Sarah.\nThanks."
+          ],
+          "cases": [
+            {
+              "thread": [
+                {"from": "me", "text": "Could you export every deal we closed in 2026 from the CRM and build a summary by sector and by sales rep. I need it for the annual review next week. Thanks."},
+                {"from": "them", "name": "Claude Code", "text": "I've exported 214 closed-won deals from `crm_export_2026.csv` and built `annual_summary.xlsx` with two tabs. The sector tab shows Logistics leading on revenue (£1.42m across 38 deals), followed by Manufacturing (£1.07m) and Retail (£0.81m). The rep tab shows total revenue, deal count and average deal size for each rep. One issue: 17 deals have no sector recorded in the CRM, worth £186,000 in total. For now they are grouped under \"Unassigned\". Would you like me to infer the sector from the company names, or leave them as they are?"}
+              ],
+              "reply": "Please leave them as Unassigned for now, as I'd rather not guess. Could you also add a separate tab listing those 17 deals with:\n1. Company name.\n2. Deal value.\n3. Sales rep.\nThe reps can then fill in the sectors themselves. Thanks."
+            },
+            {
+              "thread": [
+                {"from": "me", "text": "Please draft a proposal for Merrow Packaging using the template in the proposals folder. They want:\n1. Forty user licences.\n2. Integration with their ERP.\n3. Training for their two regional teams.\nThanks."},
+                {"from": "them", "name": "Codex", "text": "I've drafted `Merrow_Packaging_Proposal_v1.docx` from the standard template. It covers 40 user licences on the Premium plan, the ERP integration as a fixed-scope project, and two half-day training sessions, one for each regional team. Pricing comes to £33,600 per year plus a one-off £6,500 for integration and training. I wasn't sure which ERP they use, so I've written that section generically for now."},
+                {"from": "me", "text": "They use Ledgerline for their ERP. Could you update that section accordingly and add a short case study from a similar customer, ideally one in packaging or manufacturing. Thanks."},
+                {"from": "them", "name": "Codex", "text": "Updated the integration section to reference Ledgerline specifically, including our standard connector and a two-week setup estimate. For the case study I found two candidates in `case_studies/`: Pennine Print (manufacturing, 55 users, order processing time cut by 30 per cent) and Calder Systems (engineering, 25 users, but its results section is still marked as draft). I've added Pennine Print on page 4. The proposal now runs to seven pages. Shall I export a PDF as well, or do you want to review the Word file first?"}
+              ],
+              "reply": "I'll review the Word file first. Please also double-check that the Pennine Print figures match the published case study on our website before I send anything out. Thanks."
+            },
+            {
+              "thread": [
+                {"from": "me", "text": "Please build the monthly sales report from the CRM data, covering bookings, pipeline coverage and the top ten deals. Use the same layout as the March report in the reports folder. Thanks."},
+                {"from": "them", "name": "Claude Code", "text": "I've generated `sales_report_april.xlsx` in the same layout as March. Bookings were £412,000 against a target of £450,000 (92 per cent). Pipeline coverage for next quarter is 2.8 times target. The top ten deals tab lists each deal with its owner, stage and expected close date. I noticed that three of the top ten deals have close dates in the past but are still marked as open, which inflates the coverage figure slightly. Should I exclude them from the coverage calculation, or keep the report consistent with how March was done?"}
+              ],
+              "reply": "Could you exclude them from the coverage figure and add a note explaining why. Please also:\n1. List the three deals separately with their owners.\n2. Show coverage both with and without them.\nThanks."
+            },
+            {
+              "thread": [
+                {"from": "me", "text": "Could you clean up the leads export from last week's webinar. There are a lot of duplicates and some of the company names are written in different ways. Thanks."},
+                {"from": "them", "name": "Codex", "text": "Cleaned `webinar_leads.csv` and saved the result as `webinar_leads_clean.csv`. The file started with 1,240 rows and I removed 312 exact duplicates by email address. I then standardised 86 company names, so \"Thistle Labs Ltd\", \"thistle labs\" and \"Thistle Laboratories\" are now all \"Thistle Labs\". There are still 41 rows with personal email addresses and no company name. I've kept those and tagged them \"needs review\". The original file is unchanged."}
+              ],
+              "reply": "That looks good. Please remove the 41 personal email rows entirely, as marketing cannot use them, and then import the clean file into the CRM as a new campaign list called Webinar November. Thanks."
+            },
+            {
+              "thread": [
+                {"from": "me", "text": "Please prepare a one-page comparison of our three pricing tiers for the sales team. It should show the features, usage limits and price per user for each tier side by side. Thanks."},
+                {"from": "them", "name": "Claude Code", "text": "I've created `pricing_comparison.pdf` with the Starter, Team and Enterprise tiers side by side. It lists 18 features with ticks, the usage limits for storage and API calls, and the monthly and annual price per user. I've used the brand colours and the new logo from the marketing folder. One small thing: the pricing page on the website still shows the old Team price of £32 rather than £35, so you may want to let marketing know."},
+                {"from": "me", "text": "Good spot, I'll let marketing know. Could you also add a short section at the bottom with the three most common objections for each tier and a suggested response to each. Thanks."},
+                {"from": "them", "name": "Claude Code", "text": "Added an objections section below the comparison table. For each tier I've listed the three most frequent objections from the lost-deal notes in the CRM, each with a suggested response of one or two sentences. For example, the top objection for Starter is \"no single sign-on\", and the response points to the Team tier as the upgrade path. The document now runs to a page and a half. Do you want me to trim it back to one page by shortening the responses, or is a second page acceptable?"}
+              ],
+              "reply": "Please trim it back to one page, as the team will want to print it. Shorten the responses rather than removing any objections, and keep the comparison table exactly as it is. Thanks."
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "priya",
+      "name": "Priya Raman",
+      "about": "Staff software engineer in Berlin; terse on every platform, declines or redirects politely, technical on X.",
+      "platforms": {
+        "whatsapp": {
+          "style": "Lowercase, 1-6 words, no emoji, no greetings, ends without punctuation except a question mark for questions.",
+          "samples": [
+            "ok",
+            "yep",
+            "on it",
+            "sure, 7?",
+            "running late, 10 min",
+            "can't tonight, deploy",
+            "sounds good",
+            "which station?",
+            "bought the oat milk",
+            "call you after standup",
+            "no, tuesday works better",
+            "thanks, got it"
+          ],
+          "held_out": [
+            "sure",
+            "landed",
+            "can you send the address?",
+            "fine by me",
+            "in 5",
+            "nope, already paid"
+          ],
+          "cases": [
+            {
+              "thread": [
+                {"from": "them", "name": "Jonas", "text": "climbing tonight?"},
+                {"from": "me", "text": "maybe, what time?"},
+                {"from": "them", "name": "Jonas", "text": "thinking 7 at the usual gym, then food after"}
+              ],
+              "reply": "ok, 7 works"
+            },
+            {
+              "thread": [
+                {"from": "them", "name": "Amma", "text": "Did you eat?"},
+                {"from": "them", "name": "Amma", "text": "Your father is asking if you are coming home for the long weekend in November"}
+              ],
+              "reply": "yes. booked flights already"
+            },
+            {
+              "thread": [
+                {"from": "them", "name": "Lena", "text": "the dishwasher is broken again"},
+                {"from": "me", "text": "error code?"},
+                {"from": "them", "name": "Lena", "text": "E24. landlord says he can come thursday or saturday morning"}
+              ],
+              "reply": "saturday, i'm in office thursday"
+            },
+            {
+              "thread": [
+                {"from": "them", "name": "Marco", "text": "prod alerts firing on the payments service, are you around?"},
+                {"from": "them", "name": "Marco", "text": "looks like the db connection pool again"}
+              ],
+              "reply": "on it, opening laptop"
+            },
+            {
+              "thread": [
+                {"from": "them", "name": "Aditi", "text": "are you coming to my birthday dinner on the 12th?"},
+                {"from": "me", "text": "yes, where?"},
+                {"from": "them", "name": "Aditi", "text": "that korean place in kreuzberg, 8pm. can you bring the cake from the bakery near you?"}
+              ],
+              "reply": "sure, chocolate one?"
+            }
+          ]
+        },
+        "email": {
+          "style": "No greeting except '{first name} -' on the first line, then terse sentences or '- ' bullets, 25-70 words, no exclamation marks, ends with 'Thanks,' and 'P' on the next line.",
+          "samples": [
+            "Marco -\n\nReviewed the migration plan. Two concerns:\n- no rollback step for the index change\n- batch size of 50k will lock the table too long\n\nCan you split it into 5k batches and add a rollback section? I'll approve after that.\n\nThanks,\nP",
+            "Anja -\n\nCan't make the Thursday sync, it conflicts with the incident review.\n\nStatus from my side: auth refactor is done, load tests start Monday. No blockers. Notes are in the team doc.\n\nThanks,\nP",
+            "Tobias -\n\nDeclining the architecture council invite for this quarter. I'm on call and leading the storage migration.\n\nSuggest Lena instead. She knows the event pipeline better than I do.\n\nThanks,\nP",
+            "Hannah -\n\nFeedback for the backend candidate:\n- strong on concurrency, clear reasoning\n- weak on testing, wrote none unless prompted\n- communicates well under pressure\n\nLean hire for mid-level. Not senior yet.\n\nThanks,\nP",
+            "Dennis -\n\nThe flaky test is a race in the cache warmup, not the network mock. Fix is in my branch and needs one approval.\n\nShould unblock the release train.\n\nThanks,\nP",
+            "Karin -\n\nConfirming the talk on the 14th. 30 minutes on moving from cron jobs to a queue.\n\nI need a projector with HDMI. No slide review needed on your side.\n\nThanks,\nP",
+            "Jens -\n\nHeating has been off since Sunday. Radiators are cold in all rooms, hot water still works.\n\nI'm home Tuesday and Wednesday after 6. Please confirm a time for the technician.\n\nThanks,\nP",
+            "Julia -\n\nBudget request for next quarter:\n- 2 more CI runners\n- staging DB upgrade\n- conference ticket for Omar\n\nAround 9k in total. Breakdown is in the planning sheet.\n\nThanks,\nP",
+            "Felix -\n\nPostmortem draft is in the shared folder. Root cause: expired cert on the internal proxy. All action items have owners.\n\nPlease review by Friday so we can close it next week.\n\nThanks,\nP",
+            "Omar -\n\nGood first PR. Comments are inline. Main point: don't catch generic exceptions, let them surface to the handler.\n\nMerge once tests pass and the linter is green. Nice work.\n\nThanks,\nP",
+            "Lukas -\n\nI'll skip the vendor call. Our requirements haven't changed:\n- SSO\n- audit logs\n- data stays in the EU\n\nIf they can't do all three, no need to continue.\n\nThanks,\nP",
+            "Mira -\n\nI'll take your on-call shift on the 22nd. You take my week in March in return.\n\nUpdated the schedule and the pager rotation already. Nothing else needed.\n\nThanks,\nP"
+          ],
+          "held_out": [
+            "Rahul -\n\nPage load regression is from the new analytics script. Adds 400ms on mobile.\n\nOptions:\n- load it async\n- drop it\n\nI'd drop it. Your call.\n\nThanks,\nP",
+            "Sophie -\n\nI won't be at the offsite on the 3rd. Visa appointment, can't move it.\n\nSend me the slides and the notes afterwards. I'll add comments async by Monday.\n\nThanks,\nP",
+            "Gavin -\n\nSandbox API keys are in the vault under team-payments. Don't paste them in chat or tickets.\n\nPing me if access fails. Keys rotate every 30 days, so don't hardcode them.\n\nThanks,\nP",
+            "Nina -\n\nRecommendation letter for Jakob is attached. Short version: best junior engineer I've worked with. He's ready for a mid-level role. Happy to take a call if you need more.\n\nThanks,\nP",
+            "Clara -\n\nRe the RFC: agree with the direction. Two asks:\n- add a section on backfill\n- define the SLO before we build\n\nThen it's an approve from me.\n\nThanks,\nP",
+            "Matteo -\n\nCancelling my gym membership from the end of January. Member number is 48213.\n\nPlease confirm by email. No need to call. Final direct debit should be January, nothing after that.\n\nThanks,\nP"
+          ],
+          "cases": [
+            {
+              "thread": [
+                {"from": "them", "name": "Anja", "subject": "Estimate for search rewrite", "text": "Hi Priya,\n\nLeadership is asking for a rough estimate on the search rewrite so they can plan Q2. Ballpark is fine. Could you send something by Wednesday?\n\nThanks,\nAnja"},
+                {"from": "me", "text": "Anja -\n\nRough estimate: 8 to 10 weeks with two engineers. Biggest unknown is the ranking migration.\n\nI'll have a better number after a one week spike. Want me to start it?\n\nThanks,\nP"},
+                {"from": "them", "name": "Anja", "text": "Hi Priya,\n\nYes, please start the spike next Monday. One more question from leadership: could we ship a smaller version by end of March, even if ranking stays the same?\n\nBest,\nAnja"}
+              ],
+              "reply": "Anja -\n\nYes, if ranking stays as is. End of March gets us:\n- new index and query API\n- same ranking as today\n- no personalisation\n\nRisk is low. Spike will confirm.\n\nThanks,\nP"
+            },
+            {
+              "thread": [
+                {"from": "them", "name": "Greta", "subject": "Your talk at Infra Days", "text": "Dear Priya,\n\nCongratulations, your talk 'Queues are not databases' has been accepted for Infra Days in Lisbon on 9-10 May!\n\nPlease confirm your attendance by 15 January and let us know if you need travel support.\n\nWarm regards,\nGreta\nProgram Committee"},
+                {"from": "them", "name": "Greta", "text": "Hi Priya,\n\nA quick reminder that we need your confirmation by Friday. We also need a short speaker bio, max 50 words.\n\nThanks,\nGreta"}
+              ],
+              "reply": "Greta -\n\nConfirming the talk. I'll need travel support for flights from Berlin, no hotel needed.\n\nBio: staff engineer working on data infrastructure in Berlin. Previously built event pipelines for logistics systems.\n\nThanks,\nP"
+            },
+            {
+              "thread": [
+                {"from": "them", "name": "Oliver", "subject": "Principal Engineer role", "text": "Hi Priya,\n\nI'm reaching out about a Principal Engineer role at Corvane, a Series C data platform. Fully remote within Europe, strong comp. Would you be open to a quick chat this week?\n\nBest,\nOliver"},
+                {"from": "me", "text": "Oliver -\n\nNot looking right now. What's the comp range and team size?\n\nI'd consider it later in the year if the numbers are right. Also need remote-only, no relocation.\n\nThanks,\nP"},
+                {"from": "them", "name": "Oliver", "text": "Hi Priya,\n\nThanks for coming back to me. Base is 150-175k EUR plus equity, team of 12 platform engineers. Hiring timeline is flexible, they'd be happy to wait until Q3.\n\nBest,\nOliver"}
+              ],
+              "reply": "Oliver -\n\nThat's in range. Q3 could work.\n\nSend me the job description and details on the interview process, especially the system design round. I'll reply by end of next week.\n\nThanks,\nP"
+            },
+            {
+              "thread": [
+                {"from": "them", "name": "Dennis", "subject": "Urgent review needed", "text": "Hi Priya,\n\nCould you review PR 4821 today? It fixes the duplicate charge bug and we want it out before the weekend. Sorry for the short notice.\n\nCheers,\nDennis"},
+                {"from": "them", "name": "Dennis", "text": "Hi Priya,\n\nForgot to mention: it touches the idempotency key logic, so it's a bit delicate. Tests are green.\n\nDennis"}
+              ],
+              "reply": "Dennis -\n\nReviewed. Logic is right. Two changes before merge:\n- add a test for retries after timeout\n- keep the key TTL at 24h, not 1h\n\nApproved after that. Deploy before 3pm, not after.\n\nThanks,\nP"
+            },
+            {
+              "thread": [
+                {"from": "them", "name": "Stefan", "subject": "Apartment inspection", "text": "Dear Ms Raman,\n\nWe need to inspect the smoke detectors in all apartments next week. Please let us know when you are available.\n\nKind regards,\nStefan Krüger\nProperty Management"},
+                {"from": "me", "text": "Stefan -\n\nAvailable Tuesday after 6pm or Saturday morning. Please confirm which one.\n\nAlso, the heating issue from last month is back. Same radiator, same symptoms. Please send the technician at the same visit.\n\nThanks,\nP"},
+                {"from": "them", "name": "Stefan", "text": "Dear Ms Raman,\n\nThank you. Saturday at 10:00 is confirmed. Regarding the radiator, could you describe the problem in more detail so the technician can bring the right parts?\n\nKind regards,\nStefan Krüger"}
+              ],
+              "reply": "Stefan -\n\nSaturday 10:00 works.\n\nRadiator details:\n- bedroom, under the window\n- cold at the top, warm at the bottom\n- bleeding it helps for a day or two\n\nProbably air in the system.\n\nThanks,\nP"
+            }
+          ]
+        },
+        "linkedin": {
+          "style": "First sentence is 'Hi {first name} — thanks for the note.' with the em dash, 15-40 words total, polite but brief, often declines or redirects, no emoji, no exclamation marks, ends with 'Priya'.",
+          "samples": [
+            "Hi Marta — thanks for the note. I'm not looking for a new role right now, but feel free to check back in a year.\n\nPriya",
+            "Hi Ahmed — thanks for the note. We don't buy observability tools through cold outreach. Our platform team runs evaluations once a year.\n\nPriya",
+            "Hi Leo — thanks for the note. Happy to review your resume. Send it over and I'll reply with comments by the weekend.\n\nPriya",
+            "Hi Svenja — thanks for the note. I don't do paid advisory work, but I'm glad to answer a few questions over email.\n\nPriya",
+            "Hi Kenji — thanks for the note. The team isn't hiring juniors this year. Our careers page lists the open roles.\n\nPriya",
+            "Hi Fatima — thanks for the note. I can't speak at the meetup in April, but my colleague Omar might. I'll forward this to him.\n\nPriya",
+            "Hi Paul — thanks for the note. Congrats on the launch. I'll try it on a side project and send feedback.\n\nPriya",
+            "Hi Elena — thanks for the note. Yes, I remember the queue migration work. Happy to be a reference, just let me know who will call.\n\nPriya",
+            "Hi Sander — thanks for the note. Not interested in contract work at the moment. Good luck with the search.\n\nPriya",
+            "Hi Bianca — thanks for the note. Glad the post on retries was useful. The code from the talk is linked in the comments.\n\nPriya",
+            "Hi Arjun — thanks for the note. I'm not the right contact for partnerships. Try our developer relations team, they handle integrations.\n\nPriya",
+            "Hi Tess — thanks for the note. A coffee chat works. Thursday at 5 near Alexanderplatz, if that suits you.\n\nPriya"
+          ],
+          "held_out": [
+            "Hi Noah — thanks for the note. I'm happy at my current company and not exploring other roles this year.\n\nPriya",
+            "Hi Ines — thanks for the note. We already have a vendor for security training. Please remove me from the sequence.\n\nPriya",
+            "Hi Marek — thanks for the note. Interesting problem. I'd start by measuring lock contention before changing the schema.\n\nPriya",
+            "Hi Ruth — thanks for the note. I'll pass on the podcast for now, too much on my plate this quarter.\n\nPriya",
+            "Hi Diego — thanks for the note. Yes, the team is hiring a senior backend engineer. Apply through the careers page and mention my name.\n\nPriya",
+            "Hi Laila — thanks for the note. Congrats on the promotion, well deserved after the year you had.\n\nPriya"
+          ],
+          "cases": [
+            {
+              "thread": [
+                {"from": "them", "name": "Hugo", "text": "Hi Priya, I came across your profile and think you'd be a great fit for a Staff Engineer role at a fast-growing AI startup in Munich. Open to a chat?"},
+                {"from": "me", "text": "Hi Hugo — thanks for the note. Is the role remote, and what is the salary range?\n\nPriya"},
+                {"from": "them", "name": "Hugo", "text": "It's hybrid, 3 days a week in Munich. Range is €130-150k plus equity. Would you consider relocating?"}
+              ],
+              "reply": "Hi Hugo — thanks for the note. I'm staying in Berlin, so three days in Munich won't work. Good luck with the search.\n\nPriya"
+            },
+            {
+              "thread": [
+                {"from": "them", "name": "Yusuf", "text": "Hi Priya! I'm building an open-source tool for debugging distributed traces. Would love your feedback, it's early but promising."},
+                {"from": "them", "name": "Yusuf", "text": "Here's the repo link. Even 10 minutes of your time would mean a lot."}
+              ],
+              "reply": "Hi Yusuf — thanks for the note. I'll look at the repo this weekend and open issues for anything I find.\n\nPriya"
+            },
+            {
+              "thread": [
+                {"from": "them", "name": "Elena", "text": "Priya! It's been ages. I'm interviewing at your company next week for the platform team. Any tips?"},
+                {"from": "me", "text": "Hi Elena — thanks for the note. Good to hear from you. Which round is it, system design or coding?\n\nPriya"},
+                {"from": "them", "name": "Elena", "text": "System design. I'm nervous, it's been a while since I did one of those."}
+              ],
+              "reply": "Hi Elena — thanks for the note. Ask about scale before drawing anything, and talk through trade-offs out loud. You'll be fine.\n\nPriya"
+            },
+            {
+              "thread": [
+                {"from": "them", "name": "Carla", "text": "Hi Priya, teams like yours cut their cloud bill by 30% with our cost optimisation platform. Do you have 20 minutes next week?"},
+                {"from": "me", "text": "Hi Carla — thanks for the note. Cloud spend sits with our platform lead, not me.\n\nPriya"},
+                {"from": "them", "name": "Carla", "text": "Thanks Priya! Could you introduce me to them? A warm intro would really help."}
+              ],
+              "reply": "Hi Carla — thanks for the note. I don't make intros for vendors. You can reach the team through our procurement page.\n\nPriya"
+            },
+            {
+              "thread": [
+                {"from": "them", "name": "Bianca", "text": "Great write-up on idempotency keys. How long do you keep them around before expiring?"},
+                {"from": "them", "name": "Bianca", "text": "Also, do you store them in the main DB or a cache?"}
+              ],
+              "reply": "Hi Bianca — thanks for the note. 24 hours, in the main database. A cache was faster but we lost keys during failovers.\n\nPriya"
+            }
+          ]
+        },
+        "x": {
+          "style": "Lowercase, technical, 8-35 words, uses backticks around code identifiers in about half of posts, no emoji, no hashtags, may end with a period or nothing.",
+          "samples": [
+            "most flaky tests are just race conditions you haven't been introduced to yet.",
+            "if your retry loop has no jitter you are just scheduling your own outage",
+            "reminder that `fsync` returning ok does not mean what you think it means on every filesystem.",
+            "spent two days on a bug that was a missing `await`. no further questions",
+            "`select ... for update skip locked` is a perfectly good job queue for most teams. you probably don't need a message broker",
+            "the fastest code path is the one you deleted last week",
+            "hot take: feature flags are tech debt with a nicer name. clean them up.",
+            "`git bisect run` with a 10 line script found a regression in 14 steps. underrated tool",
+            "p99 latency is the only number your users feel. stop putting averages on dashboards.",
+            "timeouts should be set from the caller's budget, not copied from an old config file",
+            "put an `idempotency_key` on every write endpoint that can be retried. future you will be grateful.",
+            "if `kubectl rollout undo` is your rollback plan, test it before the incident, not during"
+          ],
+          "held_out": [
+            "every cache is a distributed systems problem pretending to be a performance fix.",
+            "`unwrap()` in a library crate should be a lint error, not a code review comment",
+            "migrations that lock a big table at 2pm on a tuesday teach you a lot about expand and contract",
+            "run `pg_stat_statements` before any index discussion. measure first",
+            "logs without request ids are just a very long diary.",
+            "if raising `max_connections` is your scaling strategy, you need a pooler, not a bigger box."
+          ],
+          "cases": [
+            {
+              "thread": [
+                {"from": "them", "name": "@rustacean_ralf", "text": "Hot take: microservices are always the right choice for a new startup."},
+                {"from": "me", "text": "strong disagree. a monolith with clear module boundaries gets you very far."},
+                {"from": "them", "name": "@rustacean_ralf", "text": "Until you need to scale one part independently. Then what?"}
+              ],
+              "reply": "then you extract that one part. you don't start with forty services to scale three endpoints."
+            },
+            {
+              "thread": [
+                {"from": "them", "name": "@infra_ines", "text": "Our Postgres CPU spikes every night at 2am and nobody knows why. Any ideas where to start?"},
+                {"from": "them", "name": "@infra_ines", "text": "No cron jobs scheduled at that time as far as we know."}
+              ],
+              "reply": "check `autovacuum` logs and `pg_stat_activity` at 2am. usually a vacuum on a big table or a forgotten backup job"
+            },
+            {
+              "thread": [
+                {"from": "them", "name": "@devtools_dan", "text": "Why does everyone hate ORMs? They save so much time."},
+                {"from": "me", "text": "they save time until the n+1 query shows up in production"},
+                {"from": "them", "name": "@devtools_dan", "text": "Isn't that solved by eager loading?"}
+              ],
+              "reply": "only if you remember to add it everywhere. log query counts per request in tests and fail above a threshold."
+            },
+            {
+              "thread": [
+                {"from": "them", "name": "@cloud_carla", "text": "We moved everything to serverless and our bill tripled. What went wrong?"},
+                {"from": "them", "name": "@ops_omar", "text": "Probably cold starts plus long-running functions?"}
+              ],
+              "reply": "long running work on per-ms billing is the usual culprit. move batch jobs to a container and keep functions short"
+            },
+            {
+              "thread": [
+                {"from": "them", "name": "@golang_greta", "text": "Is it ever ok to ignore an error in Go?"},
+                {"from": "me", "text": "almost never. even `close()` errors matter when you are writing files."},
+                {"from": "them", "name": "@golang_greta", "text": "What about in tests? Feels like overkill there."}
+              ],
+              "reply": "in tests, fail fast on any unexpected error. a silent failure in a test is worse than no test"
+            }
+          ]
+        },
+        "agent": {
+          "style": "Lowercase, terse imperatives, 5-30 words, file paths or identifiers in backticks in about two thirds of prompts, no greetings, no 'please', no sign-offs, no emoji, no exclamation marks, ends with nothing or a period.",
+          "samples": [
+            "add a retry with exponential backoff to `fetch_rates()` in `internal/fx/client.go`. max 3 attempts.",
+            "fix the flaky test in `scheduler_test.go`, it fails about one run in ten",
+            "rename `user_id` to `account_id` across the billing package. keep the db column as is.",
+            "find out why lint fails on main. don't fix it yet.",
+            "write a migration that adds an index on `orders(created_at)`. it needs to run concurrently.",
+            "drop the custom lru cache and use the stdlib one",
+            "profile the `/search` endpoint under load and tell me where the time goes",
+            "bump go to 1.24 and fix whatever breaks",
+            "split `handlers.go` into one file per resource. no behaviour changes.",
+            "add a regression test for the off-by-one in `paginate()` before touching the fix",
+            "revert the last commit, it broke the staging deploy",
+            "check if anything still imports `pkg/legacyauth`. if not, delete it."
+          ],
+          "held_out": [
+            "add structured logging to `worker/consumer.go`. include the message id and attempt count.",
+            "the docker build takes 9 minutes. cache the go module download layer.",
+            "replace the hand-rolled json parsing in `config/load.go` with the stdlib decoder",
+            "write a benchmark for `hashring.lookup()` with 10k nodes",
+            "delete the feature flag for the old checkout, it has been at 100 percent for a month.",
+            "make `retry_after` respect the header value instead of the hardcoded 30s"
+          ],
+          "cases": [
+            {
+              "thread": [
+                {"from": "me", "text": "find out why `test_ledger_balance` fails intermittently on ci"},
+                {"from": "them", "name": "Codex", "text": "I ran `test_ledger_balance` 200 times locally and reproduced the failure 7 times. The test creates two transactions with `time.now()` timestamps and asserts they come back in insertion order, but `list_transactions()` only sorts by `created_at`. When both rows get the same millisecond timestamp, the database returns them in arbitrary order. Two options: add `id` as a secondary sort key in the query, or make the test insert rows with explicit, distinct timestamps. The first slightly changes API ordering for real users. Which do you prefer?"}
+              ],
+              "reply": "secondary sort on `id` in the query. the api ordering should be deterministic anyway."
+            },
+            {
+              "thread": [
+                {"from": "me", "text": "add rate limiting to the public api. token bucket per api key, 100 requests per minute."},
+                {"from": "them", "name": "Claude Code", "text": "Added a token bucket limiter in `middleware/ratelimit.go`, keyed by API key, with a capacity of 100 and a refill of 100 per minute. Requests over the limit get a 429 with a `Retry-After` header. The buckets live in memory for now, which means each of the 4 replicas keeps its own count, so a client could effectively get 400 requests per minute. 12 new unit tests, all passing. If you want a shared limit I can back it with Redis, which the service already uses for sessions."}
+              ],
+              "reply": "back it with redis. reuse the client in `internal/cache`, don't open a second pool."
+            },
+            {
+              "thread": [
+                {"from": "me", "text": "upgrade `pgx` to v5 in `ledger-svc` and get the tests green"},
+                {"from": "them", "name": "Codex", "text": "Upgraded `pgx` from v4.18 to v5.6 and updated imports across 23 files. Most changes were mechanical: `pgxpool.Connect` became `pgxpool.New`, and the `pgtype` usages moved to the new generic types. 211 of 214 tests pass. The 3 failures are all in `repo/accounts_test.go` and involve scanning `numeric` columns into `float64`, which v5 no longer does implicitly."},
+                {"from": "me", "text": "don't scan into float64. use the decimal type from `money/` like the rest of the money code."},
+                {"from": "them", "name": "Codex", "text": "Switched the three account queries to scan `numeric` into `money.Decimal` and updated the struct fields to match. All 214 tests pass now. While checking callers I found that `accounts.total_balance()` still converts to `float64` before summing, which can lose precision on large balances, and no test covers it. I can change it to sum in decimal and add a test with a few large values, or leave it out of this upgrade to keep the diff focused."}
+              ],
+              "reply": "leave it out of this pr. open an issue for `total_balance()` and link it in the description."
+            },
+            {
+              "thread": [
+                {"from": "me", "text": "move the cron jobs from `deploy/crontab` into the scheduler service. same schedules, same commands."},
+                {"from": "them", "name": "Claude Code", "text": "Ported all 9 cron entries into `scheduler/jobs.yaml` with identical schedules and commands, and removed `deploy/crontab` from the image build. I added a startup log line that lists each registered job and its next run time. Tests for the yaml loader pass. One difference worth flagging: cron ran jobs in the container's local timezone (Europe/Berlin), but the scheduler defaults to UTC, so the 02:00 nightly export would now run at 03:00 local time in winter. I haven't changed the default yet."}
+              ],
+              "reply": "keep the scheduler on utc and move the export to 01:00 utc. everything runs in utc from now on."
+            },
+            {
+              "thread": [
+                {"from": "me", "text": "the `/reports` endpoint is slow. find out why"},
+                {"from": "them", "name": "Codex", "text": "Profiled `/reports` with 50 concurrent requests. Median latency is 1.8s. About 80% of the time is spent in `build_report()`, which runs one query per account to fetch line items, so a report for 120 accounts makes 121 queries. The queries themselves are fast at 5 to 10ms each, so this is a classic N+1 pattern rather than a slow query or a missing index."},
+                {"from": "me", "text": "batch it into one query with `where account_id = any($1)`. keep the response shape identical."},
+                {"from": "them", "name": "Codex", "text": "Replaced the per-account loop in `build_report()` with a single query using `account_id = ANY($1)` and grouped the rows in memory. Median latency dropped from 1.8s to 210ms under the same load. All 38 tests in `reports/` pass, and I added a golden test that compares the JSON output for a fixture with 120 accounts against the old implementation. The output is byte for byte identical."},
+                {"from": "me", "text": "good. now add a span around the query so it shows up in tracing."},
+                {"from": "them", "name": "Codex", "text": "Added a tracing span named `reports.fetch_line_items` around the batched query, with attributes for account count and row count. I checked locally with the collector running and the span appears as a child of the request span. One thing: the service's trace sample rate is 1%, so in production you will only see a handful of these per hour. Do you want me to raise the rate for this endpoint, or leave sampling as it is?"}
+              ],
+              "reply": "leave sampling as is. open the pr against `main` and tag me for review."
+            }
+          ]
+        }
+      }
+    }
+  ]
+}

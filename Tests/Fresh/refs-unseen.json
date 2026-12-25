@@ -1,0 +1,1586 @@
+{
+ "pages": [
+  {
+   "title": "Maren Holt on X: \"we dropped 11 unused Postgres indexes on a Friday and our write latency fell by half. nobody checks pg_stat_user_indexes and everybody should\" / X",
+   "url": "https://x.com/marenholt_db/status/2131846207719354726",
+   "kind": "post",
+   "text": "",
+   "drafts": {
+    "kind": [
+     "turn the tweet i read {when} into a task list for this repo",
+     "what was the point of that x post from {when}? apply it here"
+    ],
+    "topic": [
+     "there was a tweet {when} about unused indexes, see if our schema has the same problem",
+     "write a migration that does what that post on write latency recommended"
+    ],
+    "para": [
+     "someone on twitter sped up their database {when} by deleting lookup structures that sat idle, do an audit like that here"
+    ],
+    "typo": [
+     "that twiter post i saw {when} about unused idnexes, run the same thing on our db"
+    ],
+    "nl": [
+     "die tweet van {wanneer} over ongebruikte indexes in postgres, kan je dat ook voor onze tabellen nalopen"
+    ]
+   }
+  },
+  {
+   "title": "Tobias Renn on X: \"We killed our free plan in March. Signups down 61%, revenue up 34%, support tickets basically gone. Should have done it two years ago.\" / X",
+   "url": "https://x.com/tobiasrenn/status/2128410933587742190",
+   "kind": "post",
+   "text": "",
+   "drafts": {
+    "kind": [
+     "rewrite our readme intro in the tone of the tweet i had open {when}",
+     "can you pull the numbers out of that post i saw on x {when} and put them in a table"
+    ],
+    "topic": [
+     "saw a post on x {when} from someone who dropped their free plan, draft the same change for our billing config",
+     "mock up our pricing section without the free tier, like that tweet where revenue went up after"
+    ],
+    "para": [
+     "a founder on twitter said {when} that making everybody pay was the best thing they did, model what that would do to our numbers"
+    ],
+    "typo": [
+     "the tweet abuot dropping the free paln, add a toggle so we can test that too"
+    ],
+    "nl": [
+     "doe hetzelfde als in die tweet van {wanneer} over het schrappen van het free plan, maar dan achter een flag"
+    ]
+   }
+  },
+  {
+   "title": "Ilse Vandermoor on X: \"Moved the annual plan to the left on our pricing page and made it the default. 3 weeks later: 48% of new customers pay yearly, was 19%.\" / X",
+   "url": "https://x.com/ilsevdm_builds/status/2130077164492283914",
+   "kind": "post",
+   "text": "Before and after screenshots below. No discount change, only the order and the preselected toggle.",
+   "drafts": {
+    "kind": [
+     "use the x post from {when} as the brief for this ticket",
+     "i liked a tweet {when}, make our component behave like what it showed"
+    ],
+    "topic": [
+     "flip our checkout to annual first like the tweet i saw {when}",
+     "that post about people going yearly, build the switch exactly like that"
+    ],
+    "para": [
+     "someone on twitter rearranged their subscription options and way more folks picked twelve months upfront, try it on ours"
+    ],
+    "typo": [
+     "do the anual default thing from that twitter post i read {when} on our checkot"
+    ],
+    "nl": [
+     "die post op x over jaarlijks betalen als standaard, bouw dat ook in onze prijstabel"
+    ]
+   }
+  },
+  {
+   "title": "Devin Okabe on X: \"every internal tool should have a command palette before it has a settings page. cmd+k took us one afternoon and people stopped asking where things are\" / X",
+   "url": "https://x.com/okabe_dev/status/2133390518264410377",
+   "kind": "post",
+   "text": "",
+   "drafts": {
+    "kind": [
+     "build what that tweet from {when} describes",
+     "is there anything in the x post i was reading {when} that we already do in this app?"
+    ],
+    "topic": [
+     "add a command palette to the admin, like that tweet {when} said",
+     "i saw a post earlier saying internal apps need cmd+k first, wire that up for us"
+    ],
+    "para": [
+     "some engineer on twitter argued {when} that a quick keyboard launcher beats any menu for back office software, prototype one"
+    ],
+    "typo": [
+     "comand palette like in that tweet i saw {when}, can u scaffold it with our existing modal"
+    ],
+    "nl": [
+     "maak zo'n command palette als in die tweet van {wanneer}, alleen voor de admin"
+    ]
+   }
+  },
+  {
+   "title": "Priya Lindqvist on X: \"Deleted our 7-step onboarding tour. Replaced it with one sample project you can break. Activation went from 22% to 41%.\" / X",
+   "url": "https://x.com/priyalindq/status/2129655380147236865",
+   "kind": "post",
+   "text": "",
+   "drafts": {
+    "kind": [
+     "take the idea from the tweet i bookmarked {when} and plan it out for us",
+     "the post i read on x {when}, summarize it in two lines for the team channel"
+    ],
+    "topic": [
+     "kill our onboarding and do what that tweet {when} did instead",
+     "seed a sample workspace for new users, same idea as the x post about activation i read earlier"
+    ],
+    "para": [
+     "a product person on twitter swapped their intro walkthrough for a sandbox and way more users stuck around, spec that for us"
+    ],
+    "typo": [
+     "that tweet about onbaording with a sampel project, make a plan for doing it here"
+    ],
+    "nl": [
+     "kan je onze onboarding vervangen door een voorbeeldproject, zoals in die post op x die ik {wanneer} las"
+    ]
+   }
+  },
+  {
+   "title": "Kenji Albrecht on X: \"you can delete your scroll listener now. animation-timeline: view() does the fade-in cards everyone ships a 40kb library for\" / X",
+   "url": "https://x.com/kenjialbrecht/status/2132704419963125802",
+   "kind": "post",
+   "text": "Works in Chrome and Safari today. Wrap it in @supports and the rest just sees static cards.",
+   "drafts": {
+    "kind": [
+     "copy the snippet from that tweet i saw {when} into our styles",
+     "the x post i opened {when} had a trick in it, use it on the landing"
+    ],
+    "topic": [
+     "refactor the landing sections to use the css trick from the tweet {when} about scroll animation",
+     "that post on x about dropping your scroll listener, can we do that in Hero.tsx"
+    ],
+    "para": [
+     "a frontend person on twitter showed {when} how to get elements to appear as you move down using pure css, replace our gsap stuff with it"
+    ],
+    "typo": [
+     "use the srcoll timeline thing from that tweet i saw {when} for teh feature grid"
+    ],
+    "nl": [
+     "in een tweet zag ik net dat je scroll animaties zonder library kan doen, pas dat toe op de homepage"
+    ]
+   }
+  },
+  {
+   "title": "Rosa Ekström on X: \"Rule we added this year: every feature flag gets an expiry date and CI fails when it passes. 140 flags in January, 17 today.\" / X",
+   "url": "https://x.com/rosa_ekstrom/status/2127938846302711549",
+   "kind": "post",
+   "text": "",
+   "drafts": {
+    "kind": [
+     "add whatever that x post from {when} recommends to our contributing guide",
+     "i want exactly what the tweet i saw {when} describes, start with a plan"
+    ],
+    "topic": [
+     "give our flags a deadline like that tweet from {when}, break the build when they're old",
+     "write a script listing every stale feature flag, the x post i saw {when} had the right idea"
+    ],
+    "para": [
+     "i read on twitter {when} how a team makes the pipeline go red once a temporary toggle is too old, set that up"
+    ],
+    "typo": [
+     "feture flag expiry from that tweet {when}, can you do it with our yaml confg"
+    ],
+    "nl": [
+     "in die tweet van {wanneer} kregen feature flags een vervaldatum, bouw dat in onze ci"
+    ]
+   }
+  },
+  {
+   "title": "Noor van Aalst on X: \"Hot take: skeleton screens make fast apps feel slow. If it loads under 300ms show nothing at all.\" / X",
+   "url": "https://x.com/noorvanaalst/status/2134102275518896143",
+   "kind": "post",
+   "text": "",
+   "drafts": {
+    "kind": [
+     "check our frontend against the tweet from {when}",
+     "draft three replies to that x post i read {when}"
+    ],
+    "topic": [
+     "remove the skeleton from the orders list, per that tweet {when}",
+     "that x post with the hot opinion on loading, audit our components against it"
+    ],
+    "para": [
+     "a designer on twitter claimed {when} that grey placeholder boxes are worse than a blank moment, strip ours where the api is quick"
+    ],
+    "typo": [
+     "skelton screens are bad acording to that post on x {when}, delete ours"
+    ],
+    "nl": [
+     "haal de skeleton loaders weg zoals die tweet zei, alleen bij snelle requests"
+    ]
+   }
+  },
+  {
+   "title": "Caleb Nystrom on X: \"Our PR rule: if the description needs more than 5 sentences, the PR is two PRs. Review time went from 2 days to 3 hours.\" / X",
+   "url": "https://x.com/calebnystrom/status/2126581190437560320",
+   "kind": "post",
+   "text": "",
+   "drafts": {
+    "kind": [
+     "apply the advice from that tweet {when} to this branch",
+     "what did the x post i had open {when} say exactly? quote it in the docs"
+    ],
+    "topic": [
+     "split this branch up, that tweet {when} about review time convinced me",
+     "add a PR description limit like the post i saw on x"
+    ],
+    "para": [
+     "read something on twitter {when} about keeping changesets tiny so colleagues approve them faster, write that into CONTRIBUTING.md"
+    ],
+    "typo": [
+     "that tweet {when} about pr descripton being to long, make a github action that warns for it"
+    ],
+    "nl": [
+     "voeg een check toe op de lengte van de pr beschrijving, zoals in die tweet van {wanneer}"
+    ]
+   }
+  },
+  {
+   "title": "Yusuf Brandell on X: \"running 40k users on one SQLite file and a $12 VPS. backups are a cron job. you probably don't need the cluster\" / X",
+   "url": "https://x.com/ybrandell/status/2133865004721975296",
+   "kind": "post",
+   "text": "",
+   "drafts": {
+    "kind": [
+     "the tweet from {when}, would that work for this project?",
+     "compare our setup with the one in that x post from {when}"
+    ],
+    "topic": [
+     "estimate if we could go sqlite only like that tweet i saw {when}",
+     "there was this x post about a single vps for everything, write up what we'd lose"
+    ],
+    "para": [
+     "an indie dev on twitter hosts everything on a single cheap box with a plain embedded database, cost that out for our stack"
+    ],
+    "typo": [
+     "sqllite on one vps like in that twitter psot, sketch the migration for us"
+    ],
+    "nl": [
+     "schrijf even uit wat het kost als we naar sqlite gaan, net als in die tweet van {wanneer}"
+    ]
+   }
+  },
+  {
+   "title": "Amara Fieldsend on X: \"Good error messages answer three things: what happened, is my data safe, what do I click now. Most only do the first.\" / X",
+   "url": "https://x.com/amarafieldsend/status/2130993721856614407",
+   "kind": "post",
+   "text": "Thread with nine real examples, worst one first.",
+   "drafts": {
+    "kind": [
+     "save the thread i read on x {when} as a markdown note in docs/",
+     "go through our ui with the tweet from {when} in hand"
+    ],
+    "topic": [
+     "rewrite the toast copy following that tweet {when} about error messages",
+     "our import errors should reassure people, like the x thread with the examples said"
+    ],
+    "para": [
+     "saw a writer on twitter explain {when} how to tell users something broke without scaring them, redo our alerts that way"
+    ],
+    "typo": [
+     "fix all eror mesages so they follow that twitter thread from {when}"
+    ],
+    "nl": [
+     "die thread op x over foutmeldingen, herschrijf onze toasts volgens die drie vragen"
+    ]
+   }
+  },
+  {
+   "title": "Joris Kwakman on X: \"Tip voor zzp'ers: laat je btw-aangifte door een script voorbereiden, maar controleer de verlegde btw altijd zelf. Scheelde mij vorige kwartaal 6 uur.\" / X",
+   "url": "https://x.com/joriskwakman/status/2131320958840078593",
+   "kind": "post",
+   "text": "",
+   "drafts": {
+    "kind": [
+     "make a cli that does what the tweet from {when} suggests",
+     "translate that x post i saw {when} to english and drop it in the readme"
+    ],
+    "topic": [
+     "build a btw script like in that dutch tweet i saw {when}",
+     "prep my btw-aangifte from the csv export, the x post earlier explained how"
+    ],
+    "para": [
+     "someone on twitter automated their quarterly vat return, do that with my invoices folder"
+    ],
+    "typo": [
+     "btw aangfite script from that tweet {when}, start with reading the bank csv"
+    ],
+    "nl": [
+     "pak die tweet van {wanneer} over de btw-aangifte en maak er een scriptje van"
+    ]
+   }
+  },
+  {
+   "title": "Hanne Viklund on X: \"Whisper small on the Neural Engine transcribes an hour of audio in 48 seconds on my M3 Air. The cloud bill for this is now zero.\" / X",
+   "url": "https://x.com/hanneviklund/status/2129184467035381761",
+   "kind": "post",
+   "text": "Model conversion script is in the reply. Battery drop for the full hour was 2%.",
+   "drafts": {
+    "kind": [
+     "benchmark what that x post claimed {when} on this machine",
+     "find out whether the tweet i read {when} is actually true"
+    ],
+    "topic": [
+     "swap our transcription api for whisper like that tweet {when}",
+     "can we turn audio into text on device too, as in the x post about whisper"
+    ],
+    "para": [
+     "a dev on twitter turned speech into text offline without paying any provider, plug that into the recorder"
+    ],
+    "typo": [
+     "wisper on the nueral engine, that tweet from {when}, port it to our app"
+    ],
+    "nl": [
+     "kan onze app ook lokaal transcriberen met whisper, zoals in die tweet"
+    ]
+   }
+  },
+  {
+   "title": "Oskar Thiele on X: \"Stopped sending release notes. Now we record a 40 second screen capture every Friday. Open rate 12% -> 57%, and customers reply.\" / X",
+   "url": "https://x.com/oskarthiele/status/2132216639077490688",
+   "kind": "post",
+   "text": "",
+   "drafts": {
+    "kind": [
+     "i want a workflow for the thing in that tweet {when}",
+     "put a link to the x post from {when} in the ticket description"
+    ],
+    "topic": [
+     "send a friday clip instead of our written changelog, the tweet {when} sold me",
+     "that x post about open rate, do we log those numbers for our own mails?"
+    ],
+    "para": [
+     "a founder on twitter swapped their written changelog for tiny weekly clips {when}, automate something like it for us"
+    ],
+    "typo": [
+     "friday screen recrding like that tweet i saw {when}, make a scrpt that starts obs"
+    ],
+    "nl": [
+     "geen release notes meer maar een filmpje, dat stond in die tweet van {wanneer}. maak er een github action voor"
+    ]
+   }
+  },
+  {
+   "title": "How do you handle secrets in a small team? : r/selfhosted",
+   "url": "https://www.reddit.com/r/selfhosted/comments/1pz4k7d/how_do_you_handle_secrets_in_a_small_team/",
+   "kind": "post",
+   "text": "We are four people and the .env file lives in a pinned chat message. I know. What are you using that is not a full vault server?",
+   "drafts": {
+    "kind": [
+     "go with the top answer from that reddit thread i had open {when}",
+     "list the options from the replies in the reddit post {when}"
+    ],
+    "topic": [
+     "move our secrets out of .env, the reddit thread {when} had good suggestions",
+     "which tool did they recommend for a small team in that reddit post, set it up"
+    ],
+    "para": [
+     "folks were discussing where to keep passwords and api keys when there's only a handful of devs, implement the most upvoted idea"
+    ],
+    "typo": [
+     "that redit thread about handling secerts, do the sops thing they said"
+    ],
+    "nl": [
+     "welke oplossing voor secrets raadden ze aan in die reddit thread van {wanneer}? zet dat op"
+    ]
+   }
+  },
+  {
+   "title": "Ask HN: What do you use for background jobs in 2026? | Hacker News",
+   "url": "https://news.ycombinator.com/item?id=46318842",
+   "kind": "post",
+   "text": "Looking for something boring that one person can operate. Redis is fine, Kafka is not.",
+   "drafts": {
+    "kind": [
+     "the hacker news thread from {when}, what was the consensus? pick that for us",
+     "give me the best arguments from the hn thread i was reading {when}"
+    ],
+    "topic": [
+     "pick a library for background jobs based on that hn thread {when}",
+     "hacker news had a discussion on jobs queues earlier, check if our worker setup matches what they say"
+    ],
+    "para": [
+     "people were debating {when} how they run async work outside the request cycle, choose whichever got the most love"
+    ],
+    "typo": [
+     "backgroud jobs thread on hackernews, waht did most ppl pick? use that here"
+    ],
+    "nl": [
+     "op hacker news stond {wanneer} een draadje over background jobs, vat samen wat wij zouden moeten kiezen"
+    ]
+   }
+  },
+  {
+   "title": "Mika Torvund: \"The best accessibility test is still unplugging your mouse for a day. Found nine traps in our own checkout before lunch.\" — Bluesky",
+   "url": "https://bsky.app/profile/mikatorvund.bsky.social/post/3m8kq2xw7yc2t",
+   "kind": "post",
+   "text": "",
+   "drafts": {
+    "kind": [
+     "that bluesky post i saw {when}, do the experiment on our side and report",
+     "add what the bsky post {when} said to our qa checklist"
+    ],
+    "topic": [
+     "test our checkout keyboard only like that bluesky post {when}",
+     "the post on bsky about accessibility, write playwright tests in that spirit"
+    ],
+    "para": [
+     "i read {when} how somebody used their shop with only tab and enter and got stuck all over, do that to ours and list where focus breaks"
+    ],
+    "typo": [
+     "acessibility test from that bluesky post, unplug the mosue and tell me whats broken"
+    ],
+    "nl": [
+     "doe die toegankelijkheidstest uit de bluesky post van {wanneer} op onze checkout"
+    ]
+   }
+  },
+  {
+   "title": "Watch Drag handle jitter on resize | Streamable",
+   "url": "https://streamable.com/k7x2qd",
+   "kind": "video",
+   "text": "",
+   "drafts": {
+    "kind": [
+     "the video from {when} shows the bug, fix it",
+     "go through that clip i opened {when} again and write repro steps"
+    ],
+    "topic": [
+     "the clip {when} of the drag handle jumping around, find the cause",
+     "fix the jitter you can see in that video"
+    ],
+    "para": [
+     "in the recording i looked at {when} the panel shakes while you make it wider, figure out why"
+    ],
+    "typo": [
+     "drag handel jitter in that vid i watched {when}, whats causing it"
+    ],
+    "nl": [
+     "in dat filmpje van {wanneer} zie je de drag handle trillen bij het resizen, los dat op"
+    ]
+   }
+  },
+  {
+   "title": "Importer walkthrough: mapping columns and fixing failed rows | Loom",
+   "url": "https://www.loom.com/share/4f1c9a7be2d84c6fa03b5d7e91c2a648",
+   "kind": "video",
+   "text": "In this video, I show how to map spreadsheet columns, preview the result and retry the rows that failed.",
+   "drafts": {
+    "kind": [
+     "write user docs from the loom i watched {when}",
+     "make a checklist out of that screen recording from {when}"
+    ],
+    "topic": [
+     "match the behaviour in the loom from {when} about mapping columns",
+     "add a retry button, same as in the importer video"
+    ],
+    "para": [
+     "the demo i watched {when} where someone loads a csv and repairs bad records, turn it into e2e tests"
+    ],
+    "typo": [
+     "that loom about maping colums, update the help page with the new steps"
+    ],
+    "nl": [
+     "maak van die loom over de importer een korte handleiding, stap voor stap"
+    ]
+   }
+  },
+  {
+   "title": "Your doorbell talks too much: reversing a cheap smart camera - media.ccc.de",
+   "url": "https://media.ccc.de/v/39c3-your-doorbell-talks-too-much",
+   "kind": "video",
+   "text": "",
+   "drafts": {
+    "kind": [
+     "take notes on the conference talk i watched {when}",
+     "what tools did the speaker use in that talk from {when}? install them"
+    ],
+    "topic": [
+     "the talk {when} about the doorbell camera, write a script that sniffs traffic the same way",
+     "i want to try reversing our own smart plug like in that ccc video"
+    ],
+    "para": [
+     "that hacker presentation where they took apart a gadget from someone's front porch, set up the same proxy for our device"
+    ],
+    "typo": [
+     "doorbel camera talk from {when}, do the same firmware dump step for our sensr"
+    ],
+    "nl": [
+     "die ccc talk over die slimme deurbel, kan je zo'n zelfde analyse doen op het verkeer van onze app"
+    ]
+   }
+  },
+  {
+   "title": "Selma Achterberg: Why boredom makes better engineers | TED Talk",
+   "url": "https://www.ted.com/talks/selma_achterberg_why_boredom_makes_better_engineers",
+   "kind": "video",
+   "text": "What happens when a team schedules two hours of nothing every week? The answer surprised the people who paid for it.",
+   "drafts": {
+    "kind": [
+     "turn the ted talk from {when} into slides for our offsite",
+     "outline that video i watched {when} as bullet points in notes.md"
+    ],
+    "topic": [
+     "add a no meetings slot to the calendar script, the ted talk {when} on boredom convinced me",
+     "that ted video about better engineers, pull out the three arguments for our handbook"
+    ],
+    "para": [
+     "the lecture i saw {when} claiming that idle minds write nicer code, make a one page summary for the wiki"
+    ],
+    "typo": [
+     "ted talk on bordom from {when}, sumarize it in the repo wiki"
+    ],
+    "nl": [
+     "vat die ted talk van {wanneer} over verveling samen voor in onze handbook repo"
+    ]
+   }
+  },
+  {
+   "title": "Keeping the lights on with maintainers for hire (Changelog Interviews #633)",
+   "url": "https://changelog.com/podcast/633",
+   "kind": "podcast",
+   "text": "",
+   "drafts": {
+    "kind": [
+     "what tools were mentioned in the podcast i listened to {when}",
+     "make show notes for that episode from {when}"
+    ],
+    "topic": [
+     "draft a funding.yml based on the podcast {when} about paid maintainers",
+     "that podcast about maintainers you can hire, do we depend on anyone like that?"
+    ],
+    "para": [
+     "while commuting i heard a show on paying open source folks to look after old projects, list which of our dependencies need it"
+    ],
+    "typo": [
+     "podcats about maintaners for hire, write a short proposal so we can sponsr two of them"
+    ],
+    "nl": [
+     "in die podcast van {wanneer} ging het over maintainers inhuren, zoek uit welke packages dat bij ons nodig hebben"
+    ]
+   }
+  },
+  {
+   "title": "Sync Engines Explained: Local First Without the Pain - Syntax #951",
+   "url": "https://syntax.fm/show/951/sync-engines-explained-local-first-without-the-pain",
+   "kind": "podcast",
+   "text": "A beginner friendly tour of conflict resolution, offline writes and why your app still needs a server.",
+   "drafts": {
+    "kind": [
+     "the episode i played {when}, which libraries did they name?",
+     "draft a blog outline from the podcast i was listening to {when}"
+    ],
+    "topic": [
+     "document our merge handling the way that podcast {when} about conflict resolution did",
+     "add offline support like they described in that beginner syntax episode"
+    ],
+    "para": [
+     "the intro episode {when} where two hosts walked through letting software work when there's no internet, build a toy version"
+    ],
+    "typo": [
+     "local frist podcast from {when}, make a proof of concpt with our todo model"
+    ],
+    "nl": [
+     "luisterde net een aflevering over local first, kan je zo'n offline modus schetsen voor onze app"
+    ]
+   }
+  },
+  {
+   "title": "Sync Engines in Production: What Broke - Syntax #978",
+   "url": "https://syntax.fm/show/978/sync-engines-in-production-what-broke",
+   "kind": "podcast",
+   "text": "",
+   "drafts": {
+    "kind": [
+     "pull the lessons from the podcast {when} into an adr",
+     "that episode from {when}, do we make any of the same mistakes?"
+    ],
+    "topic": [
+     "check our sync code for the problems from that podcast {when} about running it in production",
+     "the syntax episode on what broke with sync, turn it into a risk list"
+    ],
+    "para": [
+     "in an audio thing {when} they told war stories about replicating state to clients after launch, note which ones could hit us"
+    ],
+    "typo": [
+     "sync engins in producton, that podcast {when}, compare it to our setup"
+    ],
+    "nl": [
+     "in die podcast van {wanneer} vertelden ze wat er stukging met sync engines in productie, check of wij dat ook hebben"
+    ]
+   }
+  },
+  {
+   "title": "The Ledger Problem — Quiet Systems — Overcast",
+   "url": "https://overcast.fm/+AAQx7Lk2mZo",
+   "kind": "podcast",
+   "text": "Why double-entry bookkeeping keeps showing up in payment code, and what goes wrong when you store a balance as one number.",
+   "drafts": {
+    "kind": [
+     "the podcast from {when}, can you apply the main idea to our models",
+     "what was that episode i was listening to {when} about? write it down in ideas.md"
+    ],
+    "topic": [
+     "stop saving balances as a single column, like the podcast {when} explained",
+     "that podcast on bookkeeping in code, sketch the tables for our wallet"
+    ],
+    "para": [
+     "heard a chat {when} on why accounting rules from centuries back still fit money software, redesign our transactions schema that way"
+    ],
+    "typo": [
+     "ledgr podcast from {when}, make our wallet tabel append only"
+    ],
+    "nl": [
+     "bouw een ledger zoals ze in die podcast uitlegden, dus geen los saldo veld meer"
+    ]
+   }
+  },
+  {
+   "title": "Designing Better Empty States For Complex Products — Smashing Magazine",
+   "url": "https://www.smashingmagazine.com/2026/10/designing-better-empty-states-complex-products/",
+   "kind": "article",
+   "text": "",
+   "drafts": {
+    "kind": [
+     "use the article i read {when} as a review guide for this page",
+     "that long read from {when}, which of its tips apply to our admin?"
+    ],
+    "topic": [
+     "our empty states are boring, fix them with the article from {when}",
+     "add an empty screen to the reports tab like in that smashing article"
+    ],
+    "para": [
+     "the piece i read {when} on what to display when a table has zero rows, do it for invoices"
+    ],
+    "typo": [
+     "emtpy states article from {when}, aply it to the inbox"
+    ],
+    "nl": [
+     "dat artikel over empty states, loop onze schermen na en maak een lijstje"
+    ]
+   }
+  },
+  {
+   "title": "Rethinking the page cache for fast storage [LWN.net]",
+   "url": "https://lwn.net/Articles/1049217/",
+   "kind": "article",
+   "text": "The page cache was designed when disks were slow. With modern NVMe drives, the overhead of copying data twice has become hard to ignore.",
+   "drafts": {
+    "kind": [
+     "explain the article i opened {when} like i'm five and save it to notes",
+     "does anything in that article from {when} matter for our server?"
+    ],
+    "topic": [
+     "try direct io in our importer, that lwn article {when} about the page cache made me curious",
+     "that article on nvme overhead, benchmark our writer with and without it"
+    ],
+    "para": [
+     "read a kernel writeup saying buffering in memory costs more than it saves on new ssds, measure that for our db"
+    ],
+    "typo": [
+     "page cahce article on lwn {when}, see if o_direct helps our ingset"
+    ],
+    "nl": [
+     "in dat lwn artikel van {wanneer} ging het over de page cache, meet eens wat dat bij ons scheelt"
+    ]
+   }
+  },
+  {
+   "title": "Confirmation Dialogs Can Prevent User Errors — If Not Overused - NN/G",
+   "url": "https://www.nngroup.com/articles/confirmation-dialog/",
+   "kind": "article",
+   "text": "",
+   "drafts": {
+    "kind": [
+     "follow the article i was reading {when} while you do this ticket",
+     "quote two lines from that article {when} in the pr description"
+    ],
+    "topic": [
+     "check our delete flow against the article {when} on confirmation dialogs",
+     "we ask are you sure way too often, that nngroup article {when} about dialogs had rules for it"
+    ],
+    "para": [
+     "an expert piece i read {when} said asking are you sure everywhere makes folks click blindly, clean ours up"
+    ],
+    "typo": [
+     "confrimation dialog article, replace ours with undo where it says so"
+    ],
+    "nl": [
+     "gebruik dat artikel van {wanneer} over bevestigingsdialogen om onze delete knoppen te verbeteren"
+    ]
+   }
+  },
+  {
+   "title": "NS test reizen zonder inchecken met locatie op je telefoon | Tech | NU.nl",
+   "url": "https://www.nu.nl/tech/6381245/ns-test-reizen-zonder-inchecken-met-locatie-op-je-telefoon.html",
+   "kind": "news",
+   "text": "De proef met de app begint in januari op drie trajecten en duurt een half jaar.",
+   "drafts": {
+    "kind": [
+     "the news article from {when}, write a short dutch summary for our newsletter",
+     "is the thing in that news story i saw {when} something we should react to in the roadmap?"
+    ],
+    "topic": [
+     "that news item {when} about the ns app test, make our geofence check work like it",
+     "train news on nu.nl about the app that checks you in, could we reuse that flow for our parking screen"
+    ],
+    "para": [
+     "read {when} that the railways will let you board with just gps and no card, prototype that idea for our gym entry"
+    ],
+    "typo": [
+     "news aritcle about the ns app from {when}, can we do teh same for our office door"
+    ],
+    "nl": [
+     "in dat nieuwsbericht van {wanneer} testte de ns reizen zonder inchecken, schets zoiets voor onze app"
+    ]
+   }
+  },
+  {
+   "title": "Parcel startup Klarigo raises $38M to automate returns across Europe | TechCrunch",
+   "url": "https://techcrunch.com/2026/12/09/klarigo-raises-38m-to-automate-returns-across-europe/",
+   "kind": "news",
+   "text": "",
+   "drafts": {
+    "kind": [
+     "add a slide on the news i read {when}",
+     "that news story from {when}, does it change anything for our pitch page?"
+    ],
+    "topic": [
+     "add that returns startup from the news {when} to competitors.md",
+     "the techcrunch piece {when} about automating returns, compare their flow with our rma screen"
+    ],
+    "para": [
+     "some young company got funded for handling stuff shoppers send back, saw it in the news, put them in our market table"
+    ],
+    "typo": [
+     "techcruch news on that retruns startup, make a comparison tabel with us"
+    ],
+    "nl": [
+     "zet die startup uit het nieuws van {wanneer} die retouren automatiseert in ons concurrentielijstje"
+    ]
+   }
+  },
+  {
+   "title": "Admin's expired wildcard cert takes ticket machines offline for nine hours • The Register",
+   "url": "https://www.theregister.com/2026/12/04/expired_wildcard_cert_ticket_machines/",
+   "kind": "news",
+   "text": "The monitoring alert did fire. It went to a mailbox that was closed in 2023.",
+   "drafts": {
+    "kind": [
+     "write a post mortem template from the news article i saw {when}",
+     "could what happened in that news story {when} happen to us? check"
+    ],
+    "topic": [
+     "add a cert expiry check, that register story {when} scared me",
+     "the news about the expired wildcard, list every domain of ours that has the same risk"
+    ],
+    "para": [
+     "read {when} how a transit operator went dark because nobody renewed their tls, scan our hosts for that"
+    ],
+    "typo": [
+     "expierd cert story on the register {when}, set up a montior for ours"
+    ],
+    "nl": [
+     "dat nieuws over een verlopen certificaat, bouw een check die ons twee weken van tevoren waarschuwt"
+    ]
+   }
+  },
+  {
+   "title": "Cloudflare outage on November 18, 2025",
+   "url": "https://blog.cloudflare.com/18-november-2025-outage/",
+   "kind": "blog",
+   "text": "The issue was triggered by a change to one of our database systems' permissions which caused the database to output multiple entries into a feature file used by our Bot Management system.",
+   "drafts": {
+    "kind": [
+     "rewrite our incident doc in the style of the blog post i read {when}",
+     "the company blog i had open {when}, grab its timeline format for our status page"
+    ],
+    "topic": [
+     "the cloudflare blog {when} about the november one, do we have a config that could blow up like that",
+     "that blog post {when} where a permissions tweak took everything down, look for the same pattern in our migrations"
+    ],
+    "para": [
+     "the postmortem i read where a generated list doubled in size and crashed proxies worldwide, add a size guard to ours"
+    ],
+    "typo": [
+     "clouflare outage blog from {when}, the one with the databse permissions, write a guard for that"
+    ],
+    "nl": [
+     "die cloudflare blog over de storing in november, hebben wij ook zo'n bestand zonder limiet"
+    ]
+   }
+  },
+  {
+   "title": "Cloudflare outage on December 5, 2025",
+   "url": "https://blog.cloudflare.com/5-december-2025-outage/",
+   "kind": "blog",
+   "text": "",
+   "drafts": {
+    "kind": [
+     "make a timeline like the one in the blog i was reading {when}",
+     "what can we learn from that engineering blog {when}? three bullets"
+    ],
+    "topic": [
+     "compare our rollout steps with that blog from {when} on the december outage",
+     "do we have a kill switch that skips code, like in the cloudflare december blog"
+    ],
+    "para": [
+     "the writeup {when} from that cdn company about the second, shorter disruption, see if our waf rules have the same hole"
+    ],
+    "typo": [
+     "decmber outage blog, add staged config rolout for us"
+    ],
+    "nl": [
+     "lees die blog van {wanneer} over de outage in december en kijk of onze config ook in een keer overal live gaat"
+    ]
+   }
+  },
+  {
+   "title": "How we cut our CI time in half by caching test results - Dropbox",
+   "url": "https://dropbox.tech/infrastructure/how-we-cut-our-ci-time-in-half-by-caching-test-results",
+   "kind": "blog",
+   "text": "Most changes touch a handful of packages, yet every build ran all 60,000 tests.",
+   "drafts": {
+    "kind": [
+     "do what that engineering blog i read {when} did, in our pipeline",
+     "the blog post from {when}, turn its approach into tickets"
+    ],
+    "topic": [
+     "reuse old test runs like the blog {when} on caching described",
+     "ci is slow again, that dropbox post {when} about caching had a fix"
+    ],
+    "para": [
+     "read how an engineering team skips suites whose inputs are identical and finishes twice as fast, set it up for our monorepo"
+    ],
+    "typo": [
+     "chaching test results from that blog {when}, do it for our pytets job"
+    ],
+    "nl": [
+     "onze ci duurt te lang, doe dat trucje uit die blog over test caching"
+    ]
+   }
+  },
+  {
+   "title": "Dark mode - Core concepts - Tailwind CSS",
+   "url": "https://tailwindcss.com/docs/dark-mode",
+   "kind": "docs",
+   "text": "Using variants to style your site in dark mode. If you want your dark theme driven by a CSS selector, override the dark variant with @custom-variant.",
+   "drafts": {
+    "kind": [
+     "follow the docs page i had open {when}",
+     "set it up exactly like in the documentation i was on {when}"
+    ],
+    "topic": [
+     "use the custom variant from the docs {when} for our switch",
+     "make dark follow a class, the new tailwind docs had the one-liner"
+    ],
+    "para": [
+     "the reference page i read {when} on switching to a night palette with a single directive, do that for our app"
+    ],
+    "typo": [
+     "drak mode from the tailwind docs {when}, use the selecter version"
+    ],
+    "nl": [
+     "zet dark mode aan zoals in de tailwind docs van {wanneer}, met die custom variant"
+    ]
+   }
+  },
+  {
+   "title": "Dark Mode - Tailwind CSS",
+   "url": "https://v3.tailwindcss.com/docs/dark-mode",
+   "kind": "docs",
+   "text": "",
+   "drafts": {
+    "kind": [
+     "copy the config from the docs page {when}",
+     "that documentation page i read {when}, does our setup match it?"
+    ],
+    "topic": [
+     "we're still on v3, do dark mode like the docs from {when}",
+     "the older v3 docs had dark mode set to class, add that to our config"
+    ],
+    "para": [
+     "the legacy reference i had open about flipping the whole ui to black with a config key, we haven't upgraded so use that one"
+    ],
+    "typo": [
+     "tailwnd v3 docs on dark mdoe, our project is still old so use taht"
+    ],
+    "nl": [
+     "wij zitten nog op v3 dus pak de oude docs van {wanneer} over dark mode"
+    ]
+   }
+  },
+  {
+   "title": "Authentication | Playwright",
+   "url": "https://playwright.dev/docs/auth",
+   "kind": "docs",
+   "text": "Tests can load existing authenticated state. This eliminates the need to authenticate in every test.",
+   "drafts": {
+    "kind": [
+     "do it the way the docs i read {when} say",
+     "which section of that documentation page {when} covers our case?"
+    ],
+    "topic": [
+     "reuse the login in e2e like the playwright docs {when} on authentication",
+     "add the auth setup project from the docs to our tests"
+    ],
+    "para": [
+     "the guide i had open {when} on staying signed in between browser runs, wire it into our suite"
+    ],
+    "typo": [
+     "playwrite docs on authentcation from {when}, save the storage state once"
+    ],
+    "nl": [
+     "elke test logt nu opnieuw in, fix dat volgens die playwright docs over auth"
+    ]
+   }
+  },
+  {
+   "title": "PostgreSQL: Documentation: 17: E.8. Release 17",
+   "url": "https://www.postgresql.org/docs/17/release-17.html",
+   "kind": "release",
+   "text": "New memory management for VACUUM reduces memory consumption and can improve overall vacuuming performance.",
+   "drafts": {
+    "kind": [
+     "go through the release notes i opened {when} and tell me what breaks for us",
+     "which items in the release notes from {when} do we care about"
+    ],
+    "topic": [
+     "the postgres 17 release notes {when}, anything on vacuum we can use",
+     "upgrade us to 17, the release notes said memory use drops"
+    ],
+    "para": [
+     "the changelog i read for our database, not the latest major but the one before, check our extensions against it"
+    ],
+    "typo": [
+     "postgress 17 relese notes from {when}, list the vaccum changes"
+    ],
+    "nl": [
+     "ga door die release notes van postgres 17 heen en kijk wat er voor onze vacuum jobs verandert"
+    ]
+   }
+  },
+  {
+   "title": "PostgreSQL: Documentation: 18: E.2. Release 18",
+   "url": "https://www.postgresql.org/docs/18/release-18.html",
+   "kind": "release",
+   "text": "An asynchronous I/O subsystem can improve performance of sequential scans, bitmap heap scans, vacuums, and other operations.",
+   "drafts": {
+    "kind": [
+     "make an upgrade ticket from the release notes {when}",
+     "skim the release page i had open {when} for breaking changes"
+    ],
+    "topic": [
+     "test the async io stuff from the 18 release notes i read {when}",
+     "the release notes mentioned faster sequential scans, does that help our reports query"
+    ],
+    "para": [
+     "the latest major of our database, i read its changelog {when}, see what the parallel disk reads would bring us"
+    ],
+    "typo": [
+     "asynchronus io in the postgres 18 notes {when}, bench it agianst our current db"
+    ],
+    "nl": [
+     "in de release notes van postgres 18 van {wanneer} stond iets over async io, zet dat aan op staging"
+    ]
+   }
+  },
+  {
+   "title": "lanternfish/tidepool: A small, keyboard-driven mail client for the terminal - Codeberg.org",
+   "url": "https://codeberg.org/lanternfish/tidepool",
+   "kind": "repo",
+   "text": "",
+   "drafts": {
+    "kind": [
+     "clone the repo i was looking at {when}",
+     "how does that repo from {when} structure its config? copy the layout"
+    ],
+    "topic": [
+     "that repo {when} with the mail client, borrow its shortcuts",
+     "look at how the tidepool repo on codeberg does config"
+    ],
+    "para": [
+     "i found an open source inbox that runs in the console without a mouse, use its approach for our tui"
+    ],
+    "typo": [
+     "terminal mial client repo on codberg, how does it do threading"
+    ],
+    "nl": [
+     "die repo van {wanneer} met die mail client voor in de terminal, kijk hoe ze de sneltoetsen doen"
+    ]
+   }
+  },
+  {
+   "title": "Plasma / KWin · GitLab",
+   "url": "https://invent.kde.org/plasma/kwin",
+   "kind": "repo",
+   "text": "Easy to use, but flexible, X Window Manager and Wayland Compositor",
+   "drafts": {
+    "kind": [
+     "look at the repo i had open {when} and tell me how they run their tests",
+     "copy the ci setup from that repo {when}"
+    ],
+    "topic": [
+     "how does the window manager repo {when} do snapping, i want it in our canvas",
+     "the kwin repo has a tiling script api, make our layout engine scriptable like that"
+    ],
+    "para": [
+     "the source i browsed {when} for that linux desktop thing that draws and stacks your screens, see how they handle vsync"
+    ],
+    "typo": [
+     "kwin rpeo from {when}, find how they do the wobly animation"
+    ],
+    "nl": [
+     "in de repo van die window manager die ik {wanneer} bekeek zit een tiling systeem, leg uit hoe dat werkt"
+    ]
+   }
+  },
+  {
+   "title": "#7316 - Actions: cache is not restored when the branch name contains a slash - forgejo/forgejo - Codeberg.org",
+   "url": "https://codeberg.org/forgejo/forgejo/issues/7316",
+   "kind": "issue",
+   "text": "",
+   "drafts": {
+    "kind": [
+     "is the issue i was reading {when} the same as our bug?",
+     "apply the workaround from that issue {when}"
+    ],
+    "topic": [
+     "we hit that issue from {when} with a slash in the branch, work around it in ci",
+     "that issue about weird branch names, sanitize our keys"
+    ],
+    "para": [
+     "the bug report i found {when} where git refs like feat/foo make the pipeline start cold every time, patch ours"
+    ],
+    "typo": [
+     "frogejo issue about the slahs in branch names, does it hit us too"
+    ],
+    "nl": [
+     "wij hebben hetzelfde als in die issue van {wanneer} over een slash in de branch naam, los op in onze workflow"
+    ]
+   }
+  },
+  {
+   "title": "#7544 - Actions: cache restore fails silently on arm64 runners - forgejo/forgejo - Codeberg.org",
+   "url": "https://codeberg.org/forgejo/forgejo/issues/7544",
+   "kind": "issue",
+   "text": "The log says the key was found, then the step ends after zero bytes. Works on amd64 with the same workflow.",
+   "drafts": {
+    "kind": [
+     "just tell me if the issue from {when} is fixed yet",
+     "write a comment for that issue i had open {when} with our stack trace"
+    ],
+    "topic": [
+     "our arm64 runners have the problem from that issue {when}, add a check",
+     "the issue where restore dies without an error, make our job exit 1 then"
+    ],
+    "para": [
+     "bug ticket i read {when}: raspberry pi style machines pretend to load saved artifacts but get nothing, pin ours to intel for now"
+    ],
+    "typo": [
+     "arm64 runer issue from {when}, the cahce one, add a fallback"
+    ],
+    "nl": [
+     "die issue over de cache op arm64, zet een fallback in onze pipeline tot het gefixt is"
+    ]
+   }
+  },
+  {
+   "title": "staging: add ext-tray-items protocol for status icons (!412) · Merge requests · wayland / wayland-protocols · GitLab",
+   "url": "https://gitlab.freedesktop.org/wayland/wayland-protocols/-/merge_requests/412",
+   "kind": "pr",
+   "text": "",
+   "drafts": {
+    "kind": [
+     "read the merge request from {when} and tell me if we can build on it",
+     "review our diff the same way people did in that mr {when}"
+    ],
+    "topic": [
+     "the merge request {when} adding tray icons, stub the client side for us",
+     "that mr about status icons, does our app need changes once it lands"
+    ],
+    "para": [
+     "the pr i looked at {when} for little indicators next to the clock on linux, prepare our app for it"
+    ],
+    "typo": [
+     "tray icno merge reqeust from {when}, write the rust bindigns for it"
+    ],
+    "nl": [
+     "kijk even naar die merge request over tray icons, kunnen wij daar al tegenaan bouwen"
+    ]
+   }
+  },
+  {
+   "title": "Machine-learned nowcasting of extreme rainfall from radar | Nature",
+   "url": "https://www.nature.com/articles/s41586-026-09871-4",
+   "kind": "paper",
+   "text": "",
+   "drafts": {
+    "kind": [
+     "implement the method from the paper i read {when}",
+     "put the abstract of that paper from {when} in plain words in the readme"
+    ],
+    "topic": [
+     "try the loss from that rainfall paper {when}, the radar one",
+     "reproduce the baseline in the radar paper on nowcasting"
+    ],
+    "para": [
+     "the study i skimmed about guessing downpours from weather dishes on the ground, write a loader for its dataset"
+    ],
+    "typo": [
+     "rainfal paper with the radr data, set up a notebok for it"
+    ],
+    "nl": [
+     "die paper van {wanneer} over neerslag voorspellen met radar, bouw de baseline na in pytorch"
+    ]
+   }
+  },
+  {
+   "title": "Nowcasting extreme rainfall with satellite data where radar is absent | Nature",
+   "url": "https://www.nature.com/articles/s41586-026-10233-8",
+   "kind": "paper",
+   "text": "Most of the world has no ground radar. Here we train a model on geostationary imagery and reach useful skill up to 90 minutes ahead.",
+   "drafts": {
+    "kind": [
+     "what hardware did they use in the paper {when}? check if ours is enough",
+     "cite the paper i had open {when} in our docs"
+    ],
+    "topic": [
+     "satellite only version, like the paper {when} on places with no radar",
+     "that paper {when} that uses geostationary imagery, can we fetch the same tiles"
+    ],
+    "para": [
+     "the research i read {when} on predicting storms from space for countries lacking equipment, sketch the input pipeline"
+    ],
+    "typo": [
+     "satelite nowcasting papper from {when}, estimate gpu hours"
+    ],
+    "nl": [
+     "pak de paper met satellietbeelden van {wanneer}, niet die met radar, en maak een dataloader"
+    ]
+   }
+  },
+  {
+   "title": "Why Do Developers Ignore Static Analysis Warnings? A Field Study | Proceedings of the 47th International Conference on Software Engineering",
+   "url": "https://dl.acm.org/doi/10.1145/3712003.3718846",
+   "kind": "paper",
+   "text": "We interviewed 34 engineers and replayed two years of build logs.",
+   "drafts": {
+    "kind": [
+     "summarise the paper from {when} in five bullets for the team",
+     "that academic paper i opened {when}, what was their dataset? collect something similar"
+    ],
+    "topic": [
+     "trim our eslint rules based on the paper {when} about ignored warnings",
+     "static analysis output nobody reads, that acm paper {when} had advice, apply it to our ci"
+    ],
+    "para": [
+     "the research i read on coders tuning out linters, cut our noisiest checks accordingly"
+    ],
+    "typo": [
+     "ignroed warnigns paper from {when}, which of our lint rules fit that"
+    ],
+    "nl": [
+     "in die paper stond waarom developers static analysis negeren, maak onze lint output korter op basis daarvan"
+    ]
+   }
+  },
+  {
+   "title": "Elgato Stream Deck MK.2 - 15 toetsen - Zwart | bol",
+   "url": "https://www.bol.com/nl/nl/p/elgato-stream-deck-mk-2-15-toetsen-zwart/9300000043177120/",
+   "kind": "product",
+   "text": "",
+   "drafts": {
+    "kind": [
+     "scrape the price of the product i looked at {when}",
+     "add the product page from {when} to my wishlist json"
+    ],
+    "topic": [
+     "write a plugin for that stream deck i was looking at {when}",
+     "price alert script for the elgato thing on bol"
+    ],
+    "para": [
+     "the little button pad i nearly bought {when}, generate an icon set for its keys"
+    ],
+    "typo": [
+     "elgto stream dekc from {when}, make a profile that runs our deploy scripts"
+    ],
+    "nl": [
+     "dat ding met knopjes op bol van {wanneer}, maak een script dat me mailt als hij goedkoper wordt"
+    ]
+   }
+  },
+  {
+   "title": "BEKANT Desk sit/stand, white, 160x80 cm - IKEA",
+   "url": "https://www.ikea.com/nl/en/p/bekant-desk-sit-stand-white-s69022537/",
+   "kind": "product",
+   "text": "You can easily raise and lower the table top with the help of the electric motor.",
+   "drafts": {
+    "kind": [
+     "the product i was viewing {when}, put its dimensions in our room planner",
+     "compare that product from {when} with what's in inventory.csv"
+    ],
+    "topic": [
+     "model the desk from {when} in the floor plan script",
+     "that ikea desk with the motor, control it from the pi"
+    ],
+    "para": [
+     "the up and down workstation i was eyeing {when}, add a reminder to my menubar app to get up every hour"
+    ],
+    "typo": [
+     "ikea dsek from {when}, add it to the room planer json"
+    ],
+    "nl": [
+     "dat zit sta bureau van ikea, zet de maten in het plattegrond script"
+    ]
+   }
+  },
+  {
+   "title": "Appartement te koop: Zonnehoflaan 88-2 3599 XX Utrecht [funda]",
+   "url": "https://www.funda.nl/detail/koop/utrecht/appartement-zonnehoflaan-88-2/43187265/",
+   "kind": "listing",
+   "text": "Licht driekamerappartement van 74 m² met balkon op het zuiden. Energielabel B, vraagprijs € 395.000 k.k.",
+   "drafts": {
+    "kind": [
+     "add the listing i saw {when} to the tracker sheet",
+     "write me a message to the agent for that listing from {when}"
+    ],
+    "topic": [
+     "funda listing {when} in utrecht with energielabel B, add it to my sheet script",
+     "calc the mortgage for that zonnehoflaan listing, the one with the balkon"
+    ],
+    "para": [
+     "that sunny flat i looked at with outdoor space facing south, run the monthly cost calc on it"
+    ],
+    "typo": [
+     "funda lising in utrect {when}, the one with the balkon, put it in the csv"
+    ],
+    "nl": [
+     "reken de maandlasten uit voor dat appartement met balkon van {wanneer}"
+    ]
+   }
+  },
+  {
+   "title": "Appartement te koop: Zonnehoflaan 14-4 3599 XY Utrecht [funda]",
+   "url": "https://www.funda.nl/detail/koop/utrecht/appartement-zonnehoflaan-14-4/43190418/",
+   "kind": "listing",
+   "text": "",
+   "drafts": {
+    "kind": [
+     "the listing from {when}, work out travel time to the office for it",
+     "scrape the photos from that listing i had open {when}"
+    ],
+    "topic": [
+     "zonnehoflaan 14, that funda listing {when}, compare price per m2 with the other one",
+     "the utrecht listing at number 14, add it to compare.py"
+    ],
+    "para": [
+     "the second home i viewed online {when} on that same street, do the same cost calc"
+    ],
+    "typo": [
+     "zonehoflaan 14 lsiting on funda, get the travel time to work for it"
+    ],
+    "nl": [
+     "die tweede woning op de zonnehoflaan, nummer 14, zet die ook in de vergelijking"
+    ]
+   }
+  },
+  {
+   "title": "Te koop: Synology DS923+ met 4x 8TB - Vraag & Aanbod - Tweakers",
+   "url": "https://tweakers.net/aanbod/3964127/synology-ds923+-met-4x-8tb.html",
+   "kind": "listing",
+   "text": "Twee jaar oud, draait stil. Schijven zijn getest, rapport zit erbij. Ophalen in Zwolle of verzenden.",
+   "drafts": {
+    "kind": [
+     "the ad i found {when}, is that price fair? build a quick comparison",
+     "draft a message to the seller of that listing from {when}"
+    ],
+    "topic": [
+     "the synology listing from {when}, work out what raid setup fits those drives",
+     "second hand nas ad with 4x 8tb, would that hold our backups for two years?"
+    ],
+    "para": [
+     "someone's selling a used network storage box, saw it {when}, plan how i'd move our files onto it"
+    ],
+    "typo": [
+     "synolgy ad on tweakers {when}, calc the usable space w raid5"
+    ],
+    "nl": [
+     "die synology op vraag en aanbod, maak een migratieplan vanaf onze oude server"
+    ]
+   }
+  },
+  {
+   "title": "Vegetarische lasagne met spinazie recept - Allerhande | Albert Heijn",
+   "url": "https://www.ah.nl/allerhande/recept/R-R1199482/vegetarische-lasagne-met-spinazie",
+   "kind": "recipe",
+   "text": "",
+   "drafts": {
+    "kind": [
+     "scale the recipe i opened {when} to 12 people and print it as markdown",
+     "use the recipe from {when} as the seed data for the demo"
+    ],
+    "topic": [
+     "add the lasagne recipe from {when}, the spinazie one, to meals.json",
+     "that vegetarische lasagne recipe without the lentils, make a shopping list from it"
+    ],
+    "para": [
+     "the meatless oven dish with leafy greens i looked at {when}, put it in the week planner"
+    ],
+    "typo": [
+     "spinzie lasagna recpie from {when}, convert it to our schema"
+    ],
+    "nl": [
+     "zet dat recept voor lasagne met spinazie in de weekplanner app"
+    ]
+   }
+  },
+  {
+   "title": "Vegetarische lasagne met aubergine en linzen recept - Allerhande | Albert Heijn",
+   "url": "https://www.ah.nl/allerhande/recept/R-R1200317/vegetarische-lasagne-met-aubergine-en-linzen",
+   "kind": "recipe",
+   "text": "Bak de plakken aubergine in delen goudbruin. Laat de linzen uitlekken en schep ze door de tomatensaus.",
+   "drafts": {
+    "kind": [
+     "parse the recipe page from {when} into ingredients and steps",
+     "that recipe i was on {when}, what do i still need? check pantry.json"
+    ],
+    "topic": [
+     "the aubergine lasagne recipe {when}, use it as a test fixture",
+     "recipe with linzen and aubergine, halve it and write the quantities to dinner.md"
+    ],
+    "para": [
+     "the casserole i found {when} with eggplant and pulses, turn it into a grocery list"
+    ],
+    "typo": [
+     "abergine lasagne recept {when}, parse it for the cookng app"
+    ],
+    "nl": [
+     "maak een boodschappenlijst van dat recept van {wanneer} met aubergine en linzen"
+    ]
+   }
+  },
+  {
+   "title": "Posbank loop from Dieren | Hike | Komoot",
+   "url": "https://www.komoot.com/tour/2049183375",
+   "kind": "map",
+   "text": "Distance 17.4 km, uphill 290 m. Mostly unpaved surfaces, some sections may be sandy.",
+   "drafts": {
+    "kind": [
+     "the map i had open {when}, export the route as gpx and plot it",
+     "how far was the route on that map from {when}? put it in my training log"
+    ],
+    "topic": [
+     "the posbank route {when}, compute the elevation profile",
+     "that hike on the map starting in dieren, plot it with leaflet"
+    ],
+    "para": [
+     "the walk i was planning {when} through the heath near arnhem, draw it on our trip viewer"
+    ],
+    "typo": [
+     "posbnak route on komoot from {when}, get the gpx and smooth it"
+    ],
+    "nl": [
+     "die wandelroute over de posbank, maak er een kaartje van met de hoogtemeters"
+    ]
+   }
+  },
+  {
+   "title": "Trial to paid funnel • PostHog",
+   "url": "https://eu.posthog.com/project/48213/dashboard/219064",
+   "kind": "dashboard",
+   "text": "",
+   "drafts": {
+    "kind": [
+     "the dashboard from {when} looked off, check the query behind it",
+     "rebuild the dashboard i had open {when} as a page in our admin"
+    ],
+    "topic": [
+     "the funnel dashboard {when} shows a drop at step 2, find out why in the code",
+     "posthog dashboard on trial users, add the same numbers to our weekly email"
+    ],
+    "para": [
+     "those charts i was staring at {when} on how many testers end up buying, write the sql for it"
+    ],
+    "typo": [
+     "trail to paid dashbord from {when}, export it to csv every monday"
+    ],
+    "nl": [
+     "op dat dashboard van {wanneer} zakt de funnel in, zoek uit of dat door onze release komt"
+    ]
+   }
+  },
+  {
+   "title": "Distributed Systems for Practitioners | Coursera",
+   "url": "https://www.coursera.org/learn/distributed-systems-practitioners",
+   "kind": "course",
+   "text": "Module 3 covers leader election, logs and what consensus really promises. Weekly assignments in the language of your choice.",
+   "drafts": {
+    "kind": [
+     "make a study plan for the course i found {when}",
+     "set up a repo with folders per chapter for that course from {when}"
+    ],
+    "topic": [
+     "scaffold the leader election exercise from the course {when}",
+     "that coursera course {when} on distributed systems, which parts do i need for our replication bug"
+    ],
+    "para": [
+     "the online class i was checking out about keeping many machines in agreement, build a toy raft to go with it"
+    ],
+    "typo": [
+     "distribted systems course {when}, mak a repo skeleton for the homework"
+    ],
+    "nl": [
+     "die cursus over distributed systems, zet alvast een repo klaar met een map per module"
+    ]
+   }
+  },
+  {
+   "title": "Crontab.guru - The cron schedule expression generator",
+   "url": "https://crontab.guru/#15_3_*_*_1-5",
+   "kind": "tool",
+   "text": "“At 03:15 on every day-of-week from Monday through Friday.”",
+   "drafts": {
+    "kind": [
+     "use the setting i made in that online tool {when}",
+     "the web tool i had open {when}, can you build a mini version in our settings screen"
+    ],
+    "topic": [
+     "take the cron expression from the tool {when} and put it in the workflow",
+     "that schedule tool for cron, embed something like it in our job editor"
+    ],
+    "para": [
+     "the site i used {when} to work out when the nightly backup fires, copy the five fields into our yaml"
+    ],
+    "typo": [
+     "cornjob expression i made in that tool {when}, put it in the k8s manfest"
+    ],
+    "nl": [
+     "pak die cron expressie uit dat tooltje en zet hem in de github action"
+    ]
+   }
+  },
+  {
+   "title": "regex101: build, test, and debug regex",
+   "url": "https://regex101.com/r/Tq4vNz/3",
+   "kind": "tool",
+   "text": "",
+   "drafts": {
+    "kind": [
+     "what i had in that online tool {when}, turn it into a helper function",
+     "save the stuff from the tool i was using {when} in scripts/"
+    ],
+    "topic": [
+     "use the regex i had open in that tool {when} for the invoice parser",
+     "that regex debug site, port my pattern to go"
+    ],
+    "para": [
+     "the pattern matcher playground i was messing with, move what i wrote into the validator"
+    ],
+    "typo": [
+     "regx from that tester site {when}, escape it for java"
+    ],
+    "nl": [
+     "die regex die ik {wanneer} in dat tooltje had, zet hem in de parser met een paar tests"
+    ]
+   }
+  },
+  {
+   "title": "Web Content Accessibility Guidelines (WCAG) 2.2",
+   "url": "https://www.w3.org/TR/WCAG22/",
+   "kind": "spec",
+   "text": "",
+   "drafts": {
+    "kind": [
+     "check this component against the spec i had open {when}",
+     "link the right section of that spec from {when} in the comments"
+    ],
+    "topic": [
+     "our buttons are too small for the spec {when}, the accessibility one, fix them",
+     "audit focus styles against the wcag spec i was reading"
+    ],
+    "para": [
+     "the standard i was reading {when} on making sites usable for blind visitors, go over our forms with it"
+    ],
+    "typo": [
+     "wcga 2.2 spec from {when}, check contrst on all our buttons"
+    ],
+    "nl": [
+     "loop onze formulieren na tegen die wcag spec van {wanneer}"
+    ]
+   }
+  }
+ ],
+ "none": [
+  "the build from yesterday failed on the lint step, fix it",
+  "rename getUser to fetchUser everywhere and update the tests",
+  "write a tweet announcing v2 of the cli, keep it under 200 characters",
+  "draft a blog post about our move to typescript, 600 words",
+  "why is the login test flaky since last week",
+  "add an index on orders.customer_id and generate the migration",
+  "revert what we changed this morning in the auth middleware",
+  "make a new page for pricing with three tiers",
+  "drop the unused columns from the invoices table",
+  "can you make the sidebar collapsible",
+  "the deploy from last night broke the webhook endpoint, check the logs",
+  "create an empty state for the projects list with a button",
+  "write release notes for 1.8 from the merged prs",
+  "add dark mode to the settings screen",
+  "bump all dependencies and run the tests",
+  "record a short demo video script for the onboarding flow",
+  "the cron job ran twice yesterday, find out why",
+  "split this file into smaller modules, no behaviour changes",
+  "add a feature flag for the new checkout",
+  "write an article for our docs on how retries work",
+  "make the error messages in the import form friendlier",
+  "refactor useCart so it no longer rerenders on every keystroke",
+  "i committed the wrong file an hour ago, take it out of the last commit",
+  "set up playwright and write one login test",
+  "convert the csv parser to streaming",
+  "the query for the revenue report takes 9 seconds, make it faster",
+  "add a command palette with cmd+k, list all routes in it",
+  "write a linkedin post about our launch, friendly tone",
+  "what does this regex do: ^\\d{4}-\\d{2}$",
+  "add rate limiting to the public api, 60 per minute",
+  "the tests i wrote yesterday don't cover the refund path, add those",
+  "generate a podcast rss feed from the episodes folder",
+  "make the video player remember the playback position",
+  "build a recipe model with ingredients, steps and servings",
+  "add a map to the store finder page",
+  "show the funnel as a bar chart in the admin dashboard",
+  "write a spec for the export feature before you code anything",
+  "open a pr for this branch and ask for review",
+  "our ci takes 14 minutes, find the slowest step",
+  "explain how the sync module resolves conflicts",
+  "clean up the comments you added earlier today",
+  "move the secrets from the compose file to env vars",
+  "use the new logo i put in assets/ this morning",
+  "create a github issue for the memory leak with repro steps",
+  "the news section on the homepage shows the wrong dates",
+  "add schema.org product markup to the product pages",
+  "make the drag handle bigger on touch screens",
+  "write a script that checks when our tls certs expire",
+  "translate the marketing page to german",
+  "let users sort listings by price and date",
+  "continue where we left off last night",
+  "add pagination to the articles endpoint",
+  "the cache isn't invalidated when a post is edited",
+  "write a paper-style abstract for our benchmark results",
+  "upgrade us to postgres 18 on staging and report what breaks",
+  "update the course progress bar when a lesson is finished",
+  "turn off skeleton loading for the search results",
+  "stop logging full request bodies in production",
+  "merge main into this branch and solve the conflicts",
+  "make the repo private in the terraform config and add me as admin",
+  "voeg een veld telefoonnummer toe aan het klantformulier",
+  "de build van gisteren is stuk, kijk wat er mis is",
+  "schrijf een tweet over onze nieuwe versie, niet te lang",
+  "maak een nieuwe pagina voor de prijzen",
+  "haal de console.logs weg uit de checkout",
+  "waarom is deze query zo traag, kan er een index op",
+  "zet de tests van vanochtend om naar vitest",
+  "fix de typefouten in de readme en push het",
+  "maak een filmpjespagina met een grid van drie kolommen",
+  "de deploy van gisteravond heeft de webhooks gesloopt, draai hem terug",
+  "kan je de foutmeldingen in het nederlands zetten",
+  "schrijf een artikel voor de docs over onze api limieten",
+  "voeg dark mode toe, maar alleen in de admin",
+  "refactor die functie even, hij is veel te lang",
+  "maak een script dat elke maandag de backups opruimt",
+  "de btw wordt verkeerd afgerond op de factuur, los dat op",
+  "zet een blog op in /blog met mdx",
+  "verander de knop naar groen en commit het",
+  "wat hebben we eergisteren aan de sync module veranderd",
+  "maak een recepten app met een boodschappenlijst, begin met het datamodel"
+ ]
+}

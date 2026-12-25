@@ -1,0 +1,19 @@
+<!doctype html><meta charset="utf-8"><title>Demo agenda</title>
+<body style="font:16px sans-serif;margin:80px">
+<p>Which part should we show first in the product walkthrough?</p>
+<div id="body" role="textbox" aria-label="Message Body" aria-multiline="true"
+     contenteditable="true" style="white-space:pre-wrap;min-height:180px;width:620px">I would</div>
+<script>
+const editor = document.querySelector('#body')
+editor.focus()
+getSelection().collapse(editor, editor.childNodes.length)
+function fail(event) {
+    event.preventDefault()
+    document.title = 'Unexpected input'
+}
+document.addEventListener('keydown', event => {
+    if (['Enter', 'Tab'].includes(event.key) || ['Enter', 'NumpadEnter', 'Tab'].includes(event.code)) fail(event)
+})
+// Gmail itself takes a paste. Only the private clipboard case must do without.
+if (!location.search) document.addEventListener('paste', fail)
+</script>

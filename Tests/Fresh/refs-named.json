@@ -1,0 +1,378 @@
+{
+ "pages": [
+  {
+   "title": "Orla Fenwick on X: \"we deleted our design system and shipped twice as fast\" / X",
+   "url": "https://x.com/orlafen/status/2133700000000005101",
+   "kind": "post",
+   "text": "",
+   "drafts": {
+    "person": [
+     "use that post by orla fenwick as the hook",
+     "look at orla's tweet for the tone",
+     "that tweet by orla, do the same for our landing page"
+    ],
+    "topic": [
+     "the tweet about deleting the design system, link it in the readme",
+     "orla's post about the design system is what i mean"
+    ],
+    "nl": [
+     "die tweet van orla, zo moet onze intro ook",
+     "gebruik de post van orla fenwick over het design system"
+    ]
+   }
+  },
+  {
+   "title": "Tobias Rehn on X: \"stop writing unit tests for getters. test the seams\" / X",
+   "url": "https://x.com/trehn_dev/status/2133700000000005102",
+   "kind": "post",
+   "text": "",
+   "drafts": {
+    "person": [
+     "do what that tobias tweet says",
+     "that post by Tobias about testing seams, apply it to the parser"
+    ],
+    "topic": [
+     "the x post on testing seams, follow that here",
+     "use the tweet about unit tests for getters as the argument in the pr"
+    ],
+    "nl": [
+     "doe wat tobias zei in die tweet over unit tests",
+     "pak de tweet van tobias rehn erbij"
+    ]
+   }
+  },
+  {
+   "title": "Ines Quarto on X: \"a good onboarding asks for one thing. just one\" / X",
+   "url": "https://x.com/inesquarto/status/2133700000000005103",
+   "kind": "post",
+   "text": "",
+   "drafts": {
+    "person": [
+     "make our onboarding like ines quarto's tweet",
+     "remember that tweet from ines? do that"
+    ],
+    "topic": [
+     "that tweet about onboarding asking for one thing, do exactly that",
+     "use the onboarding tweet as the brief"
+    ],
+    "nl": [
+     "zoals in die tweet van ines, vraag maar een ding"
+    ]
+   }
+  },
+  {
+   "title": "Dmitri Valk on X: \"postgres is enough until it very much is not. a story in 9 parts\" / X",
+   "url": "https://x.com/dmvalk/status/2133700000000005104",
+   "kind": "post",
+   "text": "",
+   "drafts": {
+    "person": [
+     "summarize dmitri's thread for the team",
+     "the dmitri valk thread on postgres, does it apply to us"
+    ],
+    "topic": [
+     "that postgres thread on twitter, pull out the numbers"
+    ],
+    "nl": [
+     "vat die thread van dmitri over postgres samen"
+    ]
+   }
+  },
+  {
+   "title": "Hana Mori on X: \"your changelog is your best marketing page\" / X",
+   "url": "https://x.com/hanamori_/status/2133700000000005105",
+   "kind": "post",
+   "text": "",
+   "drafts": {
+    "person": [
+     "write the release notes the way hana mori's post says",
+     "quote that tweet by hana in the deck"
+    ],
+    "topic": [
+     "the changelog tweet, quote it on the site"
+    ],
+    "nl": [
+     "zet die tweet van hana in de presentatie"
+    ]
+   }
+  },
+  {
+   "title": "Caspian Holt on X: \"we cut inference cost 80% by caching the boring half of every prompt\" / X",
+   "url": "https://x.com/caspianholt/status/2133700000000005106",
+   "kind": "post",
+   "text": "",
+   "drafts": {
+    "person": [
+     "try what caspian did in that tweet",
+     "caspian holt's post on caching prompts, build that"
+    ],
+    "topic": [
+     "that post on x about caching prompts, build it for us"
+    ],
+    "nl": [
+     "bouw wat er in die post van caspian staat over caching"
+    ]
+   }
+  },
+  {
+   "title": "Suki Brandt on X: \"small teams should delete their roadmap every friday\" / X",
+   "url": "https://x.com/sukibrandt/status/2133700000000005107",
+   "kind": "post",
+   "text": "",
+   "drafts": {
+    "person": [
+     "send noor the tweet by suki brandt",
+     "suki's tweet about roadmaps, add it to the notes"
+    ],
+    "topic": [
+     "the tweet about deleting your roadmap, put it in the notes"
+    ],
+    "nl": [
+     "voeg de tweet van suki over roadmaps toe aan de notities"
+    ]
+   }
+  },
+  {
+   "title": "Why Our Queue Kept Losing Jobs | by Marit Solberg | Medium",
+   "url": "https://medium.com/@maritsolberg/why-our-queue-kept-losing-jobs-1f0a",
+   "kind": "blog",
+   "text": "",
+   "drafts": {
+    "person": [
+     "apply the article by marit solberg to our worker",
+     "use marit's blog post on the queue"
+    ],
+    "topic": [
+     "the article about the queue losing jobs, check if we have the same bug",
+     "the blog post on lost jobs is exactly our problem, compare it with worker.ts"
+    ],
+    "nl": [
+     "gebruik het artikel van marit over de queue",
+     "pak dat artikel over verloren jobs erbij"
+    ]
+   }
+  },
+  {
+   "title": "How a Ferry Company Rebuilt Its Booking Site in Six Weeks - Wired",
+   "url": "https://www.wired.com/story/ferry-company-booking-site-six-weeks/",
+   "kind": "article",
+   "text": "",
+   "drafts": {
+    "person": [
+     "use the wired article as the structure for our case study",
+     "that wired piece on the ferry company, copy its structure"
+    ],
+    "topic": [
+     "the article on the ferry booking site, take the timeline from it"
+    ],
+    "nl": [
+     "gebruik het wired artikel over de veerdienst als voorbeeld"
+    ]
+   }
+  },
+  {
+   "title": "Kernel Panic: 40 Years of Crash Screens - YouTube",
+   "url": "https://www.youtube.com/watch?v=kpanic40yrs",
+   "kind": "video",
+   "text": "",
+   "drafts": {
+    "person": [
+     "use the youtube video about crash screens for the error page"
+    ],
+    "topic": [
+     "the crash screens video, take the third example",
+     "make the error page like that video about crash screens"
+    ],
+    "nl": [
+     "maak de foutpagina zoals in die video over crash screens"
+    ]
+   }
+  },
+  {
+   "title": "Lena Aalto: Interfaces That Forgive (Config 2026) - YouTube",
+   "url": "https://www.youtube.com/watch?v=laalto2026x",
+   "kind": "video",
+   "text": "",
+   "drafts": {
+    "person": [
+     "the talk by lena aalto, use her undo pattern",
+     "apply lena's talk on forgiving interfaces"
+    ],
+    "topic": [
+     "the talk about interfaces that forgive, use that undo idea"
+    ],
+    "nl": [
+     "gebruik de talk van lena aalto voor de undo"
+    ]
+   }
+  },
+  {
+   "title": "Row Level Security | Supabase Docs",
+   "url": "https://supabase.com/docs/guides/database/postgres/row-level-security",
+   "kind": "docs",
+   "text": "",
+   "drafts": {
+    "person": [
+     "follow the supabase docs on row level security",
+     "use the supabase page for the policies"
+    ],
+    "topic": [
+     "the docs on row level security, follow them for the new table",
+     "check the row level security page before you write the policy"
+    ],
+    "nl": [
+     "volg de supabase docs over row level security",
+     "gebruik die pagina van supabase voor de policies"
+    ]
+   }
+  },
+  {
+   "title": "Streaming with Suspense | Next.js",
+   "url": "https://nextjs.org/docs/app/guides/streaming",
+   "kind": "docs",
+   "text": "",
+   "drafts": {
+    "person": [
+     "do it like the nextjs docs on streaming"
+    ],
+    "topic": [
+     "the streaming docs, do it that way",
+     "the page about streaming with suspense shows how"
+    ],
+    "nl": [
+     "doe het zoals in de docs over streaming"
+    ]
+   }
+  },
+  {
+   "title": "fix: retry webhooks with jitter by piotrz · Pull Request #418 · acme/hooks · GitHub",
+   "url": "https://github.com/acme/hooks/pull/418",
+   "kind": "pr",
+   "text": "",
+   "drafts": {
+    "person": [
+     "review the pr by piotrz",
+     "finish piotrz's pull request"
+    ],
+    "topic": [
+     "the webhook retry pr, add a test for the jitter",
+     "look at the pull request about retrying webhooks"
+    ],
+    "nl": [
+     "bekijk de pr van piotrz over webhooks"
+    ]
+   }
+  },
+  {
+   "title": "Dock icon flickers after wake · Issue #77 · acme/desk · GitHub",
+   "url": "https://github.com/acme/desk/issues/77",
+   "kind": "issue",
+   "text": "",
+   "drafts": {
+    "topic": [
+     "fix the issue about the dock icon flickering",
+     "the dock icon issue, reproduce it first"
+    ],
+    "nl": [
+     "los het issue over het dock icoon op"
+    ]
+   }
+  },
+  {
+   "title": "Onboarding v5 – Figma",
+   "url": "https://www.figma.com/design/Qw12Er/Onboarding-v5",
+   "kind": "tool",
+   "text": "",
+   "drafts": {
+    "topic": [
+     "build the onboarding figma file",
+     "match the figma design for onboarding"
+    ],
+    "nl": [
+     "bouw het figma design voor onboarding"
+    ]
+   }
+  },
+  {
+   "title": "Checkout errors - Dashboards - Grafana",
+   "url": "https://acme.grafana.net/d/ce77/checkout-errors",
+   "kind": "dashboard",
+   "text": "",
+   "drafts": {
+    "topic": [
+     "add a panel for refunds to the grafana dashboard on checkout errors",
+     "the checkout errors dashboard, explain the spike"
+    ],
+    "nl": [
+     "leg de piek uit op het dashboard met checkout errors"
+    ]
+   }
+  },
+  {
+   "title": "Attention Residue in Long Coding Sessions - arXiv",
+   "url": "https://arxiv.org/abs/2611.04410",
+   "kind": "paper",
+   "text": "",
+   "drafts": {
+    "topic": [
+     "the paper on attention residue, summarize it",
+     "use the arxiv paper about coding sessions as the source"
+    ],
+    "nl": [
+     "vat de paper over attention residue samen"
+    ]
+   }
+  },
+  {
+   "title": "Mara's Smoky Lentil Stew | Serious Eats",
+   "url": "https://www.seriouseats.com/smoky-lentil-stew",
+   "kind": "recipe",
+   "text": "",
+   "drafts": {
+    "person": [
+     "use the serious eats recipe as sample data"
+    ],
+    "topic": [
+     "the lentil stew recipe, use it as sample data"
+    ],
+    "nl": [
+     "gebruik het recept voor linzen van serious eats als testdata"
+    ]
+   }
+  }
+ ],
+ "none": [
+  "add a retry to the webhook sender",
+  "write a tweet about our onboarding",
+  "draft a post on x about the launch",
+  "the queue drops jobs after a deploy, fix it",
+  "make the onboarding shorter, ask for one thing",
+  "remove the design system package",
+  "write a blog post about postgres",
+  "the error page needs a better headline",
+  "add row level security to the orders table",
+  "schrijf een tweet over onze release",
+  "maak een artikel over de queue",
+  "voeg streaming toe aan de chat route",
+  "tobias wants the parser faster, profile it",
+  "ask ines what the onboarding should do",
+  "suki said the roadmap is done, update it",
+  "send orla the build when it is green",
+  "cache the prompts per user",
+  "set up a dashboard for checkout errors",
+  "fix the dock icon size",
+  "summarize what changed today",
+  "post the changelog to slack when a release goes out",
+  "the tweet button is misaligned on mobile",
+  "add an embed for tweets to the editor",
+  "the video player stutters in safari",
+  "rename the article table to stories",
+  "the docs folder is empty, remove it",
+  "close the pr when ci is green",
+  "hana needs access to the repo, add her",
+  "zet de tests aan in ci",
+  "dmitri vraagt of postgres 17 kan, zoek het uit",
+  "make tweets load lazily in the feed",
+  "open a pull request for this branch"
+ ]
+}

@@ -1,0 +1,6 @@
+{
+  "indentation": { "spaces": 4 },
+  "lineLength": 144,
+  "respectsExistingLineBreaks": true,
+  "rules": { "NoAssignmentInExpressions": false }
+}

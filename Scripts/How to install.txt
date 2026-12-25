@@ -1,0 +1,24 @@
+Athren Recall
+For Macs with Apple silicon and macOS 26 or later.
+
+Install
+1. Drag Athren Recall into Applications. Open it there, not from Downloads.
+2. macOS says it was not opened, because Apple has not checked it. Click Done, not Move to Trash.
+3. Open System Settings > Privacy & Security. Scroll to the bottom. Next to Athren Recall, click Open Anyway.
+4. Click Open Anyway once more and use Touch ID or your password.
+What this means: https://support.apple.com/en-us/102445
+
+You need Claude Code or the Codex CLI, signed in. Replies count toward that plan.
+
+Use
+Click in a message box or an AI prompt and tap the right Option key (⌥, to the right of the space bar). Recall writes, you send.
+Mention a page you saw while writing to an AI. Press Tab twice to add its link.
+
+Privacy
+Your history stays on this Mac, encrypted. Pictures of pages you linked stay for up to seven days.
+Claude Code or Codex gets a conversation when you tap in it. If you chose to have replies ready, Claude gets it before you tap.
+Your AI apps get what they look up.
+Once an hour Claude can get a few lines about you, with your name and email address and the names of your apps, sites and projects.
+Leave out apps and sites in Settings > Privacy. Pause everything in the menu bar.
+
+Updates come by themselves.

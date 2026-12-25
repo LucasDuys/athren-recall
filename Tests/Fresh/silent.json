@@ -1,0 +1,321 @@
+{
+"lines": [
+"that was good but this is not",
+"is that what you want or this",
+"no that is wrong, do it again",
+"this is fine but that needs to be smaller",
+"that looks better, now do the other one",
+"why is this so slow",
+"i dont like that, make it calmer",
+"ok do that then",
+"this should not happen, find out why it does",
+"that part is right, keep it",
+"can you make this shorter",
+"is this really needed",
+"does that make sense to you",
+"that did not fix it, it is still broken",
+"this one first and then that one",
+"make it less loud than this",
+"not that, the other way around",
+"leave this alone and only touch the footer",
+"the issue with the docker build is the cache",
+"there is an issue with the login after a reset",
+"the only issue i have is the spacing",
+"this is not an issue for us",
+"create an issue for the flicker and move on",
+"what is the issue here",
+"the issue is that the release is too big",
+"we need to talk about agent memory before the release",
+"let us talk about pricing tomorrow",
+"talk me through the build step by step",
+"we need a dashboard with checkout errors",
+"the dashboard is too busy, remove half of it",
+"put the numbers on the dashboard",
+"the dashboard should load in under a second",
+"make a dashboard for the traffic",
+"write a tweet about our onboarding",
+"i want a tweet for this launch",
+"make the tweet button blue",
+"tweets should load lazily in the feed",
+"draft three tweets about small teams",
+"the tweet composer loses focus on enter",
+"nobody will tweet about this",
+"post the release notes on monday",
+"we ship on monday, make sure ci is green by then",
+"from monday on the price goes up",
+"move the meeting from monday to tuesday",
+"monday is too late, do it today",
+"the numbers from monday are wrong",
+"write an article about why we ship fast",
+"the article title is cut off on mobile",
+"an article needs a hero image and an author",
+"rename article to story everywhere",
+"the article list should be sorted by date",
+"remove the page from the menu",
+"the page jumps when the font loads",
+"add a page for the team",
+"the settings page needs a save button",
+"this page is getting too long, split it",
+"the docs are out of date, rewrite them",
+"add docs for the new endpoint",
+"write the docs in dutch too",
+"the pr is ready, merge it",
+"open a pr for this and stop",
+"rebase the pr on main",
+"keep the pr small",
+"the repo is too big to clone, clean it up",
+"clone the repo and run the tests",
+"the video should autoplay without sound",
+"make a short video of the new flow",
+"the paper size should be a4",
+"print the invoice on paper",
+"the recipe for a good commit is one change",
+"the design is done, build it",
+"the design feels heavy, take things out",
+"use less words",
+"fix the failing test and push",
+"run the checks and tell me what failed",
+"what changed since yesterday",
+"continue where you left off",
+"do not touch the database",
+"make the header sticky",
+"the sidebar should collapse on small screens",
+"add error handling to the parser",
+"write tests for the date helper",
+"the build takes too long, cut it in half",
+"we moved from react to svelte last year, remove the old config",
+"it comes from the api, not from the cache",
+"where does this number come from",
+"the feedback from customers is that it is too slow",
+"import the data from the sheet every night",
+"send the email from the new domain",
+"delete everything from the old folder",
+"the reference is missing in the footnote",
+"save my notes when i close the window",
+"the map does not load in safari",
+"add a map to the contact section",
+"the question is whether we need it at all",
+"answer in one sentence",
+"ask me before you delete anything",
+"the guide line is one pixel off",
+"i open the app and nothing happens",
+"when i click save it closes",
+"i read the logs and it is the timeout",
+"i found a bug in the export",
+"i looked at it and it is fine",
+"i saw it fail twice today",
+"i used to like it more",
+"we looked at the numbers and they are off",
+"the last step fails",
+"last time this took an hour",
+"earlier versions did not have this",
+"just do the first one",
+"can you explain why that happens in the worker",
+"that thing with the scroll is back",
+"this week we focus on speed",
+"today i want to finish the import",
+"the story here is simple: less is more",
+"dat was goed maar dit niet",
+"nee dat bedoel ik niet",
+"dit moet sneller",
+"waarom doet hij dit nog steeds",
+"die knop moet groter",
+"dat klopt niet, kijk nog eens",
+"doe dit eerst en daarna dat",
+"het probleem met de build is de cache",
+"er is een issue met de login",
+"we hebben een dashboard nodig met de fouten",
+"het dashboard is te druk",
+"schrijf een tweet over onze onboarding",
+"ik wil een tweet voor deze launch",
+"de tweet knop staat scheef",
+"maandag gaan we live, zorg dat alles groen is",
+"de cijfers van maandag kloppen niet",
+"verplaats de meeting van maandag naar dinsdag",
+"schrijf een artikel over kleine teams",
+"het artikel is te lang voor mobiel",
+"de pagina springt als het font laadt",
+"voeg een pagina toe voor het team",
+"de instellingen pagina mist een knop",
+"de docs zijn verouderd, werk ze bij",
+"de pr is klaar, merge hem",
+"de video moet zonder geluid starten",
+"maak de header kleiner",
+"haal de helft van de tekst weg",
+"de factuur moet een datum hebben",
+"stuur de mail pas na de import",
+"ga door waar je was",
+"wat is er veranderd sinds gisteren",
+"het bericht komt van de server",
+"dit komt van de oude versie",
+"ik zag dat het twee keer mislukte",
+"ik vind het zo mooier",
+"kan dat korter",
+"die van ons is beter",
+"vandaag wil ik de import af hebben",
+"net zoals de rest van de app",
+"zet dat uit"
+],
+"pages": [
+[
+"Agent memory, explained - YouTube",
+"https://www.youtube.com/watch?v=agmem00001x"
+],
+[
+"Docker build fails with exit code 137 - Stack Overflow",
+"https://stackoverflow.com/questions/59296801/docker-build-fails-137"
+],
+[
+"Checkout errors - Dashboards - Grafana",
+"https://acme.grafana.net/d/ce77/checkout-errors"
+],
+[
+"Lena Prins on X: \"your onboarding is a form. make it a conversation\" / X",
+"https://x.com/lenaprins/status/2133900000000000001"
+],
+[
+"Milo Hart on X: \"every release should be boring\" / X",
+"https://x.com/milohart/status/2133900000000000002"
+],
+[
+"Noor Vance on X: \"monday is for deleting code\" / X",
+"https://x.com/noorvance/status/2133900000000000003"
+],
+[
+"Teun Bakker on X: \"we moved from react to svelte and nobody noticed\" / X",
+"https://x.com/teunbakker/status/2133900000000000004"
+],
+[
+"Why Small Teams Ship Faster | Medium",
+"https://medium.com/@ivakeller/why-small-teams-ship-faster-8a01"
+],
+[
+"The Hidden Cost of Dark Mode - Smashing Magazine",
+"https://www.smashingmagazine.com/2026/11/hidden-cost-dark-mode/"
+],
+[
+"How We Cut Our Build Time in Half | Example Engineering",
+"https://engineering.example.com/blog/build-time-in-half"
+],
+[
+"Login loop after password reset · Issue #212 · acme/app · GitHub",
+"https://github.com/acme/app/issues/212"
+],
+[
+"Sidebar flickers on resize · Issue #98 · acme/app · GitHub",
+"https://github.com/acme/app/issues/98"
+],
+[
+"Add rate limiting to the public API by milo · Pull Request #301 · acme/app · GitHub",
+"https://github.com/acme/app/pull/301"
+],
+[
+"Settings page redesign – Figma",
+"https://www.figma.com/design/Zz91/Settings-page-redesign"
+],
+[
+"Row Level Security | Supabase Docs",
+"https://supabase.com/docs/guides/database/postgres/row-level-security"
+],
+[
+"Pricing & Fees | Stripe",
+"https://stripe.com/pricing"
+],
+[
+"Webhooks | Stripe Documentation",
+"https://docs.stripe.com/webhooks"
+],
+[
+"Caching in Next.js",
+"https://nextjs.org/docs/app/guides/caching"
+],
+[
+"Release v2.4.0 · acme/app",
+"https://github.com/acme/app/releases/tag/v2.4.0"
+],
+[
+"Weekly planning – Notion",
+"https://www.notion.so/acme/Weekly-planning-77ab"
+],
+[
+"Customer feedback Q4 - Google Sheets",
+"https://docs.google.com/spreadsheets/d/1fb/edit"
+],
+[
+"Investor update draft - Google Docs",
+"https://docs.google.com/document/d/2ab/edit"
+],
+[
+"Email deliverability guide | Postmark",
+"https://postmarkapp.com/guides/email-deliverability"
+],
+[
+"Dutch import duties explained | Belastingdienst uitleg",
+"https://www.douane-uitleg.example/invoerrechten"
+],
+[
+"Factuur sjabloon downloaden",
+"https://www.sjablonen.example/factuur"
+],
+[
+"Treintijden Amsterdam - Rotterdam | NS",
+"https://www.ns.nl/reisplanner/amsterdam-rotterdam"
+],
+[
+"Smoky Lentil Stew Recipe | Serious Eats",
+"https://www.seriouseats.com/smoky-lentil-stew"
+],
+[
+"Best Standing Desks of 2026 - Wirecutter",
+"https://www.nytimes.com/wirecutter/reviews/best-standing-desk/"
+],
+[
+"Search results for error handling · Rust",
+"https://doc.rust-lang.org/book/ch09-00-error-handling.html"
+],
+[
+"Kinetic typography in CSS - CodePen",
+"https://codepen.io/ivak/pen/kinetic-type"
+],
+[
+"Logo variations v3 – Figma",
+"https://www.figma.com/design/Lg33/Logo-variations-v3"
+],
+[
+"Attention Residue in Long Coding Sessions - arXiv",
+"https://arxiv.org/abs/2611.04410"
+],
+[
+"Traffic overview - Plausible Analytics",
+"https://plausible.io/example.com"
+],
+[
+"Postgres connection pooling: a practical guide",
+"https://pooling.example.dev/guide"
+],
+[
+"How to write a good commit message",
+"https://commits.example.org/good-message"
+],
+[
+"Test coverage report - Codecov",
+"https://app.codecov.io/gh/acme/app"
+],
+[
+"Meeting notes 14 December – Notion",
+"https://www.notion.so/acme/Meeting-notes-14-dec-91cc"
+],
+[
+"Ghostty configuration reference",
+"https://ghostty.org/docs/config/reference"
+],
+[
+"Iva Keller on X: \"good tests read like a story\" / X",
+"https://x.com/ivakeller/status/2133900000000000009"
+],
+[
+"The team page that converts - Example Weekly",
+"https://weekly.example.com/articles/team-page-converts"
+]
+]
+}
