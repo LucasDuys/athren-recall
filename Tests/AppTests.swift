@@ -4218,7 +4218,7 @@ import SwiftUI
     // The same line, spelled a little differently each time.
     static func phraseSpelling() throws {
         let book = PhraseBook(prompts: ["we are high up on the concrt budget, note what is left", "we are high up on teh concert budget, note what is left",
-                                        "we are high up on the context windwo, hand off to contineu"])
+                                        "we are high up on the concert budgte, note what is lfet"])
         let offer = book.offer("we are high up on the con")
         try check(offer?.count == 3 && offer?.rest == "cert budget, note what is left", "three times with another typo each: \(String(describing: offer))")
         try check(book.offer("we are hihg up on the con")?.rest == "cert budget, note what is left", "a typo in what he types now")
