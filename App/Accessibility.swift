@@ -70,14 +70,18 @@ struct Foreground: Equatable, Sendable {
     var mail: Bool { ["com.apple.mail", "com.microsoft.Outlook", "com.readdle.smartemail-Mac"].contains(bundle) }
     // Coding agents run here and can open a file path. Web and desktop chats send it to a cloud model.
     var localFiles: Bool { !browser && !["com.openai.chat", "com.anthropic.claudefordesktop"].contains(bundle) && name.lowercased() != "grok" }
+    // Live windows have a bundle ID. History entries usually have only the display name.
+    static func isT3Code(_ app: String) -> Bool {
+        ["com.t3tools.t3code", "t3 code", "t3 code (beta)"].contains(app.lowercased())
+    }
     var agent: Bool {
         #if RECALL_DESKTOP_TEST
             if bundle == "nl.athren.recall.test.field" { return true }
         #endif
         return ["com.openai.codex", "com.openai.chat", "com.anthropic.claudefordesktop", "com.anysphere.sand", "com.todesktop.230313mzl4w4u92"]
             .contains(bundle)
-            // xAI's Mac app is "Grok"; T3 Code is a desktop front end for Codex and Claude Code.
-            || ["codex", "claude", "claude code", "chatgpt", "grok", "grok bot", "cursor", "opencode", "t3 code"].contains(name.lowercased())
+            || Self.isT3Code(bundle) || Self.isT3Code(name)
+            || ["codex", "claude", "claude code", "chatgpt", "grok", "grok bot", "cursor", "opencode"].contains(name.lowercased())
     }
     var isFront: Bool { NSWorkspace.shared.frontmostApplication?.processIdentifier == pid }
     var element: AXUIElement {
