@@ -98,7 +98,8 @@ struct Target: Identifiable, Equatable, Sendable {
     var duration: Int64 { max(0, end - start) }
     var agent: Bool { Self.isAgent(entry) }
     static func isAgent(_ entry: Entry) -> Bool {
-        entry.parent == nil && ["codex", "claude", "claude code", "chatgpt", "grok bot", "athren recall", "wispr flow"].contains(entry.app.lowercased())
+        entry.parent == nil && (Foreground.isT3Code(entry.app)
+            || ["codex", "claude", "claude code", "chatgpt", "grok bot", "athren recall", "wispr flow"].contains(entry.app.lowercased()))
             || ["chatgpt.com", "claude.ai", "grok.com"].contains(entry.site)
     }
 }

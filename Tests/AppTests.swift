@@ -666,13 +666,24 @@ import SwiftUI
         try check(!app("com.apple.TextEdit", "TextEdit").terminal && !app("com.google.Chrome", "Google Chrome").terminal, "editors are not terminals")
         for (bundle, name) in [
             ("com.openai.codex", "ChatGPT"), ("com.openai.chat", "ChatGPT"), ("com.anthropic.claudefordesktop", "Claude"),
-            ("com.anysphere.sand", "Grok Bot"), ("ai.x.grok", "Grok"), ("com.todesktop.230313mzl4w4u92", "Cursor"), ("com.t3tools.t3code", "T3 Code"),
+            ("com.anysphere.sand", "Grok Bot"), ("ai.x.grok", "Grok"), ("com.todesktop.230313mzl4w4u92", "Cursor"),
+            ("com.t3tools.t3code", "T3 Code (Beta)"),
         ] {
             try check(app(bundle, name).agent, name + " is an agent app")
         }
+        try check(app("com.t3tools.t3code", "Renamed").agent, "recognize T3 Code by bundle alone")
+        for name in ["T3 Code", "T3 Code (Beta)"] {
+            try check(app("org.example.app", name).agent, "recognize " + name + " by name alone")
+            try check(Target.isAgent(Entry(app: name)), "never offer " + name + " as a reference")
+        }
+        try check(Target.isAgent(Entry(app: "com.t3tools.t3code")), "exclude T3 Code by bundle")
+        try check(!app("org.example.app", "T3 Code Notes").agent && !Target.isAgent(Entry(app: "T3 Code Notes")), "match the whole app name")
         try check(!app("ai.x.grok", "Grok").localFiles && !app("com.anthropic.claudefordesktop", "Claude").localFiles
             && app("com.todesktop.230313mzl4w4u92", "Cursor").localFiles, "cloud chats get images, coding agents get paths")
-        for cue in ["Ask anything", "Message Grok", "Write your prompt to Claude", "Add a follow-up", "Message ChatGPT"] {
+        for cue in [
+            "Ask anything", "Ask anything. @ files, $ skills, / commands", "Message Grok", "Write your prompt to Claude",
+            "Add a follow-up", "Message ChatGPT",
+        ] {
             try check(InputTarget.promptField(cue.lowercased()), "composer cue " + cue)
         }
         try check(!InputTarget.promptField("search files") && !InputTarget.promptField("rename chat"), "search and rename are not prompts")
