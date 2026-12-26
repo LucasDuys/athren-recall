@@ -1197,7 +1197,7 @@ import Carbon
             return quiet(Self.heldNotice(verified: last.verified, since: Date().timeIntervalSince(last.at)))
         }
         let folder = target.folder.isEmpty ? target.project : target.folder
-        let start = redo?.context.notes ?? target.prompt
+        let start = redo?.context.notes ?? (target.blankDraftEditor ? "" : target.prompt)
         var editor: ReplyField?
         var thread = [ThreadLine]()
         if target.app.terminal {

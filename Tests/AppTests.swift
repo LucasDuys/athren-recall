@@ -936,6 +936,24 @@ import SwiftUI
         ] {
             try check(!InputTarget.promptField(cue), "avoid an unrelated control")
         }
+        try check(Foreground(pid: 1, bundle: "com.t3tools.t3code", name: "Renamed")!.t3DraftEditor,
+                  "T3 by bundle uses the empty editor workaround")
+        try check(Foreground(pid: 1, bundle: "org.example.beta", name: "T3 Code (Beta)")!.t3DraftEditor,
+                  "T3 Beta by name uses the empty editor workaround")
+        try check(!Foreground(pid: 1, bundle: "org.example.notes", name: "T3 Code Notes")!.t3DraftEditor,
+                  "a similar name does not enable draft insertion")
+        let origin = CFRange(location: 0, length: 0)
+        func blankEdit(_ value: String, _ caret: CFRange, explicit: Bool = true) throws -> DraftEdit {
+            try DraftEdit(before: "\n", selection: origin, replaceAll: true, inserted: nil, current: value,
+                          active: caret, text: "Test draft", emptyEditor: explicit)
+        }
+        let blank = try blankEdit("\n", origin)
+        try check(blank.range.location == 0 && blank.range.length == 0 && blank.replacement == "Test draft"
+                  && blank.expected == "Test draft", "draft at the only caret of an empty rich editor")
+        try check((try? blankEdit("x", origin)) == nil, "changed prompt cancels a draft")
+        try check((try? blankEdit("\n", CFRange(location: 1, length: 0))) == nil, "moved caret cancels a draft")
+        let ordinary = try blankEdit("\n", origin, explicit: false)
+        try check(ordinary.range.length == 1, "ordinary newline replacement still selects the newline")
         let body = "👩🏿‍💻 Keep e\u{301} and αβ(3).  "
         let end = CFRange(location: body.utf16.count, length: 0)
         func append(_ suffix: String, _ current: String, _ inserted: String?, _ at: CFRange) throws -> DraftEdit {
