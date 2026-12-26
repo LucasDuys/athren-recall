@@ -180,6 +180,8 @@ struct Preferences: Codable, Equatable {
     var safari = false
     var mail = false
     var agents = true
+    var custom_agents = [String: String]()
+    var custom_browsers = [String: String]()
     var excluded_apps: [String] = []
     var excluded_domains: [String] = []
     var instant = false

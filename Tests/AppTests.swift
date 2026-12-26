@@ -268,6 +268,7 @@ import SwiftUI
         try screenText()
         try await chatBubbles()
         try recognition()
+        try customApplications()
         try await ranking()
         try await terminalRedraws()
         try await prompts()
@@ -652,6 +653,40 @@ import SwiftUI
             "collapsed spaces after a paste")
         try check(!ScreenText.collapsed(box(sentence)) && !ScreenText.collapsed(box("")) && !ScreenText.collapsed(box("fix-lint")), "real prompts")
         print("Screen text · 8 real cmux screens (Claude Code and Codex: empty, short, wrapped, typos), chevron misreads, footer, no box, insert check passed")
+    }
+
+    static func customApplications() throws {
+        let store = try testMemory()
+        var prefs: Preferences = try store.request("preferences")
+        defer { AppRecognition.apply(Preferences()) }
+        let agent = Foreground(pid: 1, bundle: "org.example.workbench", name: "Workbench")!
+        let browser = Foreground(pid: 1, bundle: "org.example.navigator", name: "Navigator")!
+        let other = Foreground(pid: 1, bundle: "org.example.other", name: agent.name)!
+        func save() throws {
+            let _: Preferences = try store.request("configure", ["preferences": try prefs.object()])
+            prefs = try store.request("preferences")
+            AppRecognition.apply(prefs)
+        }
+        try check(!agent.agent && !browser.browser, "no custom roles by default")
+        let runtime = Foreground.registrationName(.main, runningName: " \u{200e}Workbench ")
+        try check(runtime == agent.name, "use the normalized runtime name instead of the Finder label")
+        prefs.custom_agents[agent.bundle] = runtime
+        prefs.custom_agents["org.example.legacy"] = "Legacy.app"
+        prefs.custom_browsers[browser.bundle] = browser.name
+        try save()
+        try check(agent.agent && !agent.browser && !other.agent, "live agent matches its bundle only")
+        try check(!agent.localFiles && !browser.localFiles, "registration does not grant local file access")
+        try check(Target.isAgent(Entry(app: "Legacy")), "old Finder label with an extension")
+        try check(browser.browser && !browser.chrome && !browser.agent, "browser uses accessibility only")
+        try check(Target.isAgent(Entry(app: agent.name)) && Target.isAgent(Entry(app: agent.bundle)), "skip agent history")
+        try check(!Target.isAgent(Entry(app: browser.name)), "keep browser references")
+        prefs.excluded_apps = [agent.bundle, browser.name]
+        try save()
+        try check(!agent.allowed(prefs) && !browser.canObserve(prefs), "privacy exclusions win")
+        prefs.custom_agents.removeAll()
+        prefs.custom_browsers.removeAll()
+        try save()
+        try check(!agent.agent && !browser.browser && !Target.isAgent(Entry(app: agent.name)), "removal takes effect")
     }
 
     // Terminals by bundle or name; agent apps by bundle or name, including xAI's "Grok" and T3 Code.

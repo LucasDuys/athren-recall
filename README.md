@@ -24,7 +24,9 @@ It's open source, in Swift and Rust. You can read the code: [the app](App), [the
 
 **Built in, but not in the full test:** the Codex, Claude, ChatGPT, Cursor, T3 Code, OpenCode, Grok and Grok Bot apps, and chatgpt.com, claude.ai, t3.chat, gemini.google.com and grok.com in Chrome, Brave, Edge, Vivaldi or Chromium.
 
-**Yours missing? Open a PR.** It can be two lines.
+**Using another Mac app?** In [Settings → Prompting → Additional apps](docs/GUIDE.md#add-an-agent-app-or-browser), choose an agent app or browser. Recall uses its bundle ID and remembers your choice. Browsers must expose the current page address through Accessibility.
+
+**Contributing built-in support?**
 
 - A website: add its host in [App/Input.swift, line 630](App/Input.swift#L630).
 - A Mac app: add its name, in lower case, in [App/Accessibility.swift, line 80](App/Accessibility.swift#L80).

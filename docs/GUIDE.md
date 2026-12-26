@@ -32,6 +32,13 @@ Claude Code writes the drafts unless you choose Codex in **Settings → Promptin
 
 **Doug** lives in the notch, or under the menu bar on screens without one. He shows what Recall found for your draft and how sure it is.
 
+### Add an agent app or browser
+
+In **Settings → Prompting → Additional apps**, choose **Add agent** or **Add browser** and select the installed Mac app. Changes apply immediately. Use **Remove** to forget a role or switch it. Removing a role keeps existing history. Privacy exclusions still apply.
+
+- **Agent** enables reference suggestions in accessible prompt fields. Type a description and pause. Press Tab twice when a match appears. This does not grant MCP access.
+- **Browser** reads the current page address through macOS Accessibility. Pages without a readable address are skipped. Private windows may be recorded. This does not import history or enable automation.
+
 ### For your agents
 
 Recall runs a local MCP server: `search_recall`, `fetch_recall`, `recent_activity`, `about_me`, and `save_recall_memory`, which proposes a memory that waits for your approval. Setup connects it. To do it by hand:

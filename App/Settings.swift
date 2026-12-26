@@ -1,4 +1,5 @@
 import SwiftUI
+import UniformTypeIdentifiers
 import ApplicationServices
 import AVFoundation
 
@@ -286,6 +287,53 @@ struct SettingsPane: View {
         }
     }
 
+    private func chooseApp(agent: Bool) {
+        let panel = NSOpenPanel()
+        panel.allowedContentTypes = [.application]
+        panel.directoryURL = URL(fileURLWithPath: "/Applications")
+        panel.prompt = agent ? "Add agent" : "Add browser"
+        guard panel.runModal() == .OK, let url = panel.url else { return }
+        guard let bundle = Bundle(url: url), let id = bundle.bundleIdentifier else {
+            model.notice("Choose an application with a bundle identifier."); return
+        }
+        let running = NSRunningApplication.runningApplications(withBundleIdentifier: id).first
+        let name = Foreground.registrationName(bundle, runningName: running?.localizedName)
+        guard let app = Foreground(pid: 1, bundle: id, name: name)
+        else { model.notice("Choose an application with a bundle identifier."); return }
+        guard !app.builtInAgent, !app.builtInBrowser, !app.terminal, !app.mail, !app.messaging else {
+            model.notice("Recall already recognizes " + name + "."); return
+        }
+        guard model.prefs.custom_agents[id] == nil, model.prefs.custom_browsers[id] == nil else {
+            model.notice("Remove " + name + " before changing its role."); return
+        }
+        model.set {
+            if agent { $0.custom_agents[id] = name }
+            else { $0.custom_browsers[id] = name }
+        }
+    }
+
+    private func applications(agent: Bool) -> some View {
+        let apps = agent ? model.prefs.custom_agents : model.prefs.custom_browsers
+        return Group {
+            row(agent ? "Agent apps" : "Browsers", agent
+                ? "Look for references in prompt fields. Agent access is managed separately."
+                : "Read page addresses through Accessibility. Private windows may be recorded. Privacy exclusions still apply.") {
+                Button(agent ? "Add agent…" : "Add browser…") { chooseApp(agent: agent) }
+                    .buttonStyle(AthrenButton(height: 30))
+            }
+            ForEach(apps.keys.sorted(), id: \.self) { id in
+                row(apps[id] ?? id, id) {
+                    Button("Remove") {
+                        model.set {
+                            if agent { $0.custom_agents[id] = nil }
+                            else { $0.custom_browsers[id] = nil }
+                        }
+                    }.buttonStyle(AthrenButton(height: 30)).accessibilityLabel("Remove " + (apps[id] ?? id))
+                }
+            }
+        }
+    }
+
     private var prompting: some View {
         Group {
             block("Shortcuts") {
@@ -308,6 +356,11 @@ struct SettingsPane: View {
                     Text("Shortcut conflict · " + model.conflicts.joined(separator: ", ")).foregroundStyle(Color.danger)
                 }
             }
+            block("Additional apps") {
+                applications(agent: true)
+                Divider()
+                applications(agent: false)
+            }.disabled(model.configuring)
             block("Drafts") {
                 setting(
                     "Attach recent links as I type", \.assist,

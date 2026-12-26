@@ -329,6 +329,7 @@ enum Area: String, CaseIterable {
         self.memory = memory
         let config: Preferences = try memory.request("preferences")
         prefs = config
+        AppRecognition.apply(config)
         Shots.days = min(7, Double(config.days))
         draftProvider = DraftProvider.saved(UserDefaults.standard.string(forKey: DraftProvider.key), legacyCodex: config.codex_replies)
         watcher = Watcher(memory: memory, preferences: config, sessionAvailable: sessionAvailable)
@@ -793,7 +794,8 @@ enum Area: String, CaseIterable {
         dismissEdit()
         configuring = true
         if !next.ask_claude { ClaudeSession.shared.close() }
-        if next.paused || next.activity != old.activity || next.excluded_apps != old.excluded_apps
+        if next.custom_agents != old.custom_agents || next.custom_browsers != old.custom_browsers
+            || next.paused || next.activity != old.activity || next.excluded_apps != old.excluded_apps
             || next.excluded_domains != old.excluded_domains || next.mail != old.mail || next.repositories != old.repositories
             || next.library != old.library || next.assist != old.assist || next.snippets != old.snippets
             || next.visible_text != old.visible_text || next.screenshots != old.screenshots
@@ -809,6 +811,7 @@ enum Area: String, CaseIterable {
             defer { configuring = false }
             do {
                 prefs = try await memory.read("configure", ["preferences": try next.object()])
+                AppRecognition.apply(prefs)
                 Shots.days = min(7, Double(prefs.days))
                 if !prefs.daily_review || prefs.paused { setupReview = nil }
                 clearPositions(); tree.clear(); displayedPeriod = nil; summaryAt = nil
