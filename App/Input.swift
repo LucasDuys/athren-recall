@@ -285,12 +285,20 @@ struct InputActivity: Equatable {
     }
 }
 
+extension Foreground {
+    // A named edition must already be recognized as an agent. This never registers new apps.
+    var t3DraftEditor: Bool {
+        agent && (Self.isT3Code(bundle) || Self.isT3Code(name) || name.lowercased().hasPrefix("t3 code "))
+    }
+}
+
 struct DraftEdit {
     let range: CFRange
     let replacement: String
     let expected: String
     let append: Bool
-    init(before: String, selection: CFRange, replaceAll: Bool, inserted: String?, current: String, active: CFRange, text: String) throws {
+    init(before: String, selection: CFRange, replaceAll: Bool, inserted: String?, current: String, active: CFRange,
+         text: String, emptyEditor: Bool = false) throws {
         guard current.utf16.elementsEqual((inserted ?? before).utf16) else {
             throw Failure("The draft changed. Athren Recall left it untouched.")
         }
@@ -300,6 +308,15 @@ struct DraftEdit {
         let length = before.utf16.count
         guard selection.location >= 0, selection.location <= length, selection.length >= 0, selection.length <= length - selection.location
         else { throw Failure("The original selection is unavailable.") }
+        // A blank contenteditable can expose its placeholder line break through AX.
+        // Keep the original value for validation, but never try to select the break.
+        if emptyEditor, replaceAll, inserted == nil, before == "\n", selection.location == 0, selection.length == 0 {
+            range = selection
+            replacement = text
+            expected = text
+            append = false
+            return
+        }
         append = replaceAll && !before.isEmpty && current.utf16.starts(with: before.utf16) && text.utf16.starts(with: before.utf16)
         if append {
             range = CFRange(location: length, length: current.utf16.count - length)
@@ -467,6 +484,10 @@ struct PendingImage: Sendable {
         let box = AX.frame(field ?? window)
         guard !box.isEmpty, let top = NSScreen.screens.first?.frame.maxY else { return nil }
         return CGRect(x: box.minX, y: top - box.maxY, width: box.width, height: box.height)
+    }
+    var blankDraftEditor: Bool {
+        explicitDraft && replaceAll && app.t3DraftEditor
+            && before == "\n" && selection?.location == 0 && selection?.length == 0
     }
     var prompt: String { replaceAll ? before ?? "" : selected }
     // A selected fragment can hide a receipt elsewhere in this editor.
@@ -849,7 +870,7 @@ struct PendingImage: Sendable {
         }
         let edit = try DraftEdit(
             before: prior, selection: part, replaceAll: replaceAll, inserted: inserted ?? revision?.observed,
-            current: current, active: active, text: text)
+            current: current, active: active, text: text, emptyEditor: blankDraftEditor)
         let changed = active.location != edit.range.location || active.length != edit.range.length
         if changed { try select(edit.range, on: field) }
         func verify() throws {
@@ -864,7 +885,8 @@ struct PendingImage: Sendable {
         try Task.checkCancellation()
         // chatgpt.com's editor accepts the accessibility write, then rebuilds itself without it
         // and drops the paste that follows (VM, 14 Dec). Paste there directly.
-        let pasteOnly = allowPaste && app.browser && (URL(string: document)?.host ?? "").hasSuffix("chatgpt.com")
+        let pasteOnly = allowPaste && ((blankDraftEditor && inserted == nil)
+            || (app.browser && (URL(string: document)?.host ?? "").hasSuffix("chatgpt.com")))
         let status = pasteOnly ? AXError.actionUnsupported : AXUIElementSetAttributeValue(field, kAXSelectedTextAttribute as CFString, edit.replacement as CFString)
         draftLog.notice("insert \(self.app.name, privacy: .public): write \(status.rawValue) append \(edit.append)")
         var pasted = false
