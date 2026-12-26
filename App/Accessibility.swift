@@ -1,6 +1,29 @@
 import AppKit
 import ApplicationServices
 import Carbon
+import os
+
+// Focus checks and background reference ranking share the last saved configuration.
+// Live apps match by bundle ID only. Past activity may have just the display name.
+enum AppRecognition {
+    private struct Rules {
+        var agents = Set<String>()
+        var browsers = Set<String>()
+        var history = Set<String>()
+    }
+    private static let rules = OSAllocatedUnfairLock(initialState: Rules())
+
+    static func apply(_ prefs: Preferences) {
+        let agents = Set(prefs.custom_agents.keys)
+        let browsers = Set(prefs.custom_browsers.keys).subtracting(agents)
+        let history = Set(prefs.custom_agents.values.map { $0.lowercased() }).union(agents.map { $0.lowercased() })
+        rules.withLock { $0 = Rules(agents: agents, browsers: browsers, history: history) }
+    }
+    static func agent(_ id: String) -> Bool { rules.withLock { $0.agents.contains(id) } }
+    static func browser(_ id: String) -> Bool { rules.withLock { $0.browsers.contains(id) } }
+    static func agentHistory(_ app: String) -> Bool { rules.withLock { $0.history.contains(app.lowercased()) } }
+}
+
 
 struct Foreground: Equatable, Sendable {
     let pid: pid_t
@@ -26,7 +49,8 @@ struct Foreground: Equatable, Sendable {
         "com.vivaldi.Vivaldi", "org.chromium.Chromium",
     ]
     var chrome: Bool { Self.chromium.contains(bundle) }
-    var browser: Bool {
+    var browser: Bool { builtInBrowser || AppRecognition.browser(bundle) }
+    var builtInBrowser: Bool {
         chrome
             || [
                 "com.apple.Safari", "com.apple.SafariTechnologyPreview", "org.mozilla.firefox", "org.mozilla.firefoxdeveloperedition",
@@ -74,7 +98,8 @@ struct Foreground: Equatable, Sendable {
     static func isT3Code(_ app: String) -> Bool {
         ["com.t3tools.t3code", "t3 code", "t3 code (beta)"].contains(app.lowercased())
     }
-    var agent: Bool {
+    var agent: Bool { builtInAgent || AppRecognition.agent(bundle) }
+    var builtInAgent: Bool {
         #if RECALL_DESKTOP_TEST
             if bundle == "nl.athren.recall.test.field" { return true }
         #endif
@@ -1044,6 +1069,8 @@ enum AX {
         if app.browser {
             // Chromium answers over Apple Events. Safari, Arc, Firefox and others expose the page address to Accessibility.
             let url = page ?? string(webArea(window, focus: input), "AXURL")
+            // A custom browser without a readable URL cannot be checked against domain exclusions.
+            if url.isEmpty && AppRecognition.browser(app.bundle) { return nil }
             if !url.isEmpty {
                 guard let category = browserKind(url, prefs) else { return nil }
                 link = url; kind = category
