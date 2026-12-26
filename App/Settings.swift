@@ -293,9 +293,12 @@ struct SettingsPane: View {
         panel.directoryURL = URL(fileURLWithPath: "/Applications")
         panel.prompt = agent ? "Add agent" : "Add browser"
         guard panel.runModal() == .OK, let url = panel.url else { return }
-        let name = FileManager.default.displayName(atPath: url.path)
-        guard let id = Bundle(url: url)?.bundleIdentifier,
-            let app = Foreground(pid: 1, bundle: id, name: name)
+        guard let bundle = Bundle(url: url), let id = bundle.bundleIdentifier else {
+            model.notice("Choose an application with a bundle identifier."); return
+        }
+        let running = NSRunningApplication.runningApplications(withBundleIdentifier: id).first
+        let name = Foreground.registrationName(bundle, runningName: running?.localizedName)
+        guard let app = Foreground(pid: 1, bundle: id, name: name)
         else { model.notice("Choose an application with a bundle identifier."); return }
         guard !app.builtInAgent, !app.builtInBrowser, !app.terminal, !app.mail, !app.messaging else {
             model.notice("Recall already recognizes " + name + "."); return

@@ -16,8 +16,14 @@ enum AppRecognition {
     static func apply(_ prefs: Preferences) {
         let agents = Set(prefs.custom_agents.keys)
         let browsers = Set(prefs.custom_browsers.keys).subtracting(agents)
-        let history = Set(prefs.custom_agents.values.map { $0.lowercased() }).union(agents.map { $0.lowercased() })
-        rules.withLock { $0 = Rules(agents: agents, browsers: browsers, history: history) }
+        var history = Set(agents.map { $0.lowercased() })
+        for label in prefs.custom_agents.values {
+            let name = Foreground.cleanName(label).lowercased()
+            history.insert(name)
+            // Older registrations may have used Finder's visible extension.
+            if name.hasSuffix(".app"), name.count > 4 { history.insert(String(name.dropLast(4))) }
+        }
+        rules.withLock { [history] in $0 = Rules(agents: agents, browsers: browsers, history: history) }
     }
     static func agent(_ id: String) -> Bool { rules.withLock { $0.agents.contains(id) } }
     static func browser(_ id: String) -> Bool { rules.withLock { $0.browsers.contains(id) } }
@@ -31,9 +37,18 @@ struct Foreground: Equatable, Sendable {
     let name: String
     init?(_ app: NSRunningApplication?) {
         guard let app, let bundle = app.bundleIdentifier, let name = app.localizedName, app.activationPolicy == .regular else { return nil }
+        self.init(pid: app.processIdentifier, bundle: bundle, name: Self.cleanName(name))
+    }
+    static func cleanName(_ name: String) -> String {
         // WhatsApp's Mac app names itself with a leading left-to-right mark: keep the name, not the invisible marks.
         let plain = String(String.UnicodeScalarView(name.unicodeScalars.filter { $0.properties.generalCategory != .format }))
-        self.init(pid: app.processIdentifier, bundle: bundle, name: plain.trimmingCharacters(in: .whitespaces))
+        return plain.trimmingCharacters(in: .whitespaces)
+    }
+    static func registrationName(_ bundle: Bundle, runningName: String?) -> String {
+        let names = [runningName, bundle.object(forInfoDictionaryKey: "CFBundleDisplayName") as? String,
+                     bundle.object(forInfoDictionaryKey: "CFBundleName") as? String,
+                     bundle.bundleURL.deletingPathExtension().lastPathComponent]
+        return names.compactMap { $0.map(cleanName) }.first { !$0.isEmpty } ?? ""
     }
     init?(pid: pid_t, bundle: String, name: String) {
         guard pid > 0, pid != ProcessInfo.processInfo.processIdentifier, !bundle.isEmpty, !name.isEmpty,
@@ -93,7 +108,10 @@ struct Foreground: Equatable, Sendable {
     }
     var mail: Bool { ["com.apple.mail", "com.microsoft.Outlook", "com.readdle.smartemail-Mac"].contains(bundle) }
     // Coding agents run here and can open a file path. Web and desktop chats send it to a cloud model.
-    var localFiles: Bool { !browser && !["com.openai.chat", "com.anthropic.claudefordesktop"].contains(bundle) && name.lowercased() != "grok" }
+    var localFiles: Bool {
+        !browser && !AppRecognition.agent(bundle)
+            && !["com.openai.chat", "com.anthropic.claudefordesktop"].contains(bundle) && name.lowercased() != "grok"
+    }
     // Live windows have a bundle ID. History entries usually have only the display name.
     static func isT3Code(_ app: String) -> Bool {
         ["com.t3tools.t3code", "t3 code", "t3 code (beta)"].contains(app.lowercased())

@@ -668,10 +668,15 @@ import SwiftUI
             AppRecognition.apply(prefs)
         }
         try check(!agent.agent && !browser.browser, "no custom roles by default")
-        prefs.custom_agents[agent.bundle] = agent.name
+        let runtime = Foreground.registrationName(.main, runningName: " \u{200e}Workbench ")
+        try check(runtime == agent.name, "use the normalized runtime name instead of the Finder label")
+        prefs.custom_agents[agent.bundle] = runtime
+        prefs.custom_agents["org.example.legacy"] = "Legacy.app"
         prefs.custom_browsers[browser.bundle] = browser.name
         try save()
         try check(agent.agent && !agent.browser && !other.agent, "live agent matches its bundle only")
+        try check(!agent.localFiles && !browser.localFiles, "registration does not grant local file access")
+        try check(Target.isAgent(Entry(app: "Legacy")), "old Finder label with an extension")
         try check(browser.browser && !browser.chrome && !browser.agent, "browser uses accessibility only")
         try check(Target.isAgent(Entry(app: agent.name)) && Target.isAgent(Entry(app: agent.bundle)), "skip agent history")
         try check(!Target.isAgent(Entry(app: browser.name)), "keep browser references")
