@@ -629,6 +629,13 @@ enum Pointing {
             ["x.com", "twitter.com"].contains(e.site) && e.url.contains("/status/")
         }
         var postAuthors = Set<String>(), postTopic = Set<String>(), pageTopic = Set<String>()
+        // Even a paraphrase needs evidence for both halves of “cache is broken” or “cache and latency”.
+        var postParts = [Set<String>]()
+        func coversParts(_ e: Entry) -> Bool {
+            guard !postParts.isEmpty else { return true }
+            let words = said(e)
+            return postParts.allSatisfy { part in part.contains { stands($0, in: words) } }
+        }
         // Only "that tweet", with nothing that says which: the last one he saw.
         var bare = false
         // "That tweet where she says ...": something says which, in words no rule can read. Only the model can tell.
@@ -779,8 +786,25 @@ enum Pointing {
                 func open() { let end = min(ts.count, k + 3); while k < end, opening.contains(ts[k]) { k += 1 } }
                 if !from { open() }
                 let limit = k + 6
-                while k < min(ts.count, limit), ts[k] != "¶", !handing.contains(ts[k]) {
-                    if from && (anyone.contains(ts[k]) || ["a", "an", "een", "some"].contains(ts[k])) || k > 0 && whose.contains(ts[k - 1]) && anyone.contains(ts[k]) {
+                var previous = Set<String>()
+                func finishPart() {
+                    let part = near.subtracting(previous).filter(says)
+                    if !part.isEmpty { result.postParts.append(Set(part.map(stem))) }
+                    previous = near
+                }
+                while k < min(ts.count, previous.isEmpty ? limit : limit + 6), ts[k] != "¶", !handing.contains(ts[k]) {
+                    if tweet, !near.isEmpty, ["is", "was", "are", "were", "being", "and"].contains(ts[k]) {
+                        if ts[k] == "and" {
+                            guard k + 1 < ts.count, !SourceHint.actions.contains(ts[k + 1]), !work.contains(ts[k + 1]),
+                                  !asking.contains(ts[k + 1]), !another(k) else { break }
+                        }
+                        k += 1
+                        if ts[k...].starts(with: ["a", "bit", "of"]) { k += 3 }
+                        if k < ts.count, determiners.contains(ts[k]) { k += 1 }
+                        guard k < ts.count, !plain.contains(ts[k]), says(ts[k]) else { break }
+                        finishPart()
+                        near.insert(ts[k])
+                    } else if from && (anyone.contains(ts[k]) || ["a", "an", "een", "some"].contains(ts[k])) || k > 0 && whose.contains(ts[k - 1]) && anyone.contains(ts[k]) {
                         // "From someone", "from the vercel team": no name, and nothing it says.
                         if anyone.contains(ts[k]) { from = false }
                     } else if !plain.contains(ts[k]) {
@@ -795,6 +819,7 @@ enum Pointing {
                     }
                     k += 1
                 }
+                if !previous.isEmpty { finishPart() }
             } else if k + 1 < ts.count, !plain.contains(ts[k]), !tails.contains(ts[k]), ts[k] != "¶", ["posted", "sent", "shared", "wrote"].contains(ts[k + 1]) {
                 whose.insert(ts[k])
             }

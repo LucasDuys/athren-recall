@@ -181,6 +181,12 @@ enum SourceHint {
         return matches.allSatisfy { Draft.permitsImage(candidates[$0]) } ? matches : []
     }
 
+    static let actions: Set<String> = [
+        "use", "apply", "add", "cite", "link", "put", "summarize", "show", "check", "list",
+        "tell", "pull", "turn", "rewrite", "fix", "compare", "update", "follow", "change", "make", "build",
+        "copy", "take", "match", "implement", "set", "do", "explain", "maak", "doe", "zet", "bouw", "gebruik",
+    ]
+
     private static func request(_ words: [String]) -> SourceHint? {
         func at(_ i: Int, _ choices: Set<String>) -> Bool { words.indices.contains(i) && choices.contains(words[i]) }
         // The store determines the interval. Require the time phrase right
@@ -211,9 +217,7 @@ enum SourceHint {
             }
             if at(i, ["before", "when", "while"]), at(i + 1, ["we", "you", "i"]) { return true }
             let action = at(i, ["and", "to"]) ? i + 1 : i
-            return at(action, ["use", "apply", "add", "cite", "link", "put", "summarize", "show", "check", "list",
-                               "tell", "pull", "turn", "rewrite", "fix", "compare", "update", "follow", "change", "make", "build",
-                               "copy", "take", "match", "implement", "set", "do", "explain", "maak", "doe", "zet", "bouw", "gebruik"])
+            return at(action, actions)
         }
         func viewed(_ i: Int) -> Bool {
             guard at(i, ["i"]) else { return false }

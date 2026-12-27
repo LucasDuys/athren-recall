@@ -872,7 +872,7 @@ enum Resolve {
             // A subject it does not say in full, or nothing that says which ("that tweet", "from a woman who ..."), needs a clear fit.
             let bar = description.told(ref.entry) == 1 && !description.loose && !description.bare && !description.unread ? 0.5 : Judge.scorer?.insert ?? 2
             return recalls && named == nil && ref.selected && (ref.fit ?? 0) >= bar && Pointing.Description.status(ref.entry)
-                && (description.postAuthors.isEmpty || description.wrote(ref.entry))
+                && (description.postAuthors.isEmpty || description.wrote(ref.entry)) && description.coversParts(ref.entry)
         }
         let clauseWords = SourceHint.words(query), untimed = Pointing.tokens(Pointing.untimed(query))
         refs.removeAll { ref in

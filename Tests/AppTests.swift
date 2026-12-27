@@ -3864,6 +3864,22 @@ import SwiftUI
                 want(only(bread, r), "a. only \"that tweet\" is still the newest: \(draft) → \(show(r))")
             }
         }
+        do {
+            let target = x("Cobalt", "cobalt", "the build cache is broken and your setup.md is a trap", 92, ago: 45_000)
+            let other = x("Slate", "slate", "i rewrote half of my setup.md today", 93, ago: 30_000)
+            for subject in ["setup.md is a trap", "setup.md was a trap", "setup.md being a trap", "setup.md being a bit of a trap",
+                            "setup.md and the cache", "setup.md is a trap and summarize it"] {
+                let draft = "use that tweet i saw earlier today about \(subject)"
+                let missing = try await seen(draft, [other], [other.title: 0.995])
+                want(only(nil, missing) && missing.inserted.isEmpty, "a. the filename alone cannot settle \(draft) → \(show(missing))")
+                let present = try await seen(draft, [target, other], [target.title: 0.8, other.title: 0.9])
+                want(only(target, present), "a. the claim identifies the tweet: \(draft) → \(show(present))")
+            }
+            let bare = try await seen("use that tweet i saw earlier today about setup.md and summarize it", [other])
+            want(only(other, bare), "a. the next instruction is outside the subject → \(show(bare))")
+            let paraphrase = try await seen("use that tweet i saw earlier today about a busted cache and a setup.md trap", [target], [target.title: 0.995])
+            want(only(target, paraphrase) && paraphrase.inserted.isEmpty, "a. each half has support, his Tab decides → \(show(paraphrase))")
+        }
         do {  // The newest one shares a word with what he says ("slow"). It gives way only to a post the model is sure of.
             let terminal = x("Tobias Rehn", "trehn_dev", "your terminal should start in under 50 ms. mine took 900. here is the fix", 4, ago: 2_800_000)
             for draft in ["the tweet i saw about a slow terminal, apply the fix", "pak die tweet die ik zag over een slow terminal"] {
